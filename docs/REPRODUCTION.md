@@ -5,7 +5,9 @@
 | Verify curated source/data hashes | Yes | `prsc verify --root PATH` |
 | Recompute behavioral tables | Yes | `prsc summarize --release PATH --output NEW_DIR` |
 | Rebuild final main behavioral figures | Yes, optional plotting dependency | `prsc figures --release PATH --output NEW_DIR` |
-| Parse and score new saved answers | Pure functions included | `prsc.scoring.analyze(meta, turns, status)` |
+| Validate memberships and endpoints | Yes | `prsc validate --release PATH` |
+| Prepare exact task units | Yes, no inference | `prsc prepare --grid PATH --unit ID --arms on off --output NEW_FILE` |
+| Parse and score new saved answers | Yes, graph scoring only | `prsc score --episode PATH --output NEW_FILE` |
 | Rejudge original transcripts | No, raw inputs and request runner not included | Frozen V3.7 prompt supplied separately |
 | Regenerate the full model experiment | No | Requires reviewed runtime profiles and generation runner |
 | Run synthetic spatial-readout checks | Yes | `pytest tests/test_relation_readout.py tests/test_readout_artifacts.py` |

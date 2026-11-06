@@ -1,6 +1,10 @@
 # Contributing
 
 Keep generation, judgment, numeric analysis and display artifacts separate.
+Project-original code contributions use MIT; included numeric results/protocols
+and behavioral figures use CC BY 4.0. Preserve existing PRISM and Jacobian Lens
+licenses. Do not add raw transcripts under the numeric-data grant without
+reviewing their separate source and redistribution terms.
 Never change frozen results or evidence IDs to match a changed implementation.
 Record new data/protocol versions when altering prompts, parsing or metrics.
 

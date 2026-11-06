@@ -32,5 +32,9 @@
     "GLM-5.3 combines 8192 and 131072 output budgets; replay comparison is descriptive.",
     "This release reproduces analysis from numeric observations, not raw generation or paid judge calls.",
     "Bounded-completion envelopes in descriptive figures are not confidence intervals."
-  ]
+  ],
+  "data_license": "CC-BY-4.0",
+  "paper_title": "Keep in mind: Can LLMs imagine object relations without speaking?",
+  "attribution": "Anonymous Authors",
+  "publication_status": "anonymous review snapshot; no acceptance asserted"
 }

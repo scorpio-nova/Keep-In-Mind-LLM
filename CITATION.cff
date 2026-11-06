@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: >-
+  This is an anonymous review snapshot. Cite the manuscript title below;
+  author identities, repository URL, DOI and acceptance are not asserted.
+title: "Keep in mind: Can LLMs imagine object relations without speaking?"
+type: software
+version: 0.1.0.dev0
+authors:
+  - name: "Anonymous Authors"
+keywords:
+  - language-model evaluation
+  - relational consistency
+  - behavioral analysis
+  - reproducibility

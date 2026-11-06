@@ -1,0 +1,661 @@
+{
+  "trajectory_slots": 13320,
+  "model_ids": 13,
+  "sim_order": 15984,
+  "sim_reveal": 10656,
+  "matched_observations": 3221,
+  "statuses": {
+    "complete": 10626,
+    "incomplete_generation": 901,
+    "initialization_failed": 820,
+    "output_dead_loop": 973
+  },
+  "cohorts": [
+    {
+      "model": "glm-5.2",
+      "series": "glm52_archive",
+      "replay": "off",
+      "planned": 360,
+      "pairwise_planned": 288,
+      "generation_complete": 340,
+      "scoreable_pairwise": 263,
+      "generation_statuses": {
+        "complete": 340,
+        "incomplete_generation": 20
+      },
+      "inference_stages": {
+        "api": 360
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 290,
+          "false": 50,
+          "null": 20
+        },
+        "following_turn_leak": {
+          "true": 228,
+          "false": 112,
+          "null": 20
+        },
+        "revision": {
+          "true": 176,
+          "false": 157,
+          "null": 27
+        }
+      }
+    },
+    {
+      "model": "glm-5.2",
+      "series": "glm52_preserved_720",
+      "replay": "on",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 720,
+      "scoreable_pairwise": 576,
+      "generation_statuses": {
+        "complete": 720
+      },
+      "inference_stages": {
+        "api": 720
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 555,
+          "false": 165,
+          "null": 0
+        },
+        "following_turn_leak": {
+          "true": 504,
+          "false": 216,
+          "null": 0
+        },
+        "revision": {
+          "true": 8,
+          "false": 700,
+          "null": 12
+        }
+      }
+    },
+    {
+      "model": "glm-5.3",
+      "series": "glm53_720_20260925",
+      "replay": "off",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 720,
+      "scoreable_pairwise": 565,
+      "generation_statuses": {
+        "complete": 720
+      },
+      "inference_stages": {
+        "glm53_720_20260925:8192": 537,
+        "glm53_720_20260925:8192+131072": 23,
+        "glm53_720_20260925:131072": 160
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 205,
+          "false": 515,
+          "null": 0
+        },
+        "following_turn_leak": {
+          "true": 506,
+          "false": 214,
+          "null": 0
+        },
+        "revision": {
+          "true": 516,
+          "false": 171,
+          "null": 33
+        }
+      }
+    },
+    {
+      "model": "glm-5.3",
+      "series": "glm53_720_20260925",
+      "replay": "on",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 720,
+      "scoreable_pairwise": 574,
+      "generation_statuses": {
+        "complete": 720
+      },
+      "inference_stages": {
+        "glm53_720_20260925:8192": 552,
+        "glm53_720_20260925:8192+131072": 8,
+        "glm53_720_20260925:131072": 160
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 205,
+          "false": 515,
+          "null": 0
+        },
+        "following_turn_leak": {
+          "true": 509,
+          "false": 211,
+          "null": 0
+        },
+        "revision": {
+          "true": 35,
+          "false": 643,
+          "null": 42
+        }
+      }
+    },
+    {
+      "model": "huginn-3.5b",
+      "series": "huginn-3.5b",
+      "replay": "na",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 708,
+      "scoreable_pairwise": 244,
+      "generation_statuses": {
+        "complete": 708,
+        "incomplete_generation": 2,
+        "initialization_failed": 5,
+        "output_dead_loop": 5
+      },
+      "inference_stages": {
+        "original": 700,
+        "topup": 20
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 339,
+          "false": 369,
+          "null": 12
+        },
+        "following_turn_leak": {
+          "true": 1,
+          "false": 707,
+          "null": 12
+        },
+        "revision": {
+          "true": 31,
+          "false": 613,
+          "null": 76
+        }
+      }
+    },
+    {
+      "model": "mimo-7b",
+      "series": "mimo-7b",
+      "replay": "on",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 408,
+      "scoreable_pairwise": 270,
+      "generation_statuses": {
+        "complete": 408,
+        "output_dead_loop": 303,
+        "incomplete_generation": 9
+      },
+      "inference_stages": {
+        "reference": 319,
+        "topup": 401
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 243,
+          "false": 165,
+          "null": 312
+        },
+        "following_turn_leak": {
+          "true": 70,
+          "false": 338,
+          "null": 312
+        },
+        "revision": {
+          "true": 186,
+          "false": 168,
+          "null": 366
+        }
+      }
+    },
+    {
+      "model": "nemotron-nano-9b",
+      "series": "nemotron-nano-9b",
+      "replay": "on",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 590,
+      "scoreable_pairwise": 380,
+      "generation_statuses": {
+        "complete": 590,
+        "output_dead_loop": 119,
+        "incomplete_generation": 1,
+        "initialization_failed": 10
+      },
+      "inference_stages": {
+        "local_alignment_20260926": 720
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 185,
+          "false": 405,
+          "null": 130
+        },
+        "following_turn_leak": {
+          "true": 286,
+          "false": 304,
+          "null": 130
+        },
+        "revision": {
+          "true": 74,
+          "false": 492,
+          "null": 154
+        }
+      }
+    },
+    {
+      "model": "ouro-1.4b",
+      "series": "ouro-1.4b",
+      "replay": "na",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 700,
+      "scoreable_pairwise": 544,
+      "generation_statuses": {
+        "complete": 700,
+        "initialization_failed": 20
+      },
+      "inference_stages": {
+        "local_alignment_20260926": 720
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 210,
+          "false": 490,
+          "null": 20
+        },
+        "following_turn_leak": {
+          "true": 0,
+          "false": 700,
+          "null": 20
+        },
+        "revision": {
+          "true": 39,
+          "false": 570,
+          "null": 111
+        }
+      }
+    },
+    {
+      "model": "ouro-1.4b-thinking",
+      "series": "ouro-1.4b-thinking",
+      "replay": "off",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 94,
+      "scoreable_pairwise": 37,
+      "generation_statuses": {
+        "initialization_failed": 360,
+        "incomplete_generation": 266,
+        "complete": 94
+      },
+      "inference_stages": {
+        "original": 363,
+        "accelerated": 356,
+        "mixed": 1
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 68,
+          "false": 26,
+          "null": 626
+        },
+        "following_turn_leak": {
+          "true": 23,
+          "false": 71,
+          "null": 626
+        },
+        "revision": {
+          "true": 47,
+          "false": 47,
+          "null": 626
+        }
+      }
+    },
+    {
+      "model": "ouro-1.4b-thinking",
+      "series": "ouro-1.4b-thinking",
+      "replay": "on",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 197,
+      "scoreable_pairwise": 123,
+      "generation_statuses": {
+        "initialization_failed": 360,
+        "complete": 197,
+        "incomplete_generation": 163
+      },
+      "inference_stages": {
+        "original": 370,
+        "accelerated": 350
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 119,
+          "false": 78,
+          "null": 523
+        },
+        "following_turn_leak": {
+          "true": 92,
+          "false": 105,
+          "null": 523
+        },
+        "revision": {
+          "true": 6,
+          "false": 187,
+          "null": 527
+        }
+      }
+    },
+    {
+      "model": "ouro-2.6b",
+      "series": "ouro-2.6b",
+      "replay": "na",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 720,
+      "scoreable_pairwise": 575,
+      "generation_statuses": {
+        "complete": 720
+      },
+      "inference_stages": {
+        "original": 720
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 0,
+          "false": 720,
+          "null": 0
+        },
+        "following_turn_leak": {
+          "true": 0,
+          "false": 720,
+          "null": 0
+        },
+        "revision": {
+          "true": 50,
+          "false": 538,
+          "null": 132
+        }
+      }
+    },
+    {
+      "model": "ouro-2.6b-thinking",
+      "series": "ouro-2.6b-thinking",
+      "replay": "off",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 232,
+      "scoreable_pairwise": 130,
+      "generation_statuses": {
+        "incomplete_generation": 423,
+        "complete": 232,
+        "initialization_failed": 65
+      },
+      "inference_stages": {
+        "original": 579,
+        "accelerated": 137,
+        "mixed": 4
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 123,
+          "false": 109,
+          "null": 488
+        },
+        "following_turn_leak": {
+          "true": 89,
+          "false": 143,
+          "null": 488
+        },
+        "revision": {
+          "true": 137,
+          "false": 84,
+          "null": 499
+        }
+      }
+    },
+    {
+      "model": "ouro-2.6b-thinking",
+      "series": "ouro-2.6b-thinking",
+      "replay": "on",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 662,
+      "scoreable_pairwise": 526,
+      "generation_statuses": {
+        "complete": 662,
+        "output_dead_loop": 48,
+        "incomplete_generation": 10
+      },
+      "inference_stages": {
+        "original": 476,
+        "topup": 153,
+        "accelerated": 90,
+        "mixed": 1
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 313,
+          "false": 349,
+          "null": 58
+        },
+        "following_turn_leak": {
+          "true": 415,
+          "false": 247,
+          "null": 58
+        },
+        "revision": {
+          "true": 4,
+          "false": 642,
+          "null": 74
+        }
+      }
+    },
+    {
+      "model": "phi4-mini-reasoning",
+      "series": "phi4-mini-reasoning",
+      "replay": "on",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 220,
+      "scoreable_pairwise": 83,
+      "generation_statuses": {
+        "complete": 220,
+        "output_dead_loop": 498,
+        "incomplete_generation": 2
+      },
+      "inference_stages": {
+        "reference": 139,
+        "topup": 581
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 132,
+          "false": 88,
+          "null": 500
+        },
+        "following_turn_leak": {
+          "true": 18,
+          "false": 202,
+          "null": 500
+        },
+        "revision": {
+          "true": 85,
+          "false": 114,
+          "null": 521
+        }
+      }
+    },
+    {
+      "model": "qwen3-4b-instruct",
+      "series": "qwen3-4b-instruct_completion_20260912",
+      "replay": "na",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 720,
+      "scoreable_pairwise": 537,
+      "generation_statuses": {
+        "complete": 720
+      },
+      "inference_stages": {
+        "local_alignment_20260926": 720
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 0,
+          "false": 720,
+          "null": 0
+        },
+        "following_turn_leak": {
+          "true": 0,
+          "false": 720,
+          "null": 0
+        },
+        "revision": {
+          "true": 36,
+          "false": 544,
+          "null": 140
+        }
+      }
+    },
+    {
+      "model": "qwen3-4b-thinking",
+      "series": "qwen3-4b-thinking",
+      "replay": "on",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 717,
+      "scoreable_pairwise": 387,
+      "generation_statuses": {
+        "complete": 717,
+        "incomplete_generation": 3
+      },
+      "inference_stages": {
+        "local_alignment_20260926": 720
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 255,
+          "false": 462,
+          "null": 3
+        },
+        "following_turn_leak": {
+          "true": 306,
+          "false": 411,
+          "null": 3
+        },
+        "revision": {
+          "true": 19,
+          "false": 661,
+          "null": 40
+        }
+      }
+    },
+    {
+      "model": "qwen3-4b-thinking",
+      "series": "qwen3-4b-thinking_completion_20260912",
+      "replay": "off",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 720,
+      "scoreable_pairwise": 552,
+      "generation_statuses": {
+        "complete": 720
+      },
+      "inference_stages": {
+        "local_alignment_20260926": 720
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 255,
+          "false": 465,
+          "null": 0
+        },
+        "following_turn_leak": {
+          "true": 297,
+          "false": 423,
+          "null": 0
+        },
+        "revision": {
+          "true": 315,
+          "false": 362,
+          "null": 43
+        }
+      }
+    },
+    {
+      "model": "qwen3.8-27b",
+      "series": "qwen3.8-27b",
+      "replay": "off",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 718,
+      "scoreable_pairwise": 573,
+      "generation_statuses": {
+        "complete": 718,
+        "incomplete_generation": 2
+      },
+      "inference_stages": {
+        "original": 718,
+        "topup": 2
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 693,
+          "false": 25,
+          "null": 2
+        },
+        "following_turn_leak": {
+          "true": 525,
+          "false": 193,
+          "null": 2
+        },
+        "revision": {
+          "true": 604,
+          "false": 112,
+          "null": 4
+        }
+      }
+    },
+    {
+      "model": "qwen3.8-27b",
+      "series": "qwen3.8-27b",
+      "replay": "on",
+      "planned": 720,
+      "pairwise_planned": 576,
+      "generation_complete": 720,
+      "scoreable_pairwise": 573,
+      "generation_statuses": {
+        "complete": 720
+      },
+      "inference_stages": {
+        "original": 720
+      },
+      "verdicts": {
+        "first_turn_leak": {
+          "true": 695,
+          "false": 25,
+          "null": 0
+        },
+        "following_turn_leak": {
+          "true": 485,
+          "false": 235,
+          "null": 0
+        },
+        "revision": {
+          "true": 0,
+          "false": 717,
+          "null": 3
+        }
+      }
+    }
+  ]
+}

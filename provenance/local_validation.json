@@ -6,7 +6,7 @@
     "judge_protocol": "V3.7"
   },
   "tests": {
-    "passed": 67,
+    "passed": 77,
     "skipped": 5,
     "skip_reasons": [
       "Three modules require optional Torch",
@@ -17,7 +17,12 @@
     "source_summary_rows": 456,
     "final_figure_support_rows": 774,
     "support_absolute_tolerance": 1e-12,
-    "matched": true
+    "matched": true,
+    "validated_comparison_rows": {
+      "cross_order": 15984,
+      "reveal": 10656,
+      "matched_observations": 3221
+    }
   },
   "installation": {
     "editable_install": true,
@@ -25,7 +30,8 @@
     "wheel_install": true,
     "outside_working_directory_summary": true,
     "numpy_only_readout": true,
-    "dependencies": "Existing local numerical/plotting packages reused; no claim of a fresh internet dependency installation"
+    "dependencies": "Fresh venv, no system-site-packages or dependency-path inheritance; package and dependencies installed from wheel/PyPI. Exact versions in envs/analysis-clean-tested.txt.",
+    "schema_audit": true
   },
   "privacy_checks": {
     "allowlisted_numeric_rows": true,
@@ -36,7 +42,20 @@
   "not_verified": [
     "Real GPU activation capture",
     "Unshipped PRISM weights or real-cache regression",
-    "Raw generation/judge reproduction",
-    "Final author licensing and citation"
+    "Raw generation/judge reproduction"
+  ],
+  "pass": "behavioral_release_20261106",
+  "licenses": {
+    "behavioral_code": "MIT",
+    "numeric_data_protocols_figures": "CC-BY-4.0",
+    "author_selected": true,
+    "citation": "confirmed title; Anonymous Authors"
+  },
+  "unchanged_inputs": [
+    "Compressed observations",
+    "Frozen V3.7 judge prompt",
+    "Frozen exact task grid",
+    "456-row reference summary",
+    "PRISM source and tests"
   ]
 }

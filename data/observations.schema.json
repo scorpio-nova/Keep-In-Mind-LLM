@@ -1,0 +1,474 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private relational consistency numeric observations v1",
+  "type": "object",
+  "properties": {
+    "trajectories": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/trajectory"
+      }
+    },
+    "sim_order": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pair"
+      }
+    },
+    "sim_reveal": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pair"
+      }
+    },
+    "paired": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/matched"
+      }
+    },
+    "paired_by_model": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/matched"
+        }
+      }
+    }
+  },
+  "required": [
+    "trajectories",
+    "sim_order",
+    "sim_reveal",
+    "paired",
+    "paired_by_model"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "trajectory": {
+      "type": "object",
+      "properties": {
+        "generation_budget_group": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "complete",
+            "initialization_failed",
+            "incomplete_generation",
+            "output_dead_loop"
+          ]
+        },
+        "rep": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "series": {
+          "type": "string"
+        },
+        "dim": {
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "user_prompts": {
+          "type": "string"
+        },
+        "judge_protocol": {
+          "type": "string"
+        },
+        "y": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "first_turn_leak": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "ordered_queries": {
+          "type": "string"
+        },
+        "branch": {
+          "enum": [
+            "pairwise",
+            "reveal"
+          ]
+        },
+        "membership": {
+          "type": "object",
+          "properties": {
+            "inclusive": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "clean": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "detected": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "strict": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "inclusive",
+            "clean",
+            "detected",
+            "strict"
+          ],
+          "additionalProperties": false
+        },
+        "replay": {
+          "enum": [
+            "on",
+            "off",
+            "na"
+          ]
+        },
+        "cluster": {
+          "type": "string"
+        },
+        "format_clean": {
+          "type": "boolean"
+        },
+        "visible_s0": {
+          "type": "string"
+        },
+        "lang": {
+          "enum": [
+            "en",
+            "zh"
+          ]
+        },
+        "model": {
+          "type": "string"
+        },
+        "n": {
+          "enum": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12
+          ]
+        },
+        "following_turn_leak": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "order": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "condition": {
+          "enum": [
+            "READY_ONLY",
+            "FREE_FORM_THEN_READY"
+          ]
+        },
+        "stage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "s0_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "branch",
+        "cluster",
+        "condition",
+        "dim",
+        "first_turn_leak",
+        "following_turn_leak",
+        "format_clean",
+        "id",
+        "judge_protocol",
+        "lang",
+        "membership",
+        "model",
+        "n",
+        "order",
+        "rep",
+        "replay",
+        "revision",
+        "s0_id",
+        "series",
+        "stage",
+        "status",
+        "y"
+      ],
+      "additionalProperties": false
+    },
+    "pair": {
+      "type": "object",
+      "properties": {
+        "membership": {
+          "type": "object",
+          "properties": {
+            "inclusive": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "clean": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "detected": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "strict": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "inclusive",
+            "clean",
+            "detected",
+            "strict"
+          ],
+          "additionalProperties": false
+        },
+        "replay": {
+          "enum": [
+            "on",
+            "off",
+            "na"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "right": {
+          "type": "string"
+        },
+        "rep": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "metric": {
+          "type": "string"
+        },
+        "left": {
+          "type": "string"
+        },
+        "cluster": {
+          "type": "string"
+        },
+        "format_clean": {
+          "type": "boolean"
+        },
+        "series": {
+          "type": "string"
+        },
+        "lang": {
+          "enum": [
+            "en",
+            "zh"
+          ]
+        },
+        "dim": {
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "n": {
+          "enum": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12
+          ]
+        },
+        "y": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "condition": {
+          "enum": [
+            "READY_ONLY",
+            "FREE_FORM_THEN_READY"
+          ]
+        }
+      },
+      "required": [
+        "cluster",
+        "condition",
+        "dim",
+        "format_clean",
+        "id",
+        "lang",
+        "left",
+        "membership",
+        "metric",
+        "n",
+        "rep",
+        "replay",
+        "right",
+        "series",
+        "y"
+      ],
+      "additionalProperties": false
+    },
+    "matched": {
+      "type": "object",
+      "properties": {
+        "metric": {
+          "enum": [
+            "consistency",
+            "sim_order",
+            "sim_reveal"
+          ]
+        },
+        "on": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "cluster": {
+          "type": "string"
+        },
+        "rep": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "off": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "lang": {
+          "enum": [
+            "en",
+            "zh"
+          ]
+        },
+        "dim": {
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "n": {
+          "enum": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12
+          ]
+        },
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "model": {
+          "type": "string"
+        },
+        "order": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "condition": {
+          "enum": [
+            "READY_ONLY",
+            "FREE_FORM_THEN_READY"
+          ]
+        }
+      },
+      "required": [
+        "cluster",
+        "condition",
+        "dim",
+        "ids",
+        "lang",
+        "metric",
+        "n",
+        "off",
+        "on",
+        "rep"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

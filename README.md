@@ -5,8 +5,12 @@ with portable PRISM spatial readouts.
 
 **Release candidate; not published.** This repository has a fresh Git history.
 It contains selected source files and numeric results, not the private research
-workspace or its history. See [release status](docs/RELEASE_STATUS.md) for the
-remaining license, evidence and model-artifact work before public distribution.
+workspace or its history. Behavioral code is MIT; numeric results, frozen
+protocol artifacts and behavioral figures are CC BY 4.0. The confirmed paper
+title is **Keep in mind: Can LLMs imagine object relations without speaking?**;
+authors remain anonymous in [CITATION.cff](CITATION.cff).
+See [release status](docs/RELEASE_STATUS.md) for reproduction scope and remaining
+internal-analysis artifacts.
 
 ## Reproduce the saved behavioral results
 
@@ -21,6 +25,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[figures,dev]'
 prsc verify --root .
+prsc validate --release data/releases/paper-final-v37
 prsc summarize --release data/releases/paper-final-v37 --output artifacts/summary
 prsc figures --release data/releases/paper-final-v37 --output artifacts/figures
 pytest
@@ -31,12 +36,27 @@ after installation and do not call model or judge APIs. The package can also
 be invoked as `python -m prsc` from outside the repository after installation,
 using explicit absolute input and output paths.
 
+To inspect an exact task or score an existing answer without a model backend:
+
+```sh
+prsc prepare --grid protocols/task_grid.json --unit 1d_n2_en_READY_ONLY_r0 \
+  --arms on off --output artifacts/task-plan.json
+prsc score --episode examples/offline_episode.json --output artifacts/episode-score.json
+```
+
+See [benchmark protocol](docs/BENCHMARK_PROTOCOL.md), [metrics](docs/METRICS.md),
+[model configurations](docs/MODEL_CONFIGURATIONS.md), [schema](docs/RESULT_SCHEMA.md)
+and [figure map](paper/FIGURE_MAP.md) for definitions and exact scope.
+
 The figure command rebuilds the two disclosure panels, combined behavioral
 panel, and two replay panels. Their support CSVs are checked against the final
 paper snapshot. Final PDF snapshots are in [paper/figures](paper/figures/).
 PDF byte equality is not promised across plotting-library versions.
-The tested analysis package versions are recorded in `envs/analysis-tested.txt`
-(Python 3.13); use a separate pinned GPU environment for capture.
+The fresh isolated analysis/audit environment is recorded in
+`envs/analysis-clean-tested.txt` (Python 3.13); the earlier preparation environment
+is retained in `envs/analysis-tested.txt`. Use a separate pinned GPU environment
+for capture. For a pinned CPU setup, install the clean requirements first, then
+install this package with `python -m pip install --no-deps -e .`.
 
 This is **analysis reproduction from saved numeric observations**, not regeneration
 of model answers or rejudging of transcripts. Raw API payloads, private case
@@ -87,6 +107,7 @@ as V3.8.1 or combine them without a distinct analysis release.
 PRISM was imported from `jychen01/PRISM` commit
 `082cda80a5f469489bd44257de0868e55d63a848`; its MIT license and the vendored
 Jacobian Lens Apache-2.0 license/NOTICE are retained in [LICENSES](LICENSES/).
-The behavioral code/data licensing and final paper citation are pending author
-confirmation. This preparation snapshot does not grant a new license to those
-materials. No remote or public deployment has been configured.
+Project-original behavioral source is covered by [MIT](LICENSE); included numeric
+results, frozen protocol artifacts and behavioral figures by [CC BY 4.0](DATA_LICENSE.md).
+The citation is intentionally anonymous during review. No remote or public
+deployment has been configured.

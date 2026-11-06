@@ -1,0 +1,20 @@
+model,series,replay,planned,pairwise_planned,generation_complete,scoreable_pairwise,stages
+glm-5.2,glm52_archive,off,360,288,340,263,api:360
+glm-5.2,glm52_preserved_720,on,720,576,720,576,api:720
+glm-5.3,glm53_720_20260925,off,720,576,720,565,glm53_720_20260925:131072:160; glm53_720_20260925:8192:537; glm53_720_20260925:8192+131072:23
+glm-5.3,glm53_720_20260925,on,720,576,720,574,glm53_720_20260925:131072:160; glm53_720_20260925:8192:552; glm53_720_20260925:8192+131072:8
+huginn-3.5b,huginn-3.5b,na,720,576,708,244,original:700; topup:20
+mimo-7b,mimo-7b,on,720,576,408,270,reference:319; topup:401
+nemotron-nano-9b,nemotron-nano-9b,on,720,576,590,380,local_alignment_20260926:720
+ouro-1.4b,ouro-1.4b,na,720,576,700,544,local_alignment_20260926:720
+ouro-1.4b-thinking,ouro-1.4b-thinking,off,720,576,94,37,accelerated:356; mixed:1; original:363
+ouro-1.4b-thinking,ouro-1.4b-thinking,on,720,576,197,123,accelerated:350; original:370
+ouro-2.6b,ouro-2.6b,na,720,576,720,575,original:720
+ouro-2.6b-thinking,ouro-2.6b-thinking,off,720,576,232,130,accelerated:137; mixed:4; original:579
+ouro-2.6b-thinking,ouro-2.6b-thinking,on,720,576,662,526,accelerated:90; mixed:1; original:476; topup:153
+phi4-mini-reasoning,phi4-mini-reasoning,on,720,576,220,83,reference:139; topup:581
+qwen3-4b-instruct,qwen3-4b-instruct_completion_20260912,na,720,576,720,537,local_alignment_20260926:720
+qwen3-4b-thinking,qwen3-4b-thinking,on,720,576,717,387,local_alignment_20260926:720
+qwen3-4b-thinking,qwen3-4b-thinking_completion_20260912,off,720,576,720,552,local_alignment_20260926:720
+qwen3.8-27b,qwen3.8-27b,off,720,576,718,573,original:718; topup:2
+qwen3.8-27b,qwen3.8-27b,on,720,576,720,573,original:720

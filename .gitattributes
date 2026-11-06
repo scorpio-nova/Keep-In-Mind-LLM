@@ -2,3 +2,5 @@
 *.csv -text whitespace=cr-at-eol
 *.gz -text
 *.pdf -text
+# Preserve the downloaded official legal text, including its final blank line.
+LICENSES/CC-BY-4.0.txt whitespace=-blank-at-eof

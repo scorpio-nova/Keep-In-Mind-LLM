@@ -6,13 +6,16 @@ build-backend = "setuptools.build_meta"
 name = "private-relational-consistency"
 version = "0.1.0.dev0"
 description = "Private relational consistency: benchmark analysis and spatial readouts"
+readme = "README.md"
 requires-python = ">=3.10"
+license = {text = "MIT AND Apache-2.0"}
 dependencies = ["numpy>=1.24"]
 
 [project.optional-dependencies]
 figures = ["matplotlib>=3.8"]
 internal = ["torch>=2.1", "transformers>=4.57"]
 dev = ["pytest>=8"]
+audit = ["pypdf>=5", "PyYAML>=6", "jsonschema>=4"]
 
 [project.scripts]
 prsc = "prsc.cli:main"
@@ -20,6 +23,9 @@ prism-readout = "prism_readout.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "DATA_LICENSE.md", "LICENSES/*.txt", "LICENSES/*.md"]
 
 [tool.setuptools.package-data]
 jlens = ["data/*", "NOTICE", "LICENSE"]

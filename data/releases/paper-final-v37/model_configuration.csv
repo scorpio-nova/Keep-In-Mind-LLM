@@ -3,12 +3,12 @@ qwen3-4b-thinking,aligned-complete,on/off,32768,context_limit_minus_prompt_token
 qwen3-4b-instruct,aligned-complete,n/a,32768,context_limit_minus_prompt_tokens,0,2026,vllm,bfloat16,,cdbee75f17c01a7cc42f958dc650907174af0554,Python serializer
 nemotron-nano-9b,aligned-complete,on,131072,context_limit_minus_prompt_tokens,0,2026,vllm,bfloat16,,6533e8de2c68e4536bf7c411d7a3ce5734111476,Python serializer
 ouro-1.4b,aligned-complete,n/a,65536,context_limit_minus_prompt_tokens,0,2026,vllm,bfloat16,4,574fa66cb8bf5abdc979642d01cf2b79b16bfab1,Tokenizer Jinja
-glm-5.2,retained-historical,,,see historical provenance; not asserted uniform,,,,,,not asserted by this export,
+glm-5.2,retained-historical,preserved on; historical off label; server behavior unverified,provider controlled; not frozen,8192; unknown,0,unsupported / unset,Zhipu API; do_sample=false; historical Zhipu API; wire controls not frozen,unknown,n/a,provider alias; not pinned,API messages + reasoning_content + clear_thinking
 glm-5.3,completed-api-overlay,on/off,,mixed 8192 / 8192+131072 / 131072,0,unsupported,official API,,,provider not pinned,
-huginn-3.5b,retained-historical,,,700 slots: 1024; 5 slots: dynamic_context_limit_minus_prompt_tokens; 15 slots: dynamic_context_limit_minus_prompt_tokens,0,2026,native,,32,bb6621b65e90b6a4b9b29ef88dc83866d450470c,
-mimo-7b,retained-historical,,,see historical provenance; not asserted uniform,,,,,,not asserted by this export,
-ouro-1.4b-thinking,retained-historical,,,733 slots: 8192; 706 slots: 8192; 1 slots: 8192,0,2026,native; vllm,,4,3aaa2224253a92ca45cf2e3d427c360e1ef9c93d,
-ouro-2.6b,retained-historical,,,720 slots: 1024,0,2026,native,,4,1ed04250da1a9936042725d302e81c8fa2ab5abd,
-ouro-2.6b-thinking,retained-historical,,,see historical provenance; not asserted uniform,,,,,,not asserted by this export,
-phi4-mini-reasoning,retained-historical,,,see historical provenance; not asserted uniform,,,,,,not asserted by this export,
-qwen3.8-27b,retained-historical,,,1438 slots: 32768; 2 slots: dynamic_context_limit_minus_prompt_tokens,0,2026,native,,,1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0,
+huginn-3.5b,retained-historical,n/a,4096 in topup,700 slots: 1024; 5 slots: dynamic_context_limit_minus_prompt_tokens; 15 slots: dynamic_context_limit_minus_prompt_tokens,0,2026,native,bfloat16,32,bb6621b65e90b6a4b9b29ef88dc83866d450470c,huginn
+mimo-7b,retained-historical,on,65536 in topup,historical unknown; topup C-P,0,unset,historical unknown; topup vLLM 0.11.2 TP1,bfloat16,-,323400599af3903adc2a536d6340a23fee88d2e0,mimo
+ouro-1.4b-thinking,retained-historical,on/off,65536 in accelerated stage,733 slots: 8192; 706 slots: 8192; 1 slots: 8192,0,2026,native; vllm,bfloat16,4,3aaa2224253a92ca45cf2e3d427c360e1ef9c93d,ouro
+ouro-2.6b,retained-historical,n/a,unknown in launch manifest,720 slots: 1024,0,2026,native,bfloat16,4,1ed04250da1a9936042725d302e81c8fa2ab5abd,ouro
+ouro-2.6b-thinking,retained-historical,on/off,45000 accelerated; 65536 topup,8192; replay-on topup C-P,0,2026,native / vLLM 0.11.2 / mixed; topup TP2,bfloat16,4,f1edd81e7ac41355db670500ceaf204e0f73af68,ouro
+phi4-mini-reasoning,retained-historical,on,131072 in topup,historical unknown; topup C-P,0,unset,historical unknown; topup vLLM 0.11.2 TP1,bfloat16,-,0e3b1e2d02ee478a3743abe3f629e9c0cb722e0a,phi4
+qwen3.8-27b,retained-historical,on/off,262144 in topup,1438 slots: 32768; 2 slots: dynamic_context_limit_minus_prompt_tokens,0,2026,native,bfloat16,-,1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0,qwen38

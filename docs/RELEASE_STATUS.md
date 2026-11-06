@@ -12,8 +12,10 @@ model weights and activation caches.
 
 Before publishing:
 
-1. Choose the behavioral source-code license and data license with the authors;
-   supply the actual paper title, authors, URL/DOI and citation.
+1. Behavioral preparation is complete for numeric-analysis scope: MIT code,
+   CC BY 4.0 numeric data/figures, confirmed paper title, anonymous CFF citation,
+   protocol/metrics/configuration documentation and offline validation. See
+   `NON_PRISM_STATUS.md`. Add real bibliographic metadata only when deanonymizing.
 2. Distribute the two real PRISM bundles with hashes and checkpoint metadata,
    plus a small approved real fixture; add training/evaluation split definitions
    and the frozen head's training/selection recipe.
@@ -22,7 +24,7 @@ Before publishing:
    must not be advertised as that stronger level.
 4. Decide whether early READY/cone plots belong to this release; obtain their
    own source measurements and scripts before claiming reproduction.
-5. Review the complete public file list and licenses. PDF snapshots may carry
+5. Review the complete public file list. PDF snapshots may carry
    creation metadata; the preparation audit checks included metadata as well as
    source text. The scanner is a guardrail, not a guarantee against all secrets.
 6. During double-blind review, create a separate anonymous distribution if needed:

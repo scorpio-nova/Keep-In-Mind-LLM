@@ -47,6 +47,7 @@ thinking when available. The first-turn label uses S0-only judging. Visible
 thinking is not direct access to hidden model states. The newer V3.8.1 prompt
 is included only as a prospective protocol.
 
-Raw evidence distribution, data license and exact selected historical runtime
-details are not finalized in this preparation snapshot. Public reproducibility
-claims must stay within the included numeric analysis layer until those are ready.
+The included numeric data, frozen protocol artifacts and behavioral figures are
+CC BY 4.0; see `DATA_LICENSE.md`. Raw evidence distribution and full historical
+runtime reconstruction are outside this numeric snapshot. Public reproducibility
+claims stay within the included numeric analysis layer.
