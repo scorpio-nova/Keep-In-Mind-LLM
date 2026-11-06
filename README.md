@@ -1,0 +1,92 @@
+# Private Relational Consistency
+
+A benchmark and analysis snapshot for private relational self-consistency,
+with portable PRISM spatial readouts.
+
+**Release candidate; not published.** This repository has a fresh Git history.
+It contains selected source files and numeric results, not the private research
+workspace or its history. See [release status](docs/RELEASE_STATUS.md) for the
+remaining license, evidence and model-artifact work before public distribution.
+
+## Reproduce the saved behavioral results
+
+The included `paper-final-v37` analysis release has **13,320 planned trajectory
+slots across 13 model IDs**: the final 11,880-slot active cohort plus the completed
+1,440-slot GLM-5.3 manuscript overlay. It uses frozen **MiMo V3.7** judgments.
+Failed generations and unassessed fields remain separate; counts are not all
+successful or independently initialized observations.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[figures,dev]'
+prsc verify --root .
+prsc summarize --release data/releases/paper-final-v37 --output artifacts/summary
+prsc figures --release data/releases/paper-final-v37 --output artifacts/figures
+pytest
+```
+
+Use a new output directory on every invocation. These commands are offline
+after installation and do not call model or judge APIs. The package can also
+be invoked as `python -m prsc` from outside the repository after installation,
+using explicit absolute input and output paths.
+
+The figure command rebuilds the two disclosure panels, combined behavioral
+panel, and two replay panels. Their support CSVs are checked against the final
+paper snapshot. Final PDF snapshots are in [paper/figures](paper/figures/).
+PDF byte equality is not promised across plotting-library versions.
+The tested analysis package versions are recorded in `envs/analysis-tested.txt`
+(Python 3.13); use a separate pinned GPU environment for capture.
+
+This is **analysis reproduction from saved numeric observations**, not regeneration
+of model answers or rejudging of transcripts. Raw API payloads, private case
+browser copies and experimental operations records are excluded. See
+[data card](data/DATA_CARD.md) and [reproduction scope](docs/REPRODUCTION.md).
+
+## Internal spatial readouts
+
+PRISM's `prism_readout` package supplies frozen 1D/2D relation heads, portable
+bundle loading and a cache-reading CLI. Cached readout requires only NumPy;
+new backbone capture is optional and requires a separately validated Torch /
+Transformers environment.
+
+```sh
+prism-readout --help
+# Once the separately distributed model bundle and hidden array are available:
+prism-readout predict --bundle models/1d --hidden hidden.npy \
+  --queries queries.json --input-kind sequence --output artifacts/predictions.json
+```
+
+**The trained weights, real hidden caches and 27B backbone are not included.**
+No download URL is invented. See [readout usage](docs/prism_readout.md) and
+[artifact registry](models/ARTIFACTS.json). The existing code reads the answer-pre
+W4 window at zero-based block 35 using a 512-dimensional gradient subspace;
+this is distinct from READY-position cone plots.
+
+## Layout
+
+```text
+src/prsc/                  task prompts, scoring, frozen-result statistics, plots
+src/prism_readout/          portable 1D/2D relation readout
+src/jlens/                 Jacobian lens and Qwen adapters, with upstream notices
+protocols/                 frozen V3.7 prompt and exact task grid
+data/releases/             curated numeric release and reference support tables
+paper/figures/             final behavioral panels only
+scripts/                   PRISM lens diagnostics; require separate data/weights
+provenance/                source hashes and upstream verification records
+tests/                     offline and optional Torch tests
+docs/                      methods, reproduction limits and release handoff
+```
+
+Current `prsc.judge_prompts` is the separately versioned **V3.8.1 candidate**.
+It did not produce this release's results. Never relabel existing V3.7 verdicts
+as V3.8.1 or combine them without a distinct analysis release.
+
+## Provenance and licensing
+
+PRISM was imported from `jychen01/PRISM` commit
+`082cda80a5f469489bd44257de0868e55d63a848`; its MIT license and the vendored
+Jacobian Lens Apache-2.0 license/NOTICE are retained in [LICENSES](LICENSES/).
+The behavioral code/data licensing and final paper citation are pending author
+confirmation. This preparation snapshot does not grant a new license to those
+materials. No remote or public deployment has been configured.

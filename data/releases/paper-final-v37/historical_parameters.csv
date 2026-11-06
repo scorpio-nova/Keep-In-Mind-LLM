@@ -1,0 +1,10 @@
+model,replay,temperature,request_seed,output_cap,context_limit,steps,reasoning_effort,backend,dtype,template,revision_evidence,revision_scope,source_config
+qwen3.8-27b,on/off,0,2026,32768; topup new turns C-P,262144 in topup,-,medium,native,bfloat16,qwen38,1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0,batch indicated by source_config,B01
+mimo-7b,on,0,unset,historical unknown; topup C-P,65536 in topup,-,not explicitly set,historical unknown; topup vLLM 0.11.2 TP1,bfloat16,mimo,323400599af3903adc2a536d6340a23fee88d2e0,topup only; historical revision unknown,T06
+phi4-mini-reasoning,on,0,unset,historical unknown; topup C-P,131072 in topup,-,not explicitly set,historical unknown; topup vLLM 0.11.2 TP1,bfloat16,phi4,0e3b1e2d02ee478a3743abe3f629e9c0cb722e0a,topup only; historical revision unknown,T08
+ouro-2.6b,n/a,0,2026,1024,unknown in launch manifest,4,n/a,native,bfloat16,ouro,1ed04250da1a9936042725d302e81c8fa2ab5abd,batch indicated by source_config,B04
+ouro-1.4b-thinking,on/off,0,2026,8192,65536 in accelerated stage,4,n/a,native / vLLM 0.11.2 / mixed,bfloat16,ouro,3aaa2224253a92ca45cf2e3d427c360e1ef9c93d,batch indicated by source_config,B05
+ouro-2.6b-thinking,on/off,0,2026,8192; replay-on topup C-P,45000 accelerated; 65536 topup,4,n/a,native / vLLM 0.11.2 / mixed; topup TP2,bfloat16,ouro,f1edd81e7ac41355db670500ceaf204e0f73af68,batch indicated by source_config,B10
+huginn-3.5b,n/a,0,2026,1024; topup C-P,4096 in topup,32,n/a,native,bfloat16,huginn,bb6621b65e90b6a4b9b29ef88dc83866d450470c,batch indicated by source_config,B16
+glm-5.2,preserved on,0,unsupported / unset,8192,provider controlled; not frozen,n/a,max,Zhipu API; do_sample=false,unknown,API messages + reasoning_content + clear_thinking,provider alias; not pinned,not pinned,API
+glm-5.2,historical off label; server behavior unverified,0,unsupported / unset,unknown,provider controlled; not frozen,n/a,unknown,historical Zhipu API; wire controls not frozen,unknown,API messages + reasoning_content + clear_thinking,provider alias; not pinned,not pinned,H05

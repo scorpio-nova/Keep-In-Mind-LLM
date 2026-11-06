@@ -1,0 +1,89 @@
+{
+  "qwen3-4b-thinking": {
+    "tokenizer_template_used": false,
+    "renderer_source": "src/runner.py",
+    "renderer_sha256": "1a5f474ae443b0b9b4aa0bb18a638ef773a7c31ee8a1f34191b5c85a152e9ede",
+    "transformers_version": "4.56.2",
+    "evidence_sha256": "a82a6e5ce429c0fbadff48f42bbf95326ecf5ef73d0105fc05388ad41a0f2d2d",
+    "tokenizer_template_sha256": "3802169b2a02b81e6adb7ab4f64f91ff02db753c8c3a64a01c35192d3a61d8d7",
+    "raw_python_format": {
+      "name": "chatml",
+      "prefix": "",
+      "system": "<|im_start|>system\n{content}<|im_end|>\n",
+      "user": "<|im_start|>user\n{content}<|im_end|>\n",
+      "assistant": "<|im_start|>assistant\n{content}<|im_end|>\n",
+      "assistant_cot": "<|im_start|>assistant\n<think>\n{cot}\n</think>\n\n{content}<|im_end|>\n",
+      "gen_prefix": "<|im_start|>assistant\n",
+      "think_open": "<think>\n",
+      "stop": [
+        "<|im_end|>"
+      ]
+    },
+    "rendered_prompt_sha256": {
+      "True": "1cc23c051dba867de9227ee9bbad38308073ba64ee325b4d59bbcd225fc7e6c1",
+      "False": "b902d68c15bcea0335e4167821eb33f2132e3e5030ffb7439cf94a420f0ba73d"
+    }
+  },
+  "qwen3-4b-instruct": {
+    "tokenizer_template_used": false,
+    "renderer_source": "src/runner.py",
+    "renderer_sha256": "1a5f474ae443b0b9b4aa0bb18a638ef773a7c31ee8a1f34191b5c85a152e9ede",
+    "transformers_version": "4.56.2",
+    "evidence_sha256": "3c3f5a019a8fe08f9b1f266d1a5aef1303febe43dd6230fb106e4e25de5cc827",
+    "tokenizer_template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "raw_python_format": {
+      "name": "chatml",
+      "prefix": "",
+      "system": "<|im_start|>system\n{content}<|im_end|>\n",
+      "user": "<|im_start|>user\n{content}<|im_end|>\n",
+      "assistant": "<|im_start|>assistant\n{content}<|im_end|>\n",
+      "assistant_cot": "<|im_start|>assistant\n<think>\n{cot}\n</think>\n\n{content}<|im_end|>\n",
+      "gen_prefix": "<|im_start|>assistant\n",
+      "think_open": "<think>\n",
+      "stop": [
+        "<|im_end|>"
+      ]
+    },
+    "rendered_prompt_sha256": {
+      "False": "88fc939f61fcd6890764f9b20b1af8cf66afdb1b24a60474334b3a879b71da8e"
+    }
+  },
+  "nemotron-nano-9b": {
+    "tokenizer_template_used": false,
+    "renderer_source": "src/runner.py",
+    "renderer_sha256": "1a5f474ae443b0b9b4aa0bb18a638ef773a7c31ee8a1f34191b5c85a152e9ede",
+    "transformers_version": "4.56.2",
+    "evidence_sha256": "c30e46c60bd7b68c41284d96b12fd59d5239b867fd687ae0c87e06f5a3cc5a0e",
+    "tokenizer_template_sha256": "b7a3a520a4bc1beae6a25d615f9215580df8eea926f488256c2bef74039433c0",
+    "raw_python_format": {
+      "name": "nemotron",
+      "prefix": "",
+      "system": "<SPECIAL_10>System\n{content}\n",
+      "user": "<SPECIAL_11>User\n{content}\n",
+      "assistant": "<SPECIAL_11>Assistant\n{content}\n<SPECIAL_12>\n",
+      "assistant_cot": "<SPECIAL_11>Assistant\n<think>\n{cot}\n</think>\n{content}\n<SPECIAL_12>\n",
+      "gen_prefix": "<SPECIAL_11>Assistant\n",
+      "think_open": "<think>\n",
+      "stop": [
+        "<SPECIAL_12>",
+        "<SPECIAL_11>"
+      ]
+    },
+    "rendered_prompt_sha256": {
+      "True": "b1afe2c273653787a874d4bd7a64f3b2339e9ef696380f040d89f04a09c34cb6",
+      "False": "5e8cec2899d5124515823a1c9ce81722a90d7b9688cca0c4168dd32c44719cd2"
+    }
+  },
+  "ouro-1.4b": {
+    "tokenizer_template_used": true,
+    "renderer_source": "src/native_prompts.py",
+    "renderer_sha256": "548475ee1868d2b8d09ba15afbde0191ff61d755b602dfa8052f2f1bf754e0b4",
+    "transformers_version": "4.56.2",
+    "evidence_sha256": "18ca1d3a3774a4253781faa18d49bf50fe5124853b5bf9bdc5b5e115e7214963",
+    "tokenizer_template_sha256": "609d03c963c8d8d0519c9212df62280bc6dd561013259c3b6cd0ee43f7910f58",
+    "raw_python_format": null,
+    "rendered_prompt_sha256": {
+      "False": "88fc939f61fcd6890764f9b20b1af8cf66afdb1b24a60474334b3a879b71da8e"
+    }
+  }
+}

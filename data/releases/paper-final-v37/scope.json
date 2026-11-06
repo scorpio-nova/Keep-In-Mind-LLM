@@ -1,0 +1,36 @@
+{
+  "release_id": "paper-final-v37",
+  "schema_version": 1,
+  "total_trajectory_slots": 13320,
+  "base_active_slots": 11880,
+  "glm53_overlay_slots": 1440,
+  "model_ids": 13,
+  "judge_protocol": "v3.7-explicit-possibility-example-candidate",
+  "judge_model": "mimo-v2.5-pro",
+  "judge_prompt_sha256": "d631c7bbc44e64bfbb56918254b0f1a4e63a4894376950d6100bb857ca0baab2",
+  "source_observations_sha256": "f1c68418a4fc844e5b9cb9dcbe6262e00a352a5827ffe88314da573e042d5f1f",
+  "source_index_sha256": "5625b05333bcf9a4fbb232956fc9a3b130282fce63758d1b0304625992f6abbb",
+  "glm53_input_hashes": {
+    "records.json": "d96690885c5f868aabadb10dc70bbaa5b91b36ff8ed28f302599119ae32c75cd",
+    "mapping.json": "ef709b902fd7924fe29bf0e21c5d994b50d1ee2472a5ebe974cce4f4093ece92",
+    "manifest.json": "04af26d435086c9f24a585efcbac1435a88973c3f072f320ddf716bf165787c0",
+    "completion_audit.json": "88e5426f37ef086ba653c2cb33888591f932cd4c4cdc9138bd5e4816249fe177",
+    "index.json": "1b426a98903c0bdbe1506b94ebd7af042239c70330e4725d276edb539b26da6a"
+  },
+  "glm53_generation_budget_groups": {
+    "8192": 1089,
+    "8192+131072": 31,
+    "131072": 320
+  },
+  "filters": {
+    "figure3": "2D; replay ON/native; all three verdicts false; both agreement endpoints qualify",
+    "figure4": "inclusive; matched support only for the two Qwen models; other models descriptive"
+  },
+  "limitations": [
+    "Four complete local alignment cohorts replaced earlier results; five partial reruns excluded from replacement.",
+    "Some retained model cohorts mix historical budgets or backends; see model_configuration.csv.",
+    "GLM-5.3 combines 8192 and 131072 output budgets; replay comparison is descriptive.",
+    "This release reproduces analysis from numeric observations, not raw generation or paid judge calls.",
+    "Bounded-completion envelopes in descriptive figures are not confidence intervals."
+  ]
+}

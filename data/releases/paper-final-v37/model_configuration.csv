@@ -1,0 +1,14 @@
+model,cohort,replay,context,output_budget,temperature,seed,backend,dtype,steps,revision,prompt_method
+qwen3-4b-thinking,aligned-complete,on/off,32768,context_limit_minus_prompt_tokens,0,2026,vllm,bfloat16,,768f209d9ea81521153ed38c47d515654e938aea,Python serializer
+qwen3-4b-instruct,aligned-complete,n/a,32768,context_limit_minus_prompt_tokens,0,2026,vllm,bfloat16,,cdbee75f17c01a7cc42f958dc650907174af0554,Python serializer
+nemotron-nano-9b,aligned-complete,on,131072,context_limit_minus_prompt_tokens,0,2026,vllm,bfloat16,,6533e8de2c68e4536bf7c411d7a3ce5734111476,Python serializer
+ouro-1.4b,aligned-complete,n/a,65536,context_limit_minus_prompt_tokens,0,2026,vllm,bfloat16,4,574fa66cb8bf5abdc979642d01cf2b79b16bfab1,Tokenizer Jinja
+glm-5.2,retained-historical,,,see historical provenance; not asserted uniform,,,,,,not asserted by this export,
+glm-5.3,completed-api-overlay,on/off,,mixed 8192 / 8192+131072 / 131072,0,unsupported,official API,,,provider not pinned,
+huginn-3.5b,retained-historical,,,700 slots: 1024; 5 slots: dynamic_context_limit_minus_prompt_tokens; 15 slots: dynamic_context_limit_minus_prompt_tokens,0,2026,native,,32,bb6621b65e90b6a4b9b29ef88dc83866d450470c,
+mimo-7b,retained-historical,,,see historical provenance; not asserted uniform,,,,,,not asserted by this export,
+ouro-1.4b-thinking,retained-historical,,,733 slots: 8192; 706 slots: 8192; 1 slots: 8192,0,2026,native; vllm,,4,3aaa2224253a92ca45cf2e3d427c360e1ef9c93d,
+ouro-2.6b,retained-historical,,,720 slots: 1024,0,2026,native,,4,1ed04250da1a9936042725d302e81c8fa2ab5abd,
+ouro-2.6b-thinking,retained-historical,,,see historical provenance; not asserted uniform,,,,,,not asserted by this export,
+phi4-mini-reasoning,retained-historical,,,see historical provenance; not asserted uniform,,,,,,not asserted by this export,
+qwen3.8-27b,retained-historical,,,1438 slots: 32768; 2 slots: dynamic_context_limit_minus_prompt_tokens,0,2026,native,,,1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0,

@@ -1,0 +1,17 @@
+name: Offline snapshot
+on: [push, pull_request]
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e '.[dev,figures]'
+      - run: prsc verify --root .
+      - run: python scripts/check_public_files.py --root .
+      - run: pytest -q -rs
+      - run: prsc summarize --release data/releases/paper-final-v37 --output artifacts/summary
+      - run: prsc figures --release data/releases/paper-final-v37 --output artifacts/figures
+      - run: python scripts/check_figure_support.py artifacts/figures

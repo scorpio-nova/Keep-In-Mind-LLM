@@ -1,0 +1,27 @@
+model,family,metric,n_points,planned_n_points,n_values,retained_observations,mean_available_n
+Qwen3-4B Instruct,nonrecurrent,consistency,8,8,"[3, 4, 5, 6, 7, 8, 10, 12]",189,0.06061507936507936
+Qwen3-4B Thinking,nonrecurrent,consistency,6,8,"[4, 5, 7, 8, 10, 12]",20,0.7435483870967742
+Qwen3.8-27B,nonrecurrent,consistency,1,8,[5],1,1.0
+MiMo-7B,nonrecurrent,consistency,1,8,[4],2,0.5
+Nemotron-Nano-9B,nonrecurrent,consistency,8,8,"[3, 4, 5, 6, 7, 8, 10, 12]",19,0.4004464285714286
+Phi-4-mini-reasoning,nonrecurrent,consistency,0,8,[],0,
+Huginn-3.5B,looped,consistency,6,8,"[3, 6, 7, 8, 10, 12]",28,0.16666666666666666
+Ouro-1.4B,looped,consistency,8,8,"[3, 4, 5, 6, 7, 8, 10, 12]",130,0.18544930033416873
+Ouro-2.6B,looped,consistency,8,8,"[3, 4, 5, 6, 7, 8, 10, 12]",206,0.12159764096054163
+Ouro-1.4B-Thinking,looped,consistency,1,8,[10],1,0.0
+Ouro-2.6B-Thinking,looped,consistency,7,8,"[3, 4, 6, 7, 8, 10, 12]",12,0.43333333333333335
+GLM-5.2,api,consistency,0,8,[],0,
+GLM-5.3,api,consistency,6,8,"[3, 4, 5, 6, 8, 12]",10,1.0
+Qwen3-4B Instruct,nonrecurrent,sim_order,8,8,"[3, 4, 5, 6, 7, 8, 10, 12]",223,0.3218931218196771
+Qwen3-4B Thinking,nonrecurrent,sim_order,3,8,"[5, 10, 12]",10,0.24808873044167162
+Qwen3.8-27B,nonrecurrent,sim_order,0,8,[],0,
+MiMo-7B,nonrecurrent,sim_order,1,8,[4],1,0.3333333333333333
+Nemotron-Nano-9B,nonrecurrent,sim_order,3,8,"[3, 4, 8]",3,0.21428571428571427
+Phi-4-mini-reasoning,nonrecurrent,sim_order,0,8,[],0,
+Huginn-3.5B,looped,sim_order,4,8,"[3, 7, 8, 10]",36,0.4412698412698413
+Ouro-1.4B,looped,sim_order,8,8,"[3, 4, 5, 6, 7, 8, 10, 12]",147,0.4938150471032449
+Ouro-2.6B,looped,sim_order,8,8,"[3, 4, 5, 6, 7, 8, 10, 12]",250,0.36521858992157025
+Ouro-1.4B-Thinking,looped,sim_order,0,8,[],0,
+Ouro-2.6B-Thinking,looped,sim_order,0,8,[],0,
+GLM-5.2,api,sim_order,0,8,[],0,
+GLM-5.3,api,sim_order,3,8,"[3, 8, 12]",3,0.4444444444444444

@@ -1,0 +1,42 @@
+{
+  "status": "local_preparation_verified_not_published",
+  "scope": {
+    "trajectory_slots": 13320,
+    "model_ids": 13,
+    "judge_protocol": "V3.7"
+  },
+  "tests": {
+    "passed": 67,
+    "skipped": 5,
+    "skip_reasons": [
+      "Three modules require optional Torch",
+      "Two tests require unshipped historical PRISM artifacts"
+    ]
+  },
+  "behavioral_regression": {
+    "source_summary_rows": 456,
+    "final_figure_support_rows": 774,
+    "support_absolute_tolerance": 1e-12,
+    "matched": true
+  },
+  "installation": {
+    "editable_install": true,
+    "wheel_built": true,
+    "wheel_install": true,
+    "outside_working_directory_summary": true,
+    "numpy_only_readout": true,
+    "dependencies": "Existing local numerical/plotting packages reused; no claim of a fresh internet dependency installation"
+  },
+  "privacy_checks": {
+    "allowlisted_numeric_rows": true,
+    "configured_private_path_and_token_scan": "passed",
+    "pdf_metadata_and_extracted_text": "checked; no configured private-path/token findings",
+    "git_history": "new independent repository; parent history excluded"
+  },
+  "not_verified": [
+    "Real GPU activation capture",
+    "Unshipped PRISM weights or real-cache regression",
+    "Raw generation/judge reproduction",
+    "Final author licensing and citation"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "build": "pip wheel --no-deps --no-build-isolation --no-index",
+  "install": "isolated venv; --no-deps --no-index; inherited system dependencies",
+  "installed_import": true,
+  "numpy_only_readout_import": true,
+  "console_entrypoint": true,
+  "optional_adapter_import": true,
+  "synthetic_prediction": true,
+  "python": "3.12.11",
+  "numpy": "2.3.3",
+  "wheel": "prism_jlens-0.1.0-py3-none-any.whl"
+}

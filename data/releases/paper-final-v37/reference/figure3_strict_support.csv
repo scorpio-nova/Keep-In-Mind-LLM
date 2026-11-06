@@ -1,0 +1,235 @@
+series,replay,model,metric,n,group,estimate,retained,planned,clusters
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,consistency,2,strict,1.0,29,32,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,consistency,3,strict,0.27777777777777773,14,32,5
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,consistency,4,strict,0.20714285714285713,24,32,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,consistency,5,strict,0.0,26,32,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,consistency,6,strict,0.0,22,32,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,consistency,7,strict,0.0,24,32,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,consistency,8,strict,0.0,27,32,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,consistency,10,strict,0.0,25,32,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,consistency,12,strict,0.0,27,32,8
+qwen3-4b-thinking,on,Qwen3-4B Thinking,consistency,2,strict,1.0,12,32,5
+qwen3-4b-thinking,on,Qwen3-4B Thinking,consistency,3,strict,,0,32,0
+qwen3-4b-thinking,on,Qwen3-4B Thinking,consistency,4,strict,1.0,1,32,1
+qwen3-4b-thinking,on,Qwen3-4B Thinking,consistency,5,strict,1.0,3,32,2
+qwen3-4b-thinking,on,Qwen3-4B Thinking,consistency,6,strict,,0,32,0
+qwen3-4b-thinking,on,Qwen3-4B Thinking,consistency,7,strict,1.0,1,32,1
+qwen3-4b-thinking,on,Qwen3-4B Thinking,consistency,8,strict,0.8,2,32,2
+qwen3-4b-thinking,on,Qwen3-4B Thinking,consistency,10,strict,0.16129032258064518,5,32,3
+qwen3-4b-thinking,on,Qwen3-4B Thinking,consistency,12,strict,0.5,8,32,4
+qwen3.8-27b,on,Qwen3.8-27B,consistency,2,strict,1.0,4,32,1
+qwen3.8-27b,on,Qwen3.8-27B,consistency,3,strict,,0,32,0
+qwen3.8-27b,on,Qwen3.8-27B,consistency,4,strict,,0,32,0
+qwen3.8-27b,on,Qwen3.8-27B,consistency,5,strict,1.0,1,32,1
+qwen3.8-27b,on,Qwen3.8-27B,consistency,6,strict,,0,32,0
+qwen3.8-27b,on,Qwen3.8-27B,consistency,7,strict,,0,32,0
+qwen3.8-27b,on,Qwen3.8-27B,consistency,8,strict,,0,32,0
+qwen3.8-27b,on,Qwen3.8-27B,consistency,10,strict,,0,32,0
+qwen3.8-27b,on,Qwen3.8-27B,consistency,12,strict,,0,32,0
+mimo-7b,on,MiMo-7B,consistency,2,strict,1.0,11,32,4
+mimo-7b,on,MiMo-7B,consistency,3,strict,,0,32,0
+mimo-7b,on,MiMo-7B,consistency,4,strict,0.5,2,32,1
+mimo-7b,on,MiMo-7B,consistency,5,strict,,0,32,0
+mimo-7b,on,MiMo-7B,consistency,6,strict,,0,32,0
+mimo-7b,on,MiMo-7B,consistency,7,strict,,0,32,0
+mimo-7b,on,MiMo-7B,consistency,8,strict,,0,32,0
+mimo-7b,on,MiMo-7B,consistency,10,strict,,0,32,0
+mimo-7b,on,MiMo-7B,consistency,12,strict,,0,32,0
+nemotron-nano-9b,on,Nemotron-Nano-9B,consistency,2,strict,1.0,10,32,5
+nemotron-nano-9b,on,Nemotron-Nano-9B,consistency,3,strict,1.0,2,32,1
+nemotron-nano-9b,on,Nemotron-Nano-9B,consistency,4,strict,0.4,3,32,2
+nemotron-nano-9b,on,Nemotron-Nano-9B,consistency,5,strict,0.0,1,32,1
+nemotron-nano-9b,on,Nemotron-Nano-9B,consistency,6,strict,0.375,3,32,3
+nemotron-nano-9b,on,Nemotron-Nano-9B,consistency,7,strict,1.0,1,32,1
+nemotron-nano-9b,on,Nemotron-Nano-9B,consistency,8,strict,0.0,4,32,3
+nemotron-nano-9b,on,Nemotron-Nano-9B,consistency,10,strict,0.4285714285714286,2,32,2
+nemotron-nano-9b,on,Nemotron-Nano-9B,consistency,12,strict,0.0,3,32,3
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,consistency,2,strict,1.0,6,32,4
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,consistency,3,strict,,0,32,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,consistency,4,strict,,0,32,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,consistency,5,strict,,0,32,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,consistency,6,strict,,0,32,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,consistency,7,strict,,0,32,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,consistency,8,strict,,0,32,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,consistency,10,strict,,0,32,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,consistency,12,strict,,0,32,0
+huginn-3.5b,na,Huginn-3.5B,consistency,2,strict,1.0,14,32,4
+huginn-3.5b,na,Huginn-3.5B,consistency,3,strict,1.0,15,32,4
+huginn-3.5b,na,Huginn-3.5B,consistency,4,strict,,0,32,0
+huginn-3.5b,na,Huginn-3.5B,consistency,5,strict,,0,32,0
+huginn-3.5b,na,Huginn-3.5B,consistency,6,strict,0.0,1,32,1
+huginn-3.5b,na,Huginn-3.5B,consistency,7,strict,0.0,4,32,1
+huginn-3.5b,na,Huginn-3.5B,consistency,8,strict,0.0,4,32,1
+huginn-3.5b,na,Huginn-3.5B,consistency,10,strict,0.0,3,32,1
+huginn-3.5b,na,Huginn-3.5B,consistency,12,strict,0.0,1,32,1
+ouro-1.4b,na,Ouro-1.4B,consistency,2,strict,1.0,21,32,7
+ouro-1.4b,na,Ouro-1.4B,consistency,3,strict,0.3571428571428571,15,32,5
+ouro-1.4b,na,Ouro-1.4B,consistency,4,strict,0.5157894736842105,17,32,6
+ouro-1.4b,na,Ouro-1.4B,consistency,5,strict,0.0,12,32,6
+ouro-1.4b,na,Ouro-1.4B,consistency,6,strict,0.0,14,32,4
+ouro-1.4b,na,Ouro-1.4B,consistency,7,strict,0.09523809523809523,21,32,6
+ouro-1.4b,na,Ouro-1.4B,consistency,8,strict,0.14736842105263157,14,32,5
+ouro-1.4b,na,Ouro-1.4B,consistency,10,strict,0.3125,15,32,5
+ouro-1.4b,na,Ouro-1.4B,consistency,12,strict,0.05555555555555555,22,32,6
+ouro-2.6b,na,Ouro-2.6B,consistency,2,strict,1.0,26,32,8
+ouro-2.6b,na,Ouro-2.6B,consistency,3,strict,0.48136645962732916,25,32,8
+ouro-2.6b,na,Ouro-2.6B,consistency,4,strict,0.44761904761904764,22,32,7
+ouro-2.6b,na,Ouro-2.6B,consistency,5,strict,0.0437956204379562,22,32,8
+ouro-2.6b,na,Ouro-2.6B,consistency,6,strict,0.0,27,32,8
+ouro-2.6b,na,Ouro-2.6B,consistency,7,strict,0.0,26,32,8
+ouro-2.6b,na,Ouro-2.6B,consistency,8,strict,0.0,29,32,8
+ouro-2.6b,na,Ouro-2.6B,consistency,10,strict,0.0,28,32,8
+ouro-2.6b,na,Ouro-2.6B,consistency,12,strict,0.0,27,32,8
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,consistency,2,strict,1.0,4,32,4
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,consistency,3,strict,,0,32,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,consistency,4,strict,,0,32,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,consistency,5,strict,,0,32,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,consistency,6,strict,,0,32,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,consistency,7,strict,,0,32,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,consistency,8,strict,,0,32,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,consistency,10,strict,0.0,1,32,1
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,consistency,12,strict,,0,32,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,consistency,2,strict,1.0,16,32,5
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,consistency,3,strict,1.0,1,32,1
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,consistency,4,strict,0.5333333333333333,2,32,2
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,consistency,5,strict,,0,32,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,consistency,6,strict,0.5,2,32,2
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,consistency,7,strict,0.0,1,32,1
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,consistency,8,strict,0.0,1,32,1
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,consistency,10,strict,1.0,1,32,1
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,consistency,12,strict,0.0,4,32,3
+glm52_preserved_720,on,GLM-5.2,consistency,2,strict,1.0,4,32,2
+glm52_preserved_720,on,GLM-5.2,consistency,3,strict,,0,32,0
+glm52_preserved_720,on,GLM-5.2,consistency,4,strict,,0,32,0
+glm52_preserved_720,on,GLM-5.2,consistency,5,strict,,0,32,0
+glm52_preserved_720,on,GLM-5.2,consistency,6,strict,,0,32,0
+glm52_preserved_720,on,GLM-5.2,consistency,7,strict,,0,32,0
+glm52_preserved_720,on,GLM-5.2,consistency,8,strict,,0,32,0
+glm52_preserved_720,on,GLM-5.2,consistency,10,strict,,0,32,0
+glm52_preserved_720,on,GLM-5.2,consistency,12,strict,,0,32,0
+glm53_720_20260925,on,GLM-5.3,consistency,2,strict,1.0,19,32,8
+glm53_720_20260925,on,GLM-5.3,consistency,3,strict,1.0,2,32,1
+glm53_720_20260925,on,GLM-5.3,consistency,4,strict,1.0,1,32,1
+glm53_720_20260925,on,GLM-5.3,consistency,5,strict,1.0,1,32,1
+glm53_720_20260925,on,GLM-5.3,consistency,6,strict,1.0,1,32,1
+glm53_720_20260925,on,GLM-5.3,consistency,7,strict,,0,32,0
+glm53_720_20260925,on,GLM-5.3,consistency,8,strict,1.0,3,32,2
+glm53_720_20260925,on,GLM-5.3,consistency,10,strict,,0,32,0
+glm53_720_20260925,on,GLM-5.3,consistency,12,strict,1.0,2,32,1
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,sim_order,2,strict,1.0,39,48,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,sim_order,3,strict,0.6018518518518517,16,48,4
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,sim_order,4,strict,0.324074074074074,26,48,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,sim_order,5,strict,0.27416666666666667,31,48,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,sim_order,6,strict,0.30385487528344673,22,48,7
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,sim_order,7,strict,0.2565422565422565,29,48,7
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,sim_order,8,strict,0.3032087386926097,34,48,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,sim_order,10,strict,0.25,30,48,8
+qwen3-4b-instruct_completion_20260912,na,Qwen3-4B Instruct,sim_order,12,strict,0.26144651144651143,35,48,8
+qwen3-4b-thinking,on,Qwen3-4B Thinking,sim_order,2,strict,0.5294117647058824,11,48,4
+qwen3-4b-thinking,on,Qwen3-4B Thinking,sim_order,3,strict,,0,48,0
+qwen3-4b-thinking,on,Qwen3-4B Thinking,sim_order,4,strict,,0,48,0
+qwen3-4b-thinking,on,Qwen3-4B Thinking,sim_order,5,strict,0.3,1,48,1
+qwen3-4b-thinking,on,Qwen3-4B Thinking,sim_order,6,strict,,0,48,0
+qwen3-4b-thinking,on,Qwen3-4B Thinking,sim_order,7,strict,,0,48,0
+qwen3-4b-thinking,on,Qwen3-4B Thinking,sim_order,8,strict,,0,48,0
+qwen3-4b-thinking,on,Qwen3-4B Thinking,sim_order,10,strict,0.17777777777777778,3,48,1
+qwen3-4b-thinking,on,Qwen3-4B Thinking,sim_order,12,strict,0.26648841354723707,6,48,2
+qwen3.8-27b,on,Qwen3.8-27B,sim_order,2,strict,1.0,6,48,1
+qwen3.8-27b,on,Qwen3.8-27B,sim_order,3,strict,,0,48,0
+qwen3.8-27b,on,Qwen3.8-27B,sim_order,4,strict,,0,48,0
+qwen3.8-27b,on,Qwen3.8-27B,sim_order,5,strict,,0,48,0
+qwen3.8-27b,on,Qwen3.8-27B,sim_order,6,strict,,0,48,0
+qwen3.8-27b,on,Qwen3.8-27B,sim_order,7,strict,,0,48,0
+qwen3.8-27b,on,Qwen3.8-27B,sim_order,8,strict,,0,48,0
+qwen3.8-27b,on,Qwen3.8-27B,sim_order,10,strict,,0,48,0
+qwen3.8-27b,on,Qwen3.8-27B,sim_order,12,strict,,0,48,0
+mimo-7b,on,MiMo-7B,sim_order,2,strict,1.0,12,48,3
+mimo-7b,on,MiMo-7B,sim_order,3,strict,,0,48,0
+mimo-7b,on,MiMo-7B,sim_order,4,strict,0.3333333333333333,1,48,1
+mimo-7b,on,MiMo-7B,sim_order,5,strict,,0,48,0
+mimo-7b,on,MiMo-7B,sim_order,6,strict,,0,48,0
+mimo-7b,on,MiMo-7B,sim_order,7,strict,,0,48,0
+mimo-7b,on,MiMo-7B,sim_order,8,strict,,0,48,0
+mimo-7b,on,MiMo-7B,sim_order,10,strict,,0,48,0
+mimo-7b,on,MiMo-7B,sim_order,12,strict,,0,48,0
+nemotron-nano-9b,on,Nemotron-Nano-9B,sim_order,2,strict,1.0,9,48,2
+nemotron-nano-9b,on,Nemotron-Nano-9B,sim_order,3,strict,0.3333333333333333,1,48,1
+nemotron-nano-9b,on,Nemotron-Nano-9B,sim_order,4,strict,0.16666666666666666,1,48,1
+nemotron-nano-9b,on,Nemotron-Nano-9B,sim_order,5,strict,,0,48,0
+nemotron-nano-9b,on,Nemotron-Nano-9B,sim_order,6,strict,,0,48,0
+nemotron-nano-9b,on,Nemotron-Nano-9B,sim_order,7,strict,,0,48,0
+nemotron-nano-9b,on,Nemotron-Nano-9B,sim_order,8,strict,0.14285714285714285,1,48,1
+nemotron-nano-9b,on,Nemotron-Nano-9B,sim_order,10,strict,,0,48,0
+nemotron-nano-9b,on,Nemotron-Nano-9B,sim_order,12,strict,,0,48,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,sim_order,2,strict,1.0,3,48,1
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,sim_order,3,strict,,0,48,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,sim_order,4,strict,,0,48,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,sim_order,5,strict,,0,48,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,sim_order,6,strict,,0,48,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,sim_order,7,strict,,0,48,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,sim_order,8,strict,,0,48,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,sim_order,10,strict,,0,48,0
+phi4-mini-reasoning,on,Phi-4-mini-reasoning,sim_order,12,strict,,0,48,0
+huginn-3.5b,na,Huginn-3.5B,sim_order,2,strict,1.0,18,48,4
+huginn-3.5b,na,Huginn-3.5B,sim_order,3,strict,0.8611111111111112,21,48,4
+huginn-3.5b,na,Huginn-3.5B,sim_order,4,strict,,0,48,0
+huginn-3.5b,na,Huginn-3.5B,sim_order,5,strict,,0,48,0
+huginn-3.5b,na,Huginn-3.5B,sim_order,6,strict,,0,48,0
+huginn-3.5b,na,Huginn-3.5B,sim_order,7,strict,0.29365079365079366,6,48,1
+huginn-3.5b,na,Huginn-3.5B,sim_order,8,strict,0.32142857142857145,6,48,1
+huginn-3.5b,na,Huginn-3.5B,sim_order,10,strict,0.2888888888888889,3,48,1
+huginn-3.5b,na,Huginn-3.5B,sim_order,12,strict,,0,48,0
+ouro-1.4b,na,Ouro-1.4B,sim_order,2,strict,0.925,23,48,7
+ouro-1.4b,na,Ouro-1.4B,sim_order,3,strict,0.3793103448275862,17,48,5
+ouro-1.4b,na,Ouro-1.4B,sim_order,4,strict,0.41314553990610337,17,48,6
+ouro-1.4b,na,Ouro-1.4B,sim_order,5,strict,0.43461538461538457,8,48,4
+ouro-1.4b,na,Ouro-1.4B,sim_order,6,strict,0.2962962962962963,18,48,4
+ouro-1.4b,na,Ouro-1.4B,sim_order,7,strict,0.4656084656084656,27,48,6
+ouro-1.4b,na,Ouro-1.4B,sim_order,8,strict,0.6377976190476191,14,48,5
+ouro-1.4b,na,Ouro-1.4B,sim_order,10,strict,0.6625514403292182,16,48,5
+ouro-1.4b,na,Ouro-1.4B,sim_order,12,strict,0.6611952861952862,30,48,6
+ouro-2.6b,na,Ouro-2.6B,sim_order,2,strict,1.0,31,48,8
+ouro-2.6b,na,Ouro-2.6B,sim_order,3,strict,0.4740740740740741,29,48,8
+ouro-2.6b,na,Ouro-2.6B,sim_order,4,strict,0.4497354497354497,27,48,6
+ouro-2.6b,na,Ouro-2.6B,sim_order,5,strict,0.2845213849287169,21,48,8
+ouro-2.6b,na,Ouro-2.6B,sim_order,6,strict,0.3063879210220674,34,48,8
+ouro-2.6b,na,Ouro-2.6B,sim_order,7,strict,0.34699150978220744,31,48,8
+ouro-2.6b,na,Ouro-2.6B,sim_order,8,strict,0.3444940476190476,39,48,8
+ouro-2.6b,na,Ouro-2.6B,sim_order,10,strict,0.3228395061728395,36,48,8
+ouro-2.6b,na,Ouro-2.6B,sim_order,12,strict,0.3927048260381594,33,48,8
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,sim_order,2,strict,,0,48,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,sim_order,3,strict,,0,48,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,sim_order,4,strict,,0,48,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,sim_order,5,strict,,0,48,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,sim_order,6,strict,,0,48,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,sim_order,7,strict,,0,48,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,sim_order,8,strict,,0,48,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,sim_order,10,strict,,0,48,0
+ouro-1.4b-thinking,on,Ouro-1.4B-Thinking,sim_order,12,strict,,0,48,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,sim_order,2,strict,1.0,19,48,5
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,sim_order,3,strict,,0,48,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,sim_order,4,strict,,0,48,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,sim_order,5,strict,,0,48,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,sim_order,6,strict,,0,48,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,sim_order,7,strict,,0,48,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,sim_order,8,strict,,0,48,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,sim_order,10,strict,,0,48,0
+ouro-2.6b-thinking,on,Ouro-2.6B-Thinking,sim_order,12,strict,,0,48,0
+glm52_preserved_720,on,GLM-5.2,sim_order,2,strict,1.0,2,48,2
+glm52_preserved_720,on,GLM-5.2,sim_order,3,strict,,0,48,0
+glm52_preserved_720,on,GLM-5.2,sim_order,4,strict,,0,48,0
+glm52_preserved_720,on,GLM-5.2,sim_order,5,strict,,0,48,0
+glm52_preserved_720,on,GLM-5.2,sim_order,6,strict,,0,48,0
+glm52_preserved_720,on,GLM-5.2,sim_order,7,strict,,0,48,0
+glm52_preserved_720,on,GLM-5.2,sim_order,8,strict,,0,48,0
+glm52_preserved_720,on,GLM-5.2,sim_order,10,strict,,0,48,0
+glm52_preserved_720,on,GLM-5.2,sim_order,12,strict,,0,48,0
+glm53_720_20260925,on,GLM-5.3,sim_order,2,strict,0.5025252525252525,15,48,7
+glm53_720_20260925,on,GLM-5.3,sim_order,3,strict,0.0,1,48,1
+glm53_720_20260925,on,GLM-5.3,sim_order,4,strict,,0,48,0
+glm53_720_20260925,on,GLM-5.3,sim_order,5,strict,,0,48,0
+glm53_720_20260925,on,GLM-5.3,sim_order,6,strict,,0,48,0
+glm53_720_20260925,on,GLM-5.3,sim_order,7,strict,,0,48,0
+glm53_720_20260925,on,GLM-5.3,sim_order,8,strict,1.0,1,48,1
+glm53_720_20260925,on,GLM-5.3,sim_order,10,strict,,0,48,0
+glm53_720_20260925,on,GLM-5.3,sim_order,12,strict,0.3333333333333333,1,48,1

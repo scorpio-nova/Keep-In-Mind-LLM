@@ -1,0 +1,106 @@
+{
+  "schema": "prism-readout-frozen-cache-regression-v1",
+  "audit_date": "2026-11-05",
+  "completed_at": "2026-11-05T10:42:14.038523+00:00",
+  "status": "passed",
+  "gpu_used": false,
+  "backbone_loaded": false,
+  "training_performed": false,
+  "absolute_tolerance": 1e-10,
+  "relative_tolerance": 0.0,
+  "prediction_agreement_required": 1.0,
+  "numpy_version": "2.3.3",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "implementation_sha256": {
+    "prism_readout/reader.py": "d99bac7980dd00af559664a4e9cf97c1d9edc04bdbcb8c53c2afdc7085561d36",
+    "prism_readout/artifacts.py": "ca8a87520b7abbc501adf2a8f62ef3149148e1774b515fb6798c7b3154d728d3"
+  },
+  "results": [
+    {
+      "dimension": 1,
+      "model_id": "answer_pre__gradient512__w4",
+      "source": {
+        "kind": "prism-pretrained",
+        "backbone": "Qwen3.8-27B",
+        "basis": {
+          "path": "outputs/relation_gradient_rank_expansion_20260919/gradient_basis.npy",
+          "sha256": "6666f6c27efcd17d42ddb593a344a6640737da1cc3e62014636b20f6cb2036d3"
+        },
+        "head": {
+          "path": "outputs/gradient_position_window_20260921/models/answer_pre__gradient512__w4.npz",
+          "sha256": "0db79832d542fdb752de8ac088cf370ca3814e78f0aee3a5b7ae84840988b8c1"
+        },
+        "basis_columns": [
+          0,
+          512
+        ],
+        "regularization": 0.001
+      },
+      "evaluation_sources": {
+        "samples": "outputs/identity_slot_rename_1d_canonical_20260927/samples.jsonl.gz",
+        "capture_manifest": "outputs/identity_slot_rename_1d_canonical_20260927/capture_manifest.json",
+        "captures": "outputs/identity_slot_rename_1d_canonical_20260927/captures/*.npz",
+        "hidden_key": "window_bits",
+        "reference_key": "slots",
+        "condition": "A"
+      },
+      "input_api": "read_windows",
+      "n_condition_samples": 496,
+      "n_captures": 495,
+      "zero_valid_target_sample_indices": [
+        321
+      ],
+      "n_targets": 3104,
+      "max_abs_score_error": 0.0,
+      "max_abs_slot_error": 0.0,
+      "reference_prediction_matches": 3104,
+      "reference_prediction_agreement": 1.0,
+      "correct": 2590,
+      "accuracy": 0.8344072164948454,
+      "expected_correct": 2590,
+      "passed": true
+    },
+    {
+      "dimension": 2,
+      "model_id": "gradient512__answer_pre_w4__lambda0.0001",
+      "source": {
+        "kind": "prism-pretrained",
+        "backbone": "Qwen3.8-27B",
+        "basis": {
+          "path": "outputs/relation_2d_tuning_20260924/basis.npy",
+          "sha256": "2082209253911a47c6c310b78b41038a0e66d18ecb6f3a82957fc74907574b0a"
+        },
+        "head": {
+          "path": "outputs/relation_2d_tuning_20260924/models/gradient512__answer_pre_w4__lambda0.0001.npz",
+          "sha256": "4f7fbe40ddef848b578be2bca54f1bf393705cc4511de18755e32aeff471f1e2"
+        },
+        "basis_columns": [
+          0,
+          512
+        ],
+        "regularization": 0.0001
+      },
+      "evaluation_sources": {
+        "rows": "outputs/relation_2d_g512_h200x8_20260923/answer_pre_rows.json",
+        "hidden": "outputs/relation_2d_g512_h200x8_20260923/answer_pre_hidden.npy",
+        "reference_scores": "outputs/relation_2d_tuning_20260924/scores_gradient512__answer_pre_w4__lambda0.0001.npy",
+        "split": "test"
+      },
+      "input_api": "read_means",
+      "n_targets": 3054,
+      "max_abs_score_error": 7.105427357601002e-14,
+      "reference_prediction_matches": 3054,
+      "reference_prediction_agreement": 1.0,
+      "correct": 2598,
+      "correct_x": 2774,
+      "correct_y": 2805,
+      "accuracy": 0.8506876227897839,
+      "expected_correct": 2598,
+      "passed": true
+    }
+  ]
+}

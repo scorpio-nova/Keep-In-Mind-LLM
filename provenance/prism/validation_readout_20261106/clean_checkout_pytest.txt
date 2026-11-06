@@ -1,0 +1,9 @@
+........................................................................ [ 64%]
+............ss..........................                                 [100%]
+=============================== warnings summary ===============================
+tests/test_restricted_basis.py::test_restricted_equals_projected_full
+  /usr/local/lib/python3.12/dist-packages/torch/autograd/graph.py:829: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 304: OS call failed or operation not supported on this OS (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+110 passed, 2 skipped, 1 warning in 1.62s

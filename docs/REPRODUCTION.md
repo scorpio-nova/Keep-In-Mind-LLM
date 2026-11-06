@@ -1,0 +1,33 @@
+# Reproduction levels
+
+| Level | Available now | Entry point |
+|---|---|---|
+| Verify curated source/data hashes | Yes | `prsc verify --root PATH` |
+| Recompute behavioral tables | Yes | `prsc summarize --release PATH --output NEW_DIR` |
+| Rebuild final main behavioral figures | Yes, optional plotting dependency | `prsc figures --release PATH --output NEW_DIR` |
+| Parse and score new saved answers | Pure functions included | `prsc.scoring.analyze(meta, turns, status)` |
+| Rejudge original transcripts | No, raw inputs and request runner not included | Frozen V3.7 prompt supplied separately |
+| Regenerate the full model experiment | No | Requires reviewed runtime profiles and generation runner |
+| Run synthetic spatial-readout checks | Yes | `pytest tests/test_relation_readout.py tests/test_readout_artifacts.py` |
+| Read real hidden caches | Interface ready, external artifacts required | `prism-readout predict` |
+| Refit the frozen relation head | No | Training splits, fitting recipe and weights pending |
+| Reproduce READY/cone paper panels | No | Original numerical data and generators pending |
+
+Exact task units and query order are preserved in `protocols/task_grid.json`.
+The package keeps historical scoring behavior; cleanup does not silently fix
+the historical duplicate-JSON-key limitation or recalculate labels. Prospective
+parser or judge changes must receive a new result version.
+
+Output directories must be new. Reproduction commands never search sibling
+directories, the private parent repository, a user model cache or a remote API.
+Internal capture requires the exact backbone/tokenizer revision, rendered input
+IDs and original object roster. A compatible tensor shape is not proof of a
+compatible checkpoint. Recorded PRISM capture environment is Python 3.12.11,
+Torch 2.8.0 and Transformers 5.16.1; the generic optional dependency bounds do
+not reproduce that environment automatically.
+
+PRISM source reports are in `provenance/prism/`. Their real-cache measurements
+were performed by the collaborator; the local clean snapshot cannot independently
+repeat them until artifacts are distributed. Tests requiring Torch are explicitly
+excluded from collection when Torch is absent; two real-cache tests skip when
+the unshipped historical inputs are absent. Neither means full GPU reproduction.

@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "status": "complete",
+  "meta": {
+    "episode_id": "synthetic_1d_n2_en_READY_ONLY_r0",
+    "dimension": 1,
+    "objects": ["A", "B"],
+    "branch": "pairwise",
+    "language": "en",
+    "initial_condition": "READY_ONLY",
+    "queries": [{"query_id": "q000", "object_a": "A", "object_b": "B"}]
+  },
+  "turns": [
+    {"role": "user", "content": "Choose an arrangement of A and B silently. Reply READY."},
+    {"role": "assistant", "content": "READY"},
+    {"role": "user", "content": "Return the relation of A relative to B as JSON."},
+    {"role": "assistant", "content": "[{\"query_id\":\"q000\",\"relation\":\"LEFT\"}]"}
+  ]
+}

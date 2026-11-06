@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "distribution_status": "not_included",
+  "artifacts": [
+    {
+      "id": "prism-relation-1d-L35-G512-W4",
+      "model_id": "answer_pre__gradient512__w4",
+      "files": ["basis.npy", "weights.npy", "metadata.json"],
+      "download_url": null,
+      "checkpoint_revision": null,
+      "status": "awaiting approved bundle and metadata"
+    },
+    {
+      "id": "prism-relation-2d-L35-G512-W4",
+      "model_id": "gradient512__answer_pre_w4__lambda0.0001",
+      "files": ["basis.npy", "weights.npy", "metadata.json"],
+      "download_url": null,
+      "checkpoint_revision": null,
+      "status": "awaiting approved bundle and metadata"
+    }
+  ]
+}

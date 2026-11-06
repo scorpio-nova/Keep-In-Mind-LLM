@@ -1,0 +1,4 @@
+# Preserve frozen CSV bytes; CRLF is the source writer's intentional newline.
+*.csv -text whitespace=cr-at-eol
+*.gz -text
+*.pdf -text
