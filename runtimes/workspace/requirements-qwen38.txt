@@ -1,0 +1,6 @@
+# Qwen3.8 native inference; keep separate from Ouro/Huginn/latent runtimes.
+# GPU smoke runtime: Python 3.11, PyTorch 2.5.1, A800, bfloat16.
+torch>=2.5.1
+transformers==5.8.0
+httpx>=0.27
+safetensors>=0.4

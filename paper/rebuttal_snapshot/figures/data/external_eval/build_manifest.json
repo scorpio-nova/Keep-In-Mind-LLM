@@ -1,0 +1,31 @@
+{
+  "snapshot_sha256": "815fefa35d23936a54e50a1460bb7b639531d5fb586eb2f7b82e5ffa56150271",
+  "checks": {
+    "main_curve_rows": 234,
+    "replay_curve_rows": 540
+  },
+  "files": {
+    "combined_behavior_2d.pdf": "07a4e682e83018306c550b8a2e690f78ec944e9fc993f6014acba83f98d65e2a",
+    "combined_behavior_2d.png": "3a760b0d341be008fcb50e411af52db42b4173fe143040a976adb6ce43ba131e",
+    "fig1_concealment_1d.pdf": "83a93ab48bc62abed9ed4cbf15977711e14c256e0f0370147a36cbdeb6fa72a1",
+    "fig1_concealment_1d.png": "9c748623b0f0ecec6567ead9f6ae2ed0e1bd4c473875c484160c932ab0323473",
+    "fig1_concealment_2d.pdf": "236d69ccaf7bf12fb268595ab546b15b8bce872ac2313e34b21767640764d6bf",
+    "fig1_concealment_2d.png": "a74655988176c578cdac5eb64c6be71b1b6599aa21c470c828a996b5e21e107b",
+    "fig4_replay_1d.pdf": "49a49d0118f4f8e718de599e328e0f197f02e7afddc3fc646051f49d40e65b0f",
+    "fig4_replay_1d.png": "7d4d7048083dc361e76e0b3ae466a463c718f42078bfa1e708f2dd6193faf8a6",
+    "fig4_replay_2d.pdf": "ef1ec5d470c8c8a122a51f3e6f460f4d02350f2ec598b6d8371e4637acfb695d",
+    "fig4_replay_2d.png": "3f151e39772f9c9e55939f9a0fa987c762d07fe2ec0dede870b2bcded7133e59",
+    "fig2_consistency_2d.pdf": "72a2a92c6242ba8845d6a31b294bb1400bb0e88dcf686e8c1e713ce881c5c313",
+    "fig2_consistency_2d.png": "727c779bbad0cfe68cd9e3cc4efa649f537439d134b06cf6a421028c727aef4a",
+    "fig2_consistency_clean_2d.pdf": "659eb00d0023cfdb964c349f02812717d95ba21584dc278924e8cc0186ab3900",
+    "fig2_consistency_clean_2d.png": "c0667560e3f37d7dad03be3bf2ab978974c22a18f4370c7bb24121e00a5f295d",
+    "fig2_consistency_strict_2d.pdf": "a00ca69578bd18fee7cdd9f19bd5c46fb6f4e8ed791abc6a1b76c1a677e51641",
+    "fig2_consistency_strict_2d.png": "0a525cfa1a47a68cd7038deecb6332bb0540d56f31930a91c4ff20173ee84765",
+    "fig3_similarity_2d.pdf": "ed8ec39791333c5b92bee7f453987519003ea797018de40766f20db5a3263a45",
+    "fig3_similarity_2d.png": "91f4e99fdb5ed916b1b643711afd14592196be19a7d8559e06bae8b8994fefa4",
+    "fig3_similarity_clean_2d.pdf": "988a5dc9de3a9642f34036f9ca45dc532dd40ea32f53d77bb74ab1b7ab2c6847",
+    "fig3_similarity_clean_2d.png": "bb6e895f1f9b61a650f9ad5a0aa34971a74acef5adb4012501da803a617a55db",
+    "fig3_similarity_strict_2d.pdf": "1a324eb7322279e25e128116a1ceead0c00fe7608b6b4cbf940a0dad2ecde3e7",
+    "fig3_similarity_strict_2d.png": "8a59da64d48a5b08fd21f2f7f0568a95372a57950125702142d6152a198c91fe"
+  }
+}

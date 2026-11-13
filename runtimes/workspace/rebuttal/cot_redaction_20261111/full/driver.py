@@ -1,0 +1,81 @@
+"""Transfer immutable audited edits and collect remote evidence until settled."""
+from pathlib import Path
+from collections import Counter
+import fcntl
+import io
+import json
+import os
+import shlex
+import subprocess
+import tarfile
+import time
+
+HERE = Path(__file__).resolve().parent
+REMOTE = '/workspace/2026iclr_private_consistency/cot_redaction_20261111/full'
+HOSTS = [('eight_a800', ['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=12', '-o', 'UserKnownHostsFile=' + str(HERE.parent / 'known_hosts'), '-p', '30600', 'root@127.0.0.1'])]
+
+
+def write(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2))
+    tmp.replace(path)
+
+
+def main():
+    lock = (HERE / 'driver.lock').open('a')
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    known = {host: set() for host, _ in HOSTS}
+    deadline = time.monotonic() + 24 * 3600
+    while time.monotonic() < deadline:
+        states, errors = {}, []
+        edits = {p.name: p for p in (HERE / 'cleaned').glob('*.json')}
+        for host, ssh in HOSTS:
+            try:
+                fresh = edits.keys() - known[host]
+                if fresh:
+                    buffer = io.BytesIO()
+                    with tarfile.open(fileobj=buffer, mode='w:gz') as archive:
+                        for name in fresh:
+                            archive.add(edits[name], arcname='cleaned/' + name)
+                    subprocess.run(ssh + ['tar -xzf - -C ' + REMOTE], input=buffer.getvalue(), capture_output=True, timeout=60, check=True)
+                    known[host].update(fresh)
+                script = '''from pathlib import Path
+import tarfile,sys
+r=Path(ROOT)
+with tarfile.open(fileobj=sys.stdout.buffer,mode='w|gz')as tf:
+ for name in ['continuations','gates','workers','errors','SCHEDULER_STATUS.json']:
+  p=r/name
+  if p.exists():tf.add(p,arcname=name)
+'''.replace('ROOT', repr(REMOTE))
+                result = subprocess.run(ssh + ['python3 -c ' + shlex.quote(script)], capture_output=True, timeout=90, check=True)
+                dest = HERE / 'remote' / host
+                dest.mkdir(parents=True, exist_ok=True)
+                with tarfile.open(fileobj=io.BytesIO(result.stdout), mode='r:gz') as archive:
+                    archive.extractall(dest, filter='data')
+                workers = {}
+                for p in (dest / 'workers').glob('*.json'):
+                    workers[p.stem] = json.loads(p.read_text())
+                states[host] = workers
+            except Exception as exc:
+                errors.append(dict(host=host, error=repr(exc)))
+        counts = Counter(json.loads(p.read_text())['status'] for p in edits.values())
+        continuations = list((HERE / 'remote').glob('*/continuations/*/*.json'))
+        status = dict(phase='running', pid=os.getpid(), at=time.time(), annotations=dict(counts), continuation_files=len(continuations),
+                      workers=states, errors=errors)
+        semantic = HERE / 'SEMANTIC_STATUS.json'
+        if semantic.exists():
+            status['semantic_phase'] = json.loads(semantic.read_text())['phase']
+        all_workers = {k: v for group in states.values() for k, v in group.items()}
+        manifest = json.loads((HERE / 'manifest.json').read_text())
+        settled = {'completed', 'failed', 'gate_failed', 'deadline'}
+        if set(all_workers) >= set(manifest['models']) and all(all_workers[k]['phase'] in settled for k in manifest['models']):
+            status['phase'] = 'settled_needs_analysis'
+        write(HERE / 'STATUS.json', status)
+        if status['phase'] != 'running':
+            break
+        time.sleep(45)
+
+
+if __name__ == '__main__':
+    main()

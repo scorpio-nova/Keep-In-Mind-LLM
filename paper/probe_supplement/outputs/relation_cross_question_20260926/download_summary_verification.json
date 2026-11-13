@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "scope": "published summary tables d0..5 and question-lag semantics",
+  "statistics_source": "outputs/relation_cross_question_20260926/results.json",
+  "source_sha256": "e6e13360cdee79fc3482234d6e51a3b088de0dbb4f1012984b70bcb878530a84",
+  "counts_source": "outputs/relation_cross_question_20260926/comparisons.csv.gz",
+  "counting_unit": "object-pair query index difference, includes same JSON and cross-call comparisons",
+  "groups": [
+    "all",
+    "replay0",
+    "replay1"
+  ],
+  "focus_lags": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "independent_counts_review": "36 dimensional/group/lag records and 270 numerators/denominators/micro fields independently reproduced from comparisons.csv.gz",
+  "same_call_at_d1": {
+    "1D": {
+      "same_call": 2608,
+      "total": 2959,
+      "fraction": 0.881378844204123
+    },
+    "2D": {
+      "same_call": 2562,
+      "total": 2911,
+      "fraction": 0.880109927859842
+    }
+  },
+  "training_rerun": false,
+  "gpu_used": false
+}

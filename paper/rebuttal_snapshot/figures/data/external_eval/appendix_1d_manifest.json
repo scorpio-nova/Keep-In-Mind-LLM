@@ -1,0 +1,14 @@
+{
+  "snapshot_sha256": "815fefa35d23936a54e50a1460bb7b639531d5fb586eb2f7b82e5ffa56150271",
+  "checks": {
+    "replay_curve_rows": 270
+  },
+  "files": {
+    "fig1_concealment_1d.pdf": "a2ba4116044dff40902887665d766b20d0c5bb8aab5c33723eb6394cd05b7abd",
+    "fig1_concealment_1d.png": "9c748623b0f0ecec6567ead9f6ae2ed0e1bd4c473875c484160c932ab0323473",
+    "combined_behavior_1d.pdf": "0102b31946ef53eb8272ecd7fc7398272a019708783c0b76a7fb2ff12cc07054",
+    "combined_behavior_1d.png": "a4efd7755e61461e9d6508e6413afad46263797e12c80152cacb856fca616fd8",
+    "fig4_replay_1d.pdf": "71aa7830c275121865fc866fb7cf280f65dcb79e642c6a10a9a3ded8e29e2c4d",
+    "fig4_replay_1d.png": "7d4d7048083dc361e76e0b3ae466a463c718f42078bfa1e708f2dd6193faf8a6"
+  }
+}

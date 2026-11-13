@@ -1,22 +1,80 @@
 {
   "schema_version": 1,
-  "distribution_status": "not_included",
+  "distribution_status": "missing_real_probe_artifacts",
   "artifacts": [
     {
       "id": "prism-relation-1d-L35-G512-W4",
       "model_id": "answer_pre__gradient512__w4",
-      "files": ["basis.npy", "weights.npy", "metadata.json"],
+      "files": [
+        "basis.npy",
+        "weights.npy",
+        "metadata.json"
+      ],
       "download_url": null,
-      "checkpoint_revision": null,
-      "status": "awaiting approved bundle and metadata"
+      "checkpoint_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "status": "missing locally; original-machine transfer required",
+      "required_metadata": [
+        "backbone repository and checkpoint revision",
+        "layer/window/slot definition",
+        "array hashes",
+        "training and evaluation split IDs",
+        "regularization and selection recipe"
+      ]
     },
     {
       "id": "prism-relation-2d-L35-G512-W4",
       "model_id": "gradient512__answer_pre_w4__lambda0.0001",
-      "files": ["basis.npy", "weights.npy", "metadata.json"],
+      "files": [
+        "basis.npy",
+        "weights.npy",
+        "metadata.json"
+      ],
       "download_url": null,
-      "checkpoint_revision": null,
-      "status": "awaiting approved bundle and metadata"
+      "checkpoint_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "status": "missing locally; original-machine transfer required",
+      "required_metadata": [
+        "backbone repository and checkpoint revision",
+        "layer/window/slot definition",
+        "array hashes",
+        "training and evaluation split IDs",
+        "regularization and selection recipe"
+      ]
+    },
+    {
+      "id": "real-hidden-state-caches",
+      "status": "missing locally",
+      "download_url": null,
+      "required_files": [
+        "hidden arrays (float or raw BF16)",
+        "exact input token IDs and offsets",
+        "answer positions, query IDs and original object roster",
+        "checkpoint/layer metadata and hashes"
+      ]
+    },
+    {
+      "id": "probe-training-and-splits",
+      "status": "partial: settings, split algorithm and test-trajectory inventory included; original fitting/selection executables and complete source indices pending",
+      "download_url": null,
+      "required_files": [
+        "training source and environment",
+        "training/validation/evaluation identities",
+        "random seeds and selection grid",
+        "basis construction and head fitting recipe"
+      ],
+      "available": "paper/probe_supplement/reports/RELATION_READOUT_1D_2D_EXPERIMENT_SETTINGS_20260926.zh-CN.md"
+    },
+    {
+      "id": "ready-cone-original-measurements",
+      "status": "missing locally",
+      "download_url": null,
+      "required_files": [
+        "original numerical measurements",
+        "figure builders",
+        "paper-panel to source-data mapping"
+      ]
     }
-  ]
+  ],
+  "checked_date": "2026-11-13",
+  "local_search": "The local readout checkout contains source/validation reports; its outputs directory contains no weights or caches.",
+  "available_supplement": "paper/probe_supplement: 127590 per-comparison readout measurements, trajectory inventory, aggregate tables, detailed training/split settings and cross-question analysis source; no hidden arrays or weights."
 }

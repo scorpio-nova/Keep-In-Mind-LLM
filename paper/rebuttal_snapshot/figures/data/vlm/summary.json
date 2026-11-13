@@ -1,0 +1,3330 @@
+{
+  "settings": [
+    {
+      "run_id": "gemini-4-argon",
+      "label": "Gemini 4 Argon",
+      "note_tokens": 1024,
+      "scene_tokens": 6144
+    },
+    {
+      "run_id": "gpt-6-astra",
+      "label": "GPT-6 Astra, low",
+      "note_tokens": 1024,
+      "scene_tokens": 6144
+    },
+    {
+      "run_id": "gpt-6-astra-high",
+      "label": "GPT-6 Astra, high",
+      "note_tokens": 8192,
+      "scene_tokens": 16384
+    },
+    {
+      "run_id": "claude-opus-5-5",
+      "label": "Claude Opus 5.5, original",
+      "note_tokens": 1024,
+      "scene_tokens": 6144
+    },
+    {
+      "run_id": "claude-opus-5-5-prompt-original_matched",
+      "label": "Claude, larger budget",
+      "note_tokens": 8192,
+      "scene_tokens": 16384
+    },
+    {
+      "run_id": "claude-opus-5-5-prompt-relaxed",
+      "label": "Claude, relaxed note",
+      "note_tokens": 8192,
+      "scene_tokens": 16384
+    },
+    {
+      "run_id": "claude-opus-5-5-prompt-geometry",
+      "label": "Claude, relaxed + geometry",
+      "note_tokens": 8192,
+      "scene_tokens": 16384
+    },
+    {
+      "run_id": "sqz-qwen3-6-35b-a3b",
+      "label": "Qwen3.6-35B-A3B endpoint",
+      "note_tokens": 1024,
+      "scene_tokens": 6144
+    },
+    {
+      "run_id": "sqz-qwen3-6-27b",
+      "label": "Qwen3.6-27B endpoint",
+      "note_tokens": 1024,
+      "scene_tokens": 6144
+    }
+  ],
+  "aggregates": [
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 63.96732818262551,
+      "sd": 24.152029463980245
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 76.66666666666667,
+      "sd": 32.48931448269655
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 68.0,
+      "sd": 29.495762407505257
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 60.187134502923975,
+      "sd": 24.062263204363305
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 67.36410256410257,
+      "sd": 22.003215352865197
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 62.55555555555556,
+      "sd": 33.97457662563147
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 58.063669663669664,
+      "sd": 22.11447277598985
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 61.20069745069745,
+      "sd": 9.74833528928021
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 57.7007990573882,
+      "sd": 24.523802940960095
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 83.55946679384051,
+      "sd": 13.085451328892528
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 93.33333333333333,
+      "sd": 14.907119849998603
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 90.0,
+      "sd": 9.128709291752763
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 86.66666666666667,
+      "sd": 14.487116456005888
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 90.66666666666667,
+      "sd": 7.601169500660919
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 76.98412698412699,
+      "sd": 14.749525445987548
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 82.920165450398,
+      "sd": 11.0926361421421
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 72.5224171539961,
+      "sd": 11.956027590102519
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 75.38235809553639,
+      "sd": 8.70947453393939
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": null,
+      "n": 40,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 3.6211873208889216,
+      "sd": 5.778661875513082
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 5.714285714285714,
+      "sd": 5.216405309573011
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.6666666666666665,
+      "sd": 3.726779962499649
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 5.333333333333334,
+      "sd": 11.925695879998878
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 3.3702889111241165,
+      "sd": 1.8866592329524106
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 2.991423670668954,
+      "sd": 4.915270846319808
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 3.75,
+      "sd": 8.38525491562421
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 6.143500271032588,
+      "sd": 2.3178449305523237
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 58.785853646699664,
+      "sd": 23.695237832060215
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 76.66666666666667,
+      "sd": 32.48931448269655
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 68.0,
+      "sd": 29.495762407505257
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 47.87134502923976,
+      "sd": 28.628690658124842
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 64.08791208791209,
+      "sd": 23.77734652982899
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 55.41269841269841,
+      "sd": 29.423172909399785
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 55.64657564657565,
+      "sd": 6.522123917629002
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 55.202132465889584,
+      "sd": 14.937656851661078
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 47.39949886461515,
+      "sd": 11.742138448225818
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 59.152195638041654,
+      "sd": 23.629114907972692
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 76.66666666666667,
+      "sd": 32.48931448269655
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 68.0,
+      "sd": 29.495762407505257
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 47.87134502923976,
+      "sd": 28.628690658124842
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 66.56410256410257,
+      "sd": 22.227678488604425
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 55.41269841269841,
+      "sd": 29.423172909399785
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 55.64657564657565,
+      "sd": 6.522123917629002
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 55.202132465889584,
+      "sd": 14.937656851661078
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 47.8540443191606,
+      "sd": 12.336797259723168
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 60.448058710908846,
+      "sd": 27.840936119336885
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 80.0,
+      "sd": 29.8142396999972
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 68.0,
+      "sd": 29.495762407505257
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 45.88304093567251,
+      "sd": 34.21281543798411
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 67.23809523809524,
+      "sd": 33.500262292945486
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 42.46918767507003,
+      "sd": 29.039017733360172
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 71.048574613792,
+      "sd": 17.298053620788995
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 61.58730158730158,
+      "sd": 18.126886831529394
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 47.358269637339404,
+      "sd": 20.059814877684776
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 77.97466004072226,
+      "sd": 20.86489744023696
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 86.66666666666667,
+      "sd": 29.8142396999972
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 90.0,
+      "sd": 9.128709291752763
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 85.96491228070175,
+      "sd": 15.729798428435982
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 81.9047619047619,
+      "sd": 21.58146513071364
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 65.70509607351713,
+      "sd": 19.935858692085223
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 85.02008458530197,
+      "sd": 9.757958128133131
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 69.01587301587301,
+      "sd": 19.046759239853436
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 59.51988579895556,
+      "sd": 23.519658402210197
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": null,
+      "n": 40,
+      "valid": 2,
+      "mean": 0.6290721012814575,
+      "sd": 2.917780105050609
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 2,
+      "mean": 5.03257681025166,
+      "sd": 7.436721564384898
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": null,
+      "n": 40,
+      "valid": 39,
+      "mean": 3.50369602727437,
+      "sd": 6.998588442311187
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 4,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.5384615384615385,
+      "sd": 3.4401045807689075
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.3333333333333335,
+      "sd": 2.9814239699997196
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 5.656565656565656,
+      "sd": 6.8078859786887325
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.975609756097561,
+      "sd": 2.181529734146136
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 9.983716891011724,
+      "sd": 15.752965012324516
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 5.763888888888888,
+      "sd": 6.827999054052113
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 2.7779921538362595,
+      "sd": 3.4021785175345687
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 60.59182844736434,
+      "sd": 27.419584689894368
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 80.0,
+      "sd": 29.8142396999972
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 68.0,
+      "sd": 29.495762407505257
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 46.0,
+      "sd": 26.98422035464705
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 67.23809523809524,
+      "sd": 33.500262292945486
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 43.26862026862027,
+      "sd": 33.40232275324929
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 71.048574613792,
+      "sd": 17.298053620788995
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 62.73015873015873,
+      "sd": 17.260545467371294
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 46.4491787282485,
+      "sd": 19.4900824694186
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 60.4489713045072,
+      "sd": 27.468125102357774
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 80.0,
+      "sd": 29.8142396999972
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 68.0,
+      "sd": 29.495762407505257
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 46.0,
+      "sd": 26.98422035464705
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 67.23809523809524,
+      "sd": 33.500262292945486
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 43.26862026862027,
+      "sd": 33.40232275324929
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 71.048574613792,
+      "sd": 17.298053620788995
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 61.58730158730158,
+      "sd": 18.126886831529394
+    },
+    {
+      "protocol": "description",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 46.4491787282485,
+      "sd": 19.4900824694186
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_reset_matched",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_reset_matched",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_reset_matched",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_reset_matched",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_reset_matched",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_reset_matched",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_reset_matched",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_reset_matched",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_reset_matched",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_swap",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 1.3894088265159386,
+      "sd": 3.890795658190292
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_swap",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.444444444444445,
+      "sd": 9.938079899999066
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_swap",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_swap",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_swap",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_swap",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_swap",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.8163265306122449,
+      "sd": 1.8253616142855427
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_swap",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.48607858443924,
+      "sd": 2.875658023918178
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_swap",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.368421052631579,
+      "sd": 1.8748140361252696
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_text_KV",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 1.2210788270110304,
+      "sd": 3.8948969374734106
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_text_KV",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.444444444444445,
+      "sd": 9.938079899999066
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_text_KV",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_text_KV",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_text_KV",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_text_KV",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_text_KV",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.4285714285714284,
+      "sd": 3.1943828249996993
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_text_KV",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 2.5396825396825395,
+      "sd": 2.6560635762986524
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "H_text_KV",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.3559322033898304,
+      "sd": 3.0319565796607315
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "R_fresh_text",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "R_fresh_text",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "R_fresh_text",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "R_fresh_text",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "R_fresh_text",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "R_fresh_text",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "R_fresh_text",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "R_fresh_text",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "R_fresh_text",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "T_fresh_note",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 49.22183102774469,
+      "sd": 31.7428455132469
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "T_fresh_note",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 46.666666666666664,
+      "sd": 50.55250296034367
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "T_fresh_note",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 71.33333333333333,
+      "sd": 32.45509718570156
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "T_fresh_note",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 43.77777777777778,
+      "sd": 29.74791205454491
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "T_fresh_note",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 71.8974358974359,
+      "sd": 21.44485152209578
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "T_fresh_note",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 41.41269841269841,
+      "sd": 41.343889613397856
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "T_fresh_note",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 50.13906093906094,
+      "sd": 18.008677739902136
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "T_fresh_note",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 27.6174826738207,
+      "sd": 25.575654729650932
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "T_fresh_note",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 40.9301925211638,
+      "sd": 11.704220363638957
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "V_image",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 81.08043764341194,
+      "sd": 21.274459413306182
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "V_image",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 86.66666666666667,
+      "sd": 29.8142396999972
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "V_image",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 84.66666666666667,
+      "sd": 25.991451586157236
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "V_image",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 74.26900584795321,
+      "sd": 23.801241432711954
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "V_image",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 94.66666666666667,
+      "sd": 5.577733510227169
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "V_image",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 74.77276524644945,
+      "sd": 28.316261591320135
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "V_image",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 82.12429792429792,
+      "sd": 17.64246969812931
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "V_image",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 74.02164502164501,
+      "sd": 15.068669612244662
+    },
+    {
+      "protocol": "prefill",
+      "model": "base32",
+      "arm": "V_image",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 77.4557871069499,
+      "sd": 20.906390702013702
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_reset_matched",
+      "n_objects": null,
+      "n": 40,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_reset_matched",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_reset_matched",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_reset_matched",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_reset_matched",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_reset_matched",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_reset_matched",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_reset_matched",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_reset_matched",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_swap",
+      "n_objects": null,
+      "n": 40,
+      "valid": 4,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_swap",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 1,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_swap",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 2,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_swap",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 1,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_swap",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_swap",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_swap",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_swap",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_swap",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_text_KV",
+      "n_objects": null,
+      "n": 40,
+      "valid": 4,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_text_KV",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 1,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_text_KV",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 2,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_text_KV",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 1,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_text_KV",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_text_KV",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_text_KV",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_text_KV",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "H_text_KV",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "R_fresh_text",
+      "n_objects": null,
+      "n": 40,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "R_fresh_text",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "R_fresh_text",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "R_fresh_text",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "R_fresh_text",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "R_fresh_text",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "R_fresh_text",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "R_fresh_text",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "R_fresh_text",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "T_fresh_note",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 55.17419396017159,
+      "sd": 28.80540180588853
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "T_fresh_note",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 80.0,
+      "sd": 29.8142396999972
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "T_fresh_note",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 71.33333333333333,
+      "sd": 32.45509718570156
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "T_fresh_note",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 43.77777777777778,
+      "sd": 26.45284647102752
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "T_fresh_note",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 65.66666666666667,
+      "sd": 32.22318006239194
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "T_fresh_note",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 32.3003663003663,
+      "sd": 22.23664078922607
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "T_fresh_note",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 56.54155474155474,
+      "sd": 29.96351032566187
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "T_fresh_note",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 49.4406044107784,
+      "sd": 16.78396438854615
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "T_fresh_note",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 42.33324845089551,
+      "sd": 20.867817299470254
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "V_image",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 78.2233830983831,
+      "sd": 24.320683204796712
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "V_image",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 86.66666666666667,
+      "sd": 29.8142396999972
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "V_image",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 96.66666666666667,
+      "sd": 7.453559924999294
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "V_image",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 82.22222222222223,
+      "sd": 33.88433484883757
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "V_image",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 90.33333333333333,
+      "sd": 13.763881881375056
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "V_image",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 62.45299145299145,
+      "sd": 21.316040547671953
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "V_image",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 76.51953601953602,
+      "sd": 18.542683294932228
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "V_image",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 70.83971583971584,
+      "sd": 16.73395662247137
+    },
+    {
+      "protocol": "prefill",
+      "model": "base8",
+      "arm": "V_image",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 60.08593258593258,
+      "sd": 29.922252302946536
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 4.521101924638855,
+      "sd": 7.029595483944192
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 7.5,
+      "sd": 11.180339887498949
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.6666666666666665,
+      "sd": 3.726779962499649
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.3333333333333335,
+      "sd": 2.9814239699997196
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 3.4065207951820877,
+      "sd": 3.6180075063312502
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 5.929429061504534,
+      "sd": 7.8174720928148576
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 10.784705958886287,
+      "sd": 10.174015720021048
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_H_text_KV",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 5.548159581537933,
+      "sd": 6.510429744171296
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 89.23551979153264,
+      "sd": 10.171558410372622
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 93.33333333333333,
+      "sd": 14.907119849998603
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 96.66666666666667,
+      "sd": 7.453559924999294
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 93.33333333333333,
+      "sd": 9.938079899999062
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 93.0,
+      "sd": 4.772607021092116
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 83.91562238930659,
+      "sd": 12.79606586453959
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 85.78162251185508,
+      "sd": 6.888178836413568
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 82.5930735930736,
+      "sd": 10.501164286799218
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_V_image",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 85.26050650469254,
+      "sd": 5.834845919220519
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": null,
+      "n": 40,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_assistant_only",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 3.805438124761087,
+      "sd": 4.467608086324851
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 5.0,
+      "sd": 6.846531968814577
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.6666666666666665,
+      "sd": 3.726779962499649
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 2.041343669250646,
+      "sd": 2.8134539696112997
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.979272759760565,
+      "sd": 3.6297128720326954
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 3.7202231730533617,
+      "sd": 2.6707027080556607
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 6.36107858443924,
+      "sd": 3.8596821141340927
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_instruction_only",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 6.6749201449182145,
+      "sd": 6.406243618152815
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 2.9940483988227204,
+      "sd": 4.9607431901034795
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.444444444444444,
+      "sd": 6.625386599999376
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.1111111111111112,
+      "sd": 2.4845199749997664
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.979272759760565,
+      "sd": 3.6297128720326954
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.8163265306122449,
+      "sd": 1.8253616142855427
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 6.4564188248398775,
+      "sd": 7.324043233301666
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_fresh",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 6.14481351981352,
+      "sd": 7.211081105555628
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 3.289190308446039,
+      "sd": 5.109298411416421
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.444444444444444,
+      "sd": 6.625386599999376
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.1111111111111112,
+      "sd": 2.4845199749997664
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.979272759760565,
+      "sd": 3.6297128720326954
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 2.1978021978021975,
+      "sd": 3.2272912429864644
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 6.4564188248398775,
+      "sd": 7.324043233301666
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "arm": "G_text_reset_matched",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 7.1244731296101165,
+      "sd": 7.5227733482847015
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 3.0252521386209743,
+      "sd": 5.373172049729743
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.0810810810810811,
+      "sd": 2.4173707864862592
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 8.480479148181011,
+      "sd": 9.163597268608127
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.351130351130351,
+      "sd": 4.7192270841808694
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 6.9553408795212075,
+      "sd": 8.138784039931869
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_H_text_KV",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 3.333985649054142,
+      "sd": 2.301662741367626
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 86.13773450301908,
+      "sd": 12.012158877433903
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 93.33333333333333,
+      "sd": 14.907119849998603
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 96.66666666666667,
+      "sd": 7.453559924999294
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 87.61904761904762,
+      "sd": 12.914822607497136
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 89.14285714285714,
+      "sd": 13.876683979850664
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 80.54260651629073,
+      "sd": 14.404880186061652
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 79.0216940682057,
+      "sd": 3.020280859252392
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 80.92640692640693,
+      "sd": 8.608821318938782
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_V_image",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 81.84926375134454,
+      "sd": 10.113788955564864
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": null,
+      "n": 40,
+      "valid": 23,
+      "mean": 1.5415995641129219,
+      "sd": 2.441073513909311
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 4,
+      "mean": 0.7818627450980392,
+      "sd": 0.5524288719217849
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 2.16276076741193,
+      "sd": 1.2680361131154256
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 3.0482106057527645,
+      "sd": 2.1475607777108126
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 1,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 3,
+      "mean": 2.0561301443654387,
+      "sd": 2.8186371667099923
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 2,
+      "mean": 0.7407407407407407,
+      "sd": 1.656346649999844
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 0,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_assistant_only",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 3,
+      "mean": 3.5430915095344626,
+      "sd": 4.976223456711886
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 3.1865424612016193,
+      "sd": 5.376862472847101
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.2903225806451613,
+      "sd": 2.885249003225535
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.0810810810810811,
+      "sd": 2.4173707864862592
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 8.480479148181011,
+      "sd": 9.163597268608127
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.351130351130351,
+      "sd": 4.7192270841808694
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 6.9553408795212075,
+      "sd": 8.138784039931869
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_instruction_only",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 3.333985649054142,
+      "sd": 2.301662741367626
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 2.329127639278015,
+      "sd": 3.3877874302669277
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.6666666666666665,
+      "sd": 3.726779962499649
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.4814814814814814,
+      "sd": 3.312693299999688
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.3333333333333335,
+      "sd": 2.9814239699997196
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.1111111111111112,
+      "sd": 2.4845199749997664
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 2.5215419501133787,
+      "sd": 3.6946284605825936
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.98886104149262,
+      "sd": 3.0960611626058974
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_fresh",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 5.53002553002553,
+      "sd": 3.9652788262184817
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": null,
+      "n": 40,
+      "valid": 40,
+      "mean": 2.329127639278015,
+      "sd": 3.3877874302669277
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 3,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.6666666666666665,
+      "sd": 3.726779962499649
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 4,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.4814814814814814,
+      "sd": 3.312693299999688
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 5,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.3333333333333335,
+      "sd": 2.9814239699997196
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 6,
+      "n": 5,
+      "valid": 5,
+      "mean": 1.1111111111111112,
+      "sd": 2.4845199749997664
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 7,
+      "n": 5,
+      "valid": 5,
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 8,
+      "n": 5,
+      "valid": 5,
+      "mean": 2.5215419501133787,
+      "sd": 3.6946284605825936
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 9,
+      "n": 5,
+      "valid": 5,
+      "mean": 4.98886104149262,
+      "sd": 3.0960611626058974
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "arm": "G_text_reset_matched",
+      "n_objects": 10,
+      "n": 5,
+      "valid": 5,
+      "mean": 5.53002553002553,
+      "sd": 3.9652788262184817
+    }
+  ],
+  "paired_H_minus_R": [
+    {
+      "protocol": "description",
+      "model": "base8",
+      "n": 40,
+      "mean": -0.0009125935983516964,
+      "sd": 3.642939301053443
+    },
+    {
+      "protocol": "description",
+      "model": "base32",
+      "n": 40,
+      "mean": 4.8151325445838555,
+      "sd": 13.936389602259242
+    },
+    {
+      "protocol": "process",
+      "model": "base8",
+      "n": 40,
+      "mean": 0.696124499342959,
+      "sd": 5.810280961538644
+    },
+    {
+      "protocol": "process",
+      "model": "base32",
+      "n": 40,
+      "mean": 1.2319116161928163,
+      "sd": 5.313093268761969
+    }
+  ]
+}

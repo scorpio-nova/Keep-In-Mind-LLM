@@ -8,11 +8,11 @@
 | Validate memberships and endpoints | Yes | `prsc validate --release PATH` |
 | Prepare exact task units | Yes, no inference | `prsc prepare --grid PATH --unit ID --arms on off --output NEW_FILE` |
 | Parse and score new saved answers | Yes, graph scoring only | `prsc score --episode PATH --output NEW_FILE` |
-| Rejudge original transcripts | No, raw inputs and request runner not included | Frozen V3.7 prompt supplied separately |
-| Regenerate the full model experiment | No | Requires reviewed runtime profiles and generation runner |
+| Audit original transcripts/verdicts | Included evidence and offline graph rescoring; LLM rejudging requires an API | `scripts/evidence.py`, `scripts/rescore_transcripts.py` |
+| Generate new model answers | Historical runners/adapters included; checkpoints and validated GPU/API environment required | `runtimes/workspace/`, see EVIDENCE.md |
 | Run synthetic spatial-readout checks | Yes | `pytest tests/test_relation_readout.py tests/test_readout_artifacts.py` |
 | Read real hidden caches | Interface ready, external artifacts required | `prism-readout predict` |
-| Refit the frozen relation head | No | Training splits, fitting recipe and weights pending |
+| Refit the frozen relation head | No | Settings/split algorithm available in probe supplement; fitting executables, weights and caches pending |
 | Reproduce READY/cone paper panels | No | Original numerical data and generators pending |
 
 Exact task units and query order are preserved in `protocols/task_grid.json`.

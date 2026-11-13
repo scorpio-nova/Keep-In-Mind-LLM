@@ -1,5 +1,8 @@
 name: Offline snapshot
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
 jobs:
   cpu:
     runs-on: ubuntu-latest
@@ -11,6 +14,11 @@ jobs:
       - run: python -m pip install -e '.[dev,figures,audit]'
       - run: prsc verify --root .
       - run: python scripts/check_public_files.py --root .
+      - run: python scripts/evidence.py verify
+      - run: python scripts/evidence.py extract --group behavioral-cases --group behavioral-generation --group behavioral-judges-v37 --output artifacts/raw-paper
+      - run: python scripts/rescore_transcripts.py --evidence artifacts/raw-paper --output artifacts/raw-paper-audit
+      - run: python paper/rebuttal_snapshot/tools/randomized_behavior/verify.py
+      - run: python scripts/verify_probe_comparisons.py --output artifacts/probe-audit
       - run: prsc validate --release data/releases/paper-final-v37
       - run: python scripts/check_release.py --release data/releases/paper-final-v37
       - run: pytest -q -rs

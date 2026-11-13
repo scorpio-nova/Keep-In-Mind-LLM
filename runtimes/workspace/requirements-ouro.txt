@@ -1,0 +1,6 @@
+# Updated pinned Ouro snapshot imports newer generic heads; use an explicit
+# config-free DynamicCache so each recurrent iteration has its own KV entries.
+torch>=2.5.1
+transformers==4.56.2
+httpx>=0.27
+safetensors>=0.4

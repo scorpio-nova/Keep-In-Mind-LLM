@@ -1,0 +1,50 @@
+{
+  "status": "verified",
+  "purpose": "CPU-only score recomputation of existing final 1D training features and frozen model; no fitting or backbone inference",
+  "model_id": "answer_pre__gradient512__w4",
+  "source": "outputs/gradient_position_window_20260921",
+  "data_loss": 0.11997787732426225,
+  "reported_data_loss": 0.11997787732426227,
+  "metrics": [
+    {
+      "split": "train",
+      "replay": "overall",
+      "correct": 6090,
+      "n": 6239,
+      "micro_accuracy": 0.9761179676230165,
+      "unit_accuracy": 0.9883593065884733,
+      "n_units": 36,
+      "n_trajectories": 288
+    },
+    {
+      "split": "train",
+      "replay": 0,
+      "correct": 3047,
+      "n": 3120,
+      "micro_accuracy": 0.9766025641025641,
+      "unit_accuracy": 0.9899280503447171,
+      "n_units": 36,
+      "n_trajectories": 144
+    },
+    {
+      "split": "train",
+      "replay": 1,
+      "correct": 3043,
+      "n": 3119,
+      "micro_accuracy": 0.9756332157742866,
+      "unit_accuracy": 0.9867905628322295,
+      "n_units": 36,
+      "n_trajectories": 144
+    }
+  ],
+  "created_for_report": "RELATION_READOUT_1D_2D_EXPERIMENT_SETTINGS_20260926.zh-CN.md",
+  "computed_on": "2026-09-26",
+  "source_paths": {
+    "requests": "outputs/gradient_position_window_20260921/requests_train.json",
+    "observations": "outputs/gradient_position_window_20260921/training_observations.json",
+    "features": "outputs/gradient_position_window_20260921/features/gradient512_w4.npy",
+    "model": "outputs/gradient_position_window_20260921/models/answer_pre__gradient512__w4.npz"
+  },
+  "model_sha256": "0db79832d542fdb752de8ac088cf370ca3814e78f0aee3a5b7ae84840988b8c1",
+  "recomputation": "Score existing training observations using original roster slots: s=z@(W[:,a]-W[:,b]), predict RIGHT for s>=0. Use original unit->trajectory->query weights; recompute weighted logistic data loss as binding check."
+}

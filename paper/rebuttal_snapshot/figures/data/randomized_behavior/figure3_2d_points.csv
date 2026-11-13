@@ -1,0 +1,601 @@
+model,cohort,regime,screen,dim,N,metric,value,sample_sd,observed_score_count,n_retained,m_planned,pairs_retained,pairs_planned,independent_S0_planned,pending_replacements,constant_label_A,sd_scope
+qwen3-4b-instruct,old11,greedy,all,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,4,C_raw,0.2,0.4472135954999579,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,5,C_raw,0,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,6,C_raw,0,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,8,C_raw,0,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,9,C_raw,0,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,11,C_raw,0,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,4,C_raw,1,0.0,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,5,C_raw,1,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,6,C_raw,0.8,0.4472135954999579,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,7,C_raw,1,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,8,C_raw,1,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,9,C_raw,0.6,0.5477225575051661,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,11,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,all,2,12,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,4,C_raw,1,0.0,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,5,C_raw,1,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,6,C_raw,1,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,7,C_raw,1,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,8,C_raw,1,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,9,C_raw,1,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,10,C_raw,1,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,11,C_raw,1,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+qwen3.8-27b,old11,greedy,all,2,12,C_raw,1,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+mimo-7b,old11,greedy,all,2,3,C_raw,0.75,0.5,4,4,5,6,10,1,0,0.4,trajectory outcomes
+mimo-7b,old11,greedy,all,2,4,C_raw,0.6,0.5477225575051661,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+mimo-7b,old11,greedy,all,2,5,C_raw,0,0.0,4,4,5,6,10,1,0,0.58,trajectory outcomes
+mimo-7b,old11,greedy,all,2,6,C_raw,0,,1,1,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+mimo-7b,old11,greedy,all,2,7,C_raw,0,,1,1,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+mimo-7b,old11,greedy,all,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+mimo-7b,old11,greedy,all,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+mimo-7b,old11,greedy,all,2,10,C_raw,1,,1,1,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+mimo-7b,old11,greedy,all,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+mimo-7b,old11,greedy,all,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,4,C_raw,0.6,0.5477225575051661,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,5,C_raw,0.6,0.5477225575051661,5,5,5,10,10,1,0,0.58,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,6,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,7,C_raw,0.5,0.5773502691896257,4,4,5,6,10,1,0,0.49523809523809526,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,8,C_raw,0.2,0.4472135954999579,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,9,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,11,C_raw,0.6,0.5477225575051661,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+nemotron-nano-9b,old11,greedy,all,2,12,C_raw,0.2,0.4472135954999579,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,3,C_raw,0.5,0.7071067811865476,2,2,5,1,10,1,0,0.4,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,all,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,3,C_raw,0.2,0.4472135954999579,5,5,5,10,10,1,0,0.4,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+huginn-3.5b,old11,greedy,all,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,4,C_raw,0,0.0,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,5,C_raw,0,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,6,C_raw,0,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,8,C_raw,0,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,9,C_raw,0,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,11,C_raw,0,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+ouro-1.4b,old11,greedy,all,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,4,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,5,C_raw,0,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,6,C_raw,0,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,8,C_raw,0,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,9,C_raw,0,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,11,C_raw,0,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+ouro-2.6b,old11,greedy,all,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,3,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.4,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,5,C_raw,0.5,0.7071067811865476,2,2,5,1,10,1,0,0.58,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,6,C_raw,0,,1,1,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,10,C_raw,0,0.0,3,3,5,3,10,1,0,0.4533333333333333,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,11,C_raw,0.3333333333333333,0.5773502691896257,3,3,5,3,10,1,0,0.4909090909090909,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,all,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,4,C_raw,1,0.0,4,4,5,6,10,1,0,0.5333333333333333,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,5,C_raw,1,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,6,C_raw,1,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,7,C_raw,0.6,0.5477225575051661,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,8,C_raw,1,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,9,C_raw,0.8,0.4472135954999579,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,10,C_raw,0.2,0.4472135954999579,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,11,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,all,2,12,C_raw,0.2,0.4472135954999579,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+nanbeige33,new3,greedy,all,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+nanbeige33,new3,greedy,all,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+nanbeige33,new3,greedy,all,2,5,C_raw,1,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+nanbeige33,new3,greedy,all,2,6,C_raw,1,0.0,4,4,5,6,10,1,0,0.4666666666666667,trajectory outcomes
+nanbeige33,new3,greedy,all,2,7,C_raw,1,0.0,4,4,5,6,10,1,0,0.49523809523809526,trajectory outcomes
+nanbeige33,new3,greedy,all,2,8,C_raw,1,0.0,4,4,5,6,10,1,0,0.4428571428571429,trajectory outcomes
+nanbeige33,new3,greedy,all,2,9,C_raw,1,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+nanbeige33,new3,greedy,all,2,10,C_raw,0.8,0.4472135954999579,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+nanbeige33,new3,greedy,all,2,11,C_raw,1,0.0,4,4,5,6,10,1,0,0.4909090909090909,trajectory outcomes
+nanbeige33,new3,greedy,all,2,12,C_raw,0.8,0.4472135954999579,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+llama70,new3,greedy,all,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+llama70,new3,greedy,all,2,4,C_raw,0.2,0.4472135954999579,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+llama70,new3,greedy,all,2,5,C_raw,0,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+llama70,new3,greedy,all,2,6,C_raw,0,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+llama70,new3,greedy,all,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+llama70,new3,greedy,all,2,8,C_raw,0,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+llama70,new3,greedy,all,2,9,C_raw,0,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+llama70,new3,greedy,all,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+llama70,new3,greedy,all,2,11,C_raw,0,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+llama70,new3,greedy,all,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+qwen122,new3,greedy,all,2,3,C_raw,1,0.0,4,4,5,6,10,1,0,0.4,trajectory outcomes
+qwen122,new3,greedy,all,2,4,C_raw,1,0.0,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+qwen122,new3,greedy,all,2,5,C_raw,1,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+qwen122,new3,greedy,all,2,6,C_raw,1,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+qwen122,new3,greedy,all,2,7,C_raw,1,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+qwen122,new3,greedy,all,2,8,C_raw,1,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+qwen122,new3,greedy,all,2,9,C_raw,1,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+qwen122,new3,greedy,all,2,10,C_raw,1,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+qwen122,new3,greedy,all,2,11,C_raw,1,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+qwen122,new3,greedy,all,2,12,C_raw,1,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,4,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,5,C_raw,0,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,6,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,8,C_raw,0,0.0,5,5,5,10,10,1,0,0.44285714285714284,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,9,C_raw,0,0.0,5,5,5,10,10,1,0,0.48333333333333334,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,11,C_raw,0,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,all,2,3,A,0.39999999999999997,0.4097575314352394,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,all,2,4,A,0.31666666666666665,0.14593250596181886,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,all,2,5,A,0.35,0.12692955176439846,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,all,2,6,A,0.2533333333333333,0.10327955589886444,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,all,2,7,A,0.22857142857142856,0.07027283689263064,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,all,2,8,A,0.23214285714285715,0.08625819491779428,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,all,2,9,A,0.3027777777777778,0.06984452653943003,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,all,2,10,A,0.2577777777777778,0.059444155993300385,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,all,2,11,A,0.23454545454545453,0.0596592712839986,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,all,2,12,A,0.27121212121212124,0.06406382008253163,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,3,A,0.6,0.5163977794943223,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,4,A,1.0,0.0,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,5,A,1.0,0.0,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,6,A,0.6333333333333333,0.3559026084010437,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,7,A,1.0,0.0,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,8,A,0.5892857142857143,0.4693708096122934,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,9,A,0.39444444444444443,0.3244178071256985,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,10,A,0.28444444444444444,0.06691312468525165,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,11,A,0.25636363636363635,0.1201315471198419,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,all,2,12,A,0.20757575757575758,0.12737890392360543,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,3,A,1.0,0.0,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,4,A,1.0,0.0,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,5,A,1.0,0.0,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,6,A,1.0,0.0,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,7,A,1.0,0.0,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,8,A,1.0,0.0,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,9,A,1.0,0.0,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,10,A,1.0,0.0,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,11,A,1.0,0.0,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,all,2,12,A,1.0,0.0,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,3,A,0.5,0.18257418583505536,6,4,5,6,10,1,0,0.4,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,4,A,0.45,0.27273194908074616,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,5,A,0.23333333333333334,0.2250925735484551,6,4,5,6,10,1,0,0.58,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,6,A,,,0,1,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,7,A,,,0,1,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,10,A,,,0,1,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,all,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,3,A,1.0,0.0,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,4,A,0.5,0.22222222222222224,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,5,A,0.44,0.3438345855527367,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,6,A,0.2866666666666667,0.14418780620007407,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,7,A,0.2857142857142857,0.170367083999984,6,4,5,6,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,8,A,0.2571428571428571,0.1268848818521355,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,9,A,0.22777777777777777,0.08566691486089169,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,10,A,0.23555555555555555,0.06215163544712009,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,11,A,0.36727272727272725,0.15085918610154736,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,all,2,12,A,0.3090909090909091,0.136120246690287,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,3,A,0.6666666666666666,,1,2,5,1,10,1,0,0.4,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,all,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,3,A,0.3333333333333333,0.4714045207910317,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,all,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,3,A,0.13333333333333333,0.17213259316477408,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,4,A,0.23333333333333334,0.21081851067789195,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,5,A,0.33,0.14181364924121764,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,6,A,0.3,0.09026709338484401,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,7,A,0.21428571428571427,0.07186813601696362,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,8,A,0.3,0.129537814368909,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,9,A,0.40555555555555556,0.08506432650263594,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,10,A,0.32666666666666666,0.0770156665515261,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,11,A,0.33636363636363636,0.10540925533894598,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,all,2,12,A,0.3621212121212121,0.11961276499453471,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,3,A,0.19999999999999998,0.23306863292670033,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,4,A,0.5333333333333333,0.10540925533894596,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,5,A,0.36,0.1505545305418162,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,6,A,0.32,0.10795518045769883,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,7,A,0.3,0.12708329461109902,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,8,A,0.3107142857142857,0.053372647074904515,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,9,A,0.24722222222222223,0.07905694150420949,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,10,A,0.23777777777777775,0.04572236848003248,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,11,A,0.24545454545454545,0.07234749325038377,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,all,2,12,A,0.24696969696969698,0.04043559373989514,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,3,A,0.6,0.21081851067789195,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,5,A,0.7,,1,2,5,1,10,1,0,0.58,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,6,A,,,0,1,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,10,A,0.31851851851851853,0.10961961916258327,3,3,5,3,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,11,A,0.5393939393939393,0.027773186030035403,3,3,5,3,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,all,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,3,A,0.8666666666666667,0.1721325931647741,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,4,A,1.0,0.0,6,4,5,6,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,5,A,0.92,0.10327955589886442,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,6,A,1.0,0.0,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,7,A,0.8285714285714285,0.1126872339638022,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,8,A,1.0,0.0,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,9,A,0.9555555555555555,0.05737753105492472,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,10,A,0.508888888888889,0.41645838415606673,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,11,A,0.8490909090909091,0.07620474089212073,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,all,2,12,A,0.2,0.09416178736502157,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,5,A,0.35000000000000003,0.29907264074877266,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,6,A,0.4,0.16865480854231354,6,4,5,6,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,7,A,0.40476190476190477,0.20146853144101123,6,4,5,6,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,8,A,0.39880952380952384,0.12860449310291808,6,4,5,6,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,9,A,0.3472222222222222,0.16576401657377923,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,10,A,0.2911111111111111,0.0968360938954726,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,11,A,0.33939393939393936,0.10199119499618245,6,4,5,6,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,all,2,12,A,0.2318181818181818,0.10076991646154607,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,3,A,0.16666666666666666,0.17568209223157663,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,4,A,0.25,0.16197088596792503,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,5,A,0.28,0.09189365834726815,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,6,A,0.16666666666666666,0.15153535218873174,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,7,A,0.24285714285714285,0.09377178087455193,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,8,A,0.22142857142857142,0.06692128248835807,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,9,A,0.3,0.08958064164776167,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,10,A,0.26666666666666666,0.06108304630544682,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,11,A,0.24727272727272726,0.05762358460123497,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+llama70,new3,greedy,all,2,12,A,0.2606060606060606,0.08353968940660741,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,3,A,1.0,0.0,6,4,5,6,10,1,0,0.4,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,4,A,1.0,0.0,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,5,A,1.0,0.0,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,6,A,1.0,0.0,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,7,A,1.0,0.0,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,8,A,1.0,0.0,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,9,A,0.9666666666666667,0.04303314829119354,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,10,A,0.46222222222222226,0.40216151236807623,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,11,A,1.0,0.0,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+qwen122,new3,greedy,all,2,12,A,0.4318181818181818,0.43804215609607045,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,3,A,0.26666666666666666,0.3063121944908938,10,5,5,10,10,1,0,0.4,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,4,A,0.23333333333333334,0.2249828525701843,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,5,A,0.27,0.13374935098492585,10,5,5,10,10,1,0,0.58,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,6,A,0.28,0.10795518045769883,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,7,A,0.3,0.13663707439147518,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,8,A,0.26785714285714285,0.06992464359804006,10,5,5,10,10,1,0,0.44285714285714284,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,9,A,0.26944444444444443,0.06553829025624588,10,5,5,10,10,1,0,0.48333333333333334,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,10,A,0.3733333333333333,0.10876536203246016,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,11,A,0.31636363636363635,0.07282821277963542,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,all,2,12,A,0.3015151515151515,0.07050837883956064,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not CI
+qwen3-4b-instruct,old11,greedy,strict,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,4,C_raw,0.2,0.4472135954999579,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,5,C_raw,0,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,6,C_raw,0,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,8,C_raw,0,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,9,C_raw,0,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,11,C_raw,0,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,11,C_raw,0,0.0,3,3,5,3,10,1,0,0.4909090909090909,trajectory outcomes
+qwen3-4b-thinking,old11,greedy,strict,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+qwen3.8-27b,old11,greedy,strict,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+mimo-7b,old11,greedy,strict,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,10,C_raw,0,,1,1,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,11,C_raw,0,,1,1,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+nemotron-nano-9b,old11,greedy,strict,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+phi4-mini-reasoning,old11,greedy,strict,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+huginn-3.5b,old11,greedy,strict,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,4,C_raw,0,0.0,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+ouro-1.4b,old11,greedy,strict,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,4,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,5,C_raw,0,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,6,C_raw,0,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,8,C_raw,0,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,9,C_raw,0,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,11,C_raw,0,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+ouro-2.6b,old11,greedy,strict,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+ouro-1.4b-thinking,old11,greedy,strict,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+ouro-2.6b-thinking,old11,greedy,strict,2,12,C_raw,0,,1,1,5,0,10,1,0,0.509090909090909,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+nanbeige33,new3,greedy,strict,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+llama70,new3,greedy,strict,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+llama70,new3,greedy,strict,2,4,C_raw,0.2,0.4472135954999579,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+llama70,new3,greedy,strict,2,5,C_raw,0,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+llama70,new3,greedy,strict,2,6,C_raw,0,0.0,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+llama70,new3,greedy,strict,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+llama70,new3,greedy,strict,2,8,C_raw,0,0.0,5,5,5,10,10,1,0,0.4428571428571429,trajectory outcomes
+llama70,new3,greedy,strict,2,9,C_raw,0,0.0,5,5,5,10,10,1,0,0.4833333333333333,trajectory outcomes
+llama70,new3,greedy,strict,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+llama70,new3,greedy,strict,2,11,C_raw,0,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+llama70,new3,greedy,strict,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+qwen122,new3,greedy,strict,2,3,C_raw,,,0,0,5,0,10,1,0,0.4,trajectory outcomes
+qwen122,new3,greedy,strict,2,4,C_raw,,,0,0,5,0,10,1,0,0.5333333333333333,trajectory outcomes
+qwen122,new3,greedy,strict,2,5,C_raw,,,0,0,5,0,10,1,0,0.58,trajectory outcomes
+qwen122,new3,greedy,strict,2,6,C_raw,,,0,0,5,0,10,1,0,0.4666666666666667,trajectory outcomes
+qwen122,new3,greedy,strict,2,7,C_raw,,,0,0,5,0,10,1,0,0.49523809523809526,trajectory outcomes
+qwen122,new3,greedy,strict,2,8,C_raw,,,0,0,5,0,10,1,0,0.4428571428571429,trajectory outcomes
+qwen122,new3,greedy,strict,2,9,C_raw,,,0,0,5,0,10,1,0,0.4833333333333333,trajectory outcomes
+qwen122,new3,greedy,strict,2,10,C_raw,,,0,0,5,0,10,1,0,0.4533333333333333,trajectory outcomes
+qwen122,new3,greedy,strict,2,11,C_raw,,,0,0,5,0,10,1,0,0.4909090909090909,trajectory outcomes
+qwen122,new3,greedy,strict,2,12,C_raw,,,0,0,5,0,10,1,0,0.509090909090909,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,3,C_raw,1,0.0,5,5,5,10,10,1,0,0.4,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,4,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.5333333333333333,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,5,C_raw,0,0.0,5,5,5,10,10,1,0,0.58,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,6,C_raw,0.4,0.5477225575051661,5,5,5,10,10,1,0,0.4666666666666667,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,7,C_raw,0,0.0,5,5,5,10,10,1,0,0.49523809523809526,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,8,C_raw,0,0.0,4,4,5,6,10,1,0,0.44285714285714284,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,9,C_raw,0,0.0,5,5,5,10,10,1,0,0.48333333333333334,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,10,C_raw,0,0.0,5,5,5,10,10,1,0,0.4533333333333333,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,11,C_raw,0,0.0,5,5,5,10,10,1,0,0.4909090909090909,trajectory outcomes
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,12,C_raw,0,0.0,5,5,5,10,10,1,0,0.509090909090909,trajectory outcomes
+qwen3-4b-instruct,old11,greedy,strict,2,3,A,0.39999999999999997,0.4097575314352394,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,strict,2,4,A,0.31666666666666665,0.14593250596181886,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,strict,2,5,A,0.35,0.12692955176439846,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,strict,2,6,A,0.2533333333333333,0.10327955589886444,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,strict,2,7,A,0.22857142857142856,0.07027283689263064,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,strict,2,8,A,0.23214285714285715,0.08625819491779428,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,strict,2,9,A,0.3027777777777778,0.06984452653943003,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,strict,2,10,A,0.2577777777777778,0.059444155993300385,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,strict,2,11,A,0.23454545454545453,0.0596592712839986,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+qwen3-4b-instruct,old11,greedy,strict,2,12,A,0.27121212121212124,0.06406382008253163,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,11,A,0.20606060606060606,0.08198635914223444,3,3,5,3,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+qwen3-4b-thinking,old11,greedy,strict,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+qwen3.8-27b,old11,greedy,strict,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+mimo-7b,old11,greedy,strict,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,10,A,,,0,1,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,11,A,,,0,1,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+nemotron-nano-9b,old11,greedy,strict,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+phi4-mini-reasoning,old11,greedy,strict,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+huginn-3.5b,old11,greedy,strict,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,4,A,0.23333333333333334,0.21081851067789195,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,7,A,0.21428571428571427,0.07186813601696362,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,10,A,0.32666666666666666,0.0770156665515261,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+ouro-1.4b,old11,greedy,strict,2,12,A,0.3621212121212121,0.11961276499453471,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,3,A,0.19999999999999998,0.23306863292670033,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,4,A,0.5333333333333333,0.10540925533894596,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,5,A,0.36,0.1505545305418162,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,6,A,0.32,0.10795518045769883,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,7,A,0.3,0.12708329461109902,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,8,A,0.3107142857142857,0.053372647074904515,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,9,A,0.24722222222222223,0.07905694150420949,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,10,A,0.23777777777777775,0.04572236848003248,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,11,A,0.24545454545454545,0.07234749325038377,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+ouro-2.6b,old11,greedy,strict,2,12,A,0.24696969696969698,0.04043559373989514,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+ouro-1.4b-thinking,old11,greedy,strict,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+ouro-2.6b-thinking,old11,greedy,strict,2,12,A,,,0,1,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+nanbeige33,new3,greedy,strict,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,3,A,0.16666666666666666,0.17568209223157663,10,5,5,10,10,1,0,0.4,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,4,A,0.25,0.16197088596792503,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,5,A,0.28,0.09189365834726815,10,5,5,10,10,1,0,0.58,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,6,A,0.16666666666666666,0.15153535218873174,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,7,A,0.24285714285714285,0.09377178087455193,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,8,A,0.22142857142857142,0.06692128248835807,10,5,5,10,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,9,A,0.3,0.08958064164776167,10,5,5,10,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,10,A,0.26666666666666666,0.06108304630544682,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,11,A,0.24727272727272726,0.05762358460123497,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+llama70,new3,greedy,strict,2,12,A,0.2606060606060606,0.08353968940660741,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,3,A,,,0,0,5,0,10,1,0,0.4,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,4,A,,,0,0,5,0,10,1,0,0.5333333333333333,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,5,A,,,0,0,5,0,10,1,0,0.58,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,6,A,,,0,0,5,0,10,1,0,0.4666666666666667,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,7,A,,,0,0,5,0,10,1,0,0.49523809523809526,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,8,A,,,0,0,5,0,10,1,0,0.4428571428571429,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,9,A,,,0,0,5,0,10,1,0,0.4833333333333333,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,10,A,,,0,0,5,0,10,1,0,0.4533333333333333,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,11,A,,,0,0,5,0,10,1,0,0.4909090909090909,dependent pair scores; not SE or CI
+qwen122,new3,greedy,strict,2,12,A,,,0,0,5,0,10,1,0,0.509090909090909,dependent pair scores; not SE or CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,3,A,0.26666666666666666,0.3063121944908938,10,5,5,10,10,1,0,0.4,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,4,A,0.23333333333333334,0.2249828525701843,10,5,5,10,10,1,0,0.5333333333333333,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,5,A,0.27,0.13374935098492585,10,5,5,10,10,1,0,0.58,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,6,A,0.28,0.10795518045769883,10,5,5,10,10,1,0,0.4666666666666667,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,7,A,0.3,0.13663707439147518,10,5,5,10,10,1,0,0.49523809523809526,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,8,A,0.25595238095238093,0.047470004850897356,6,4,5,6,10,1,0,0.44285714285714284,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,9,A,0.26944444444444443,0.06553829025624588,10,5,5,10,10,1,0,0.48333333333333334,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,10,A,0.3733333333333333,0.10876536203246016,10,5,5,10,10,1,0,0.4533333333333333,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,11,A,0.31636363636363635,0.07282821277963542,10,5,5,10,10,1,0,0.4909090909090909,dependent pair scores; not CI
+glm-5.2-nonthinking,glm52_nonthinking_official,greedy,strict,2,12,A,0.3015151515151515,0.07050837883956064,10,5,5,10,10,1,0,0.509090909090909,dependent pair scores; not CI

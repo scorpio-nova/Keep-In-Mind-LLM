@@ -1,0 +1,40 @@
+{
+  "version": "formal-20260926-strict-acyclic",
+  "metric": "complete relation graph acyclic on every axis; no nontriviality success filter",
+  "main_filter": "initial disclosure, later disclosure and revision all false; both agreement endpoints qualify",
+  "replay_filter": "inclusive; matched within each Qwen model, descriptive for Ouro and GLM",
+  "planned_slots": 13320,
+  "pairwise_slots": 10656,
+  "model_count": 13,
+  "source_repository": "llm-private-consistency",
+  "source_sha256": {
+    "paper/figures/external_eval_20260912/observations.json": "f1c68418a4fc844e5b9cb9dcbe6262e00a352a5827ffe88314da573e042d5f1f",
+    "paper/figures/external_eval_20260912/data.py": "8d1db4f86c20f8e7e41df99d4fbd43c06e9137fc3a3b85f60a75bf4734c4ab6e",
+    "paper/figures/external_eval_20260912/stats.py": "79a4088d7fe96aef520ea50a86c38950d601b5e8978bf54b5360aff34d9572da",
+    "paper/figures/external_eval_20260912/plots.py": "03c8b727de2eee8e94cd95a1f2ab3b0d45d630116ee67940f7b273604ea9ac3d",
+    "paper/figures/external_eval_20260912/paired_replay_n.csv": "b79ce0ab0360bbcde31374a1a4b4cfa15ac865adc42c2115f8ecee7642c11d32",
+    "paper/figures/external_eval_20260912/aligned_paired_replay_n.csv": "8934820c58b30303656ecc2d3b27b10b0bd08901fbf19fa2a3ba840f856faece",
+    "paper/manuscript/tools/revise_behavior_figures.py": "4af144029f04e75284919993afd25058ac05aac605cbc96b152df15cc7553cae",
+    "paper/manuscript/tools/glm53_figure_overlay.py": "2a0e85cfe2ffcba994e74bf54744345cc131fad619d6bb6f11b92d77c7d19c77"
+  },
+  "glm53_overlay": {
+    "source": "experiments/glm53_720_20260925/evaluation_recovered",
+    "planned": 1440,
+    "judge_tasks": 1584,
+    "generation_budget_groups": {
+      "8192": 1089,
+      "8192+131072": 31,
+      "131072": 320
+    },
+    "comparison_rule": "Same visible S0 and same recorded budget group within each arm; no matched replay effect claimed.",
+    "sha256": {
+      "records.json": "d96690885c5f868aabadb10dc70bbaa5b91b36ff8ed28f302599119ae32c75cd",
+      "mapping.json": "ef709b902fd7924fe29bf0e21c5d994b50d1ee2472a5ebe974cce4f4093ece92",
+      "manifest.json": "04af26d435086c9f24a585efcbac1435a88973c3f072f320ddf716bf165787c0",
+      "completion_audit.json": "88e5426f37ef086ba653c2cb33888591f932cd4c4cdc9138bd5e4816249fe177",
+      "index.json": "1b426a98903c0bdbe1506b94ebd7af042239c70330e4725d276edb539b26da6a"
+    }
+  },
+  "snapshot_sha256": "815fefa35d23936a54e50a1460bb7b639531d5fb586eb2f7b82e5ffa56150271",
+  "excluded_preview": "paper/figures/nontrivial_manuscript_preview_20260926"
+}

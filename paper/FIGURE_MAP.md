@@ -1,4 +1,4 @@
-# Final behavioral figure map
+# Historical V3.7 behavioral figure map
 
 | Snapshot PDF | Rebuild function | Data/filter | Support |
 |---|---|---|---|
@@ -17,3 +17,9 @@ metadata, font layout or bytes across Matplotlib versions.
 
 The five PDF snapshots are behavioral panels only. The READY/cone and new PRISM
 answer-pre readout experiments are separate and are not implied by this map.
+
+## Revised paper panels
+
+The 2026-11-13 randomized Figure 3 and visual appendix have separate builders,
+frozen inputs and validation in [rebuttal_snapshot](rebuttal_snapshot/README.md).
+The historical panels listed above do not regenerate those additions.

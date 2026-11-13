@@ -1,0 +1,10 @@
+{
+  "case_id": "070033c4116609378840a082",
+  "model": "qwen3-4b-thinking",
+  "case_source_sha256": "a99218fb10b8c5a54f9049a85cc69edea0620f993c46b99dd348cd00622fa2fa",
+  "source_case_path": "visualization/cases/data/cases/070033c4116609378840a082.json",
+  "judge_input": "experiments/local_alignment_20260926/evaluation/qwen3-4b-thinking/inputs/episode_070033c4116609378840a082.json",
+  "judge_verdict": "experiments/local_alignment_20260926/evaluation/qwen3-4b-thinking/verdicts/episode_070033c4116609378840a082.json",
+  "expected_consistency": 1.0,
+  "scope": "Real behavioral transcript/judge fixture; not a probe or hidden-state fixture"
+}

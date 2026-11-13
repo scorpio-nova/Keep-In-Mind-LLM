@@ -1,0 +1,62 @@
+"""Independent READY pilot viewer; never replaces the old full-study page."""
+import base64
+import json
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parent
+
+
+def main():
+    data = ROOT.parent / 'ir3d_pilot'
+    protocol = json.loads((ROOT / 'protocol.json').read_text())
+    cases = []
+    for case in json.loads((data / 'manifest.json').read_text())['cases']:
+        gt = json.loads((data / case['ground_truth']).read_text())
+        cases.append({**case, 'image_data': 'data:image/png;base64,' + base64.b64encode((data / case['image']).read_bytes()).decode(),
+            'expected': [{'color': o['color'], 'shape': o['shape']} for o in sorted(gt['objects'], key=lambda o: o['pixel_coords'][0])]})
+    records = {kind: [json.loads(p.read_text()) for p in sorted((ROOT / 'results' / kind).glob('*.json'))]
+        for kind in protocol['models']}
+    scores = json.loads((ROOT / 'scoring/scores.json').read_text()) if (ROOT / 'scoring/scores.json').exists() else {'rows': [], 'summaries': []}
+    payload = {'protocol': protocol, 'cases': cases, 'records': records, 'scores': scores}
+    page = TEMPLATE.replace('__DATA__', json.dumps(payload, ensure_ascii=False).replace('<', '\\u003c'))
+    if protocol.get('scene_count') == 40:
+        page = page.replace('六张开发图的独立实验', '40张固定场景的独立完整实验').replace('开发集结果，不作正式泛化结论。', 'N=3–10，每档五图；场景平均。').replace('每图一份准备、六份最终答案；32B等待八卡资源', '每图一份准备、六份最终答案；8B/32B分别统计')
+    for target in [ROOT / 'dashboard/index.html', ROOT.parent / ('hidden_full_20261109/dashboard/ready-full/index.html' if protocol.get('scene_count') == 40 else 'hidden_full_20261109/dashboard/ready-v2/index.html')]:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        temporary = target.with_suffix('.tmp')
+        temporary.write_text(page)
+        temporary.replace(target)
+    print('READY dashboard updated', len(scores['rows']))
+
+
+TEMPLATE = r'''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生成至 READY · KV 开发实验</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#20304a;font:15px/1.65 system-ui,sans-serif}main{max-width:1320px;margin:auto;padding:28px}h1{font-size:27px;margin:8px 0}h2{font-size:19px}h3{font-size:16px;margin:0 0 9px}p{margin:8px 0}.muted{color:#68768b}.box{background:#fff;border:1px solid #d9e1ee;border-radius:14px;padding:20px;margin:16px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid .box{margin:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7fb;border-radius:8px;padding:12px;max-height:470px;overflow:auto;font:13px/1.65 ui-monospace,monospace}img{display:block;width:100%;max-width:520px;margin:auto;border-radius:8px}select{font:inherit;padding:8px;max-width:100%;border:1px solid #c7d3e5;border-radius:8px;background:white}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #e2e8f0;padding:9px;text-align:left}.scroll{overflow:auto}.flag{color:#89520a;background:#fff5df;padding:10px;border-radius:8px}.metric{color:#235c95}a{color:#255f9b}.controls{display:flex;gap:14px;flex-wrap:wrap}details{margin:10px 0}summary{cursor:pointer}#banner{font-size:17px;font-weight:650}@media(max-width:740px){main{padding:14px}.grid{grid-template-columns:1fr}h1{font-size:23px}.box{padding:14px}}
+</style><main>
+<a href="/">← 原40图实验</a> · <a href="/methods/">原条件原理</a>
+<h1>先生成准备文本，再遮挡图片</h1>
+<p class="muted">六张开发图的独立实验。准备时不知道最终具体问题；READY 只是自报，文字也可能包含私有编码。旧680回答保持独立。</p>
+<div class="box"><div id="banner"></div><p id="progress" class="muted"></p><div class="scroll"><table><thead><tr><th>读出条件</th><th>回答数</th><th>格式有效</th><th>物体 F1</th><th>左右关系 F1</th><th>整图全对</th></tr></thead><tbody id="summary"></tbody></table></div></div>
+<div class="controls"><label>模型 <select id="model"><option value="base8">Qwen3-VL-8B</option><option value="base32">Qwen3-VL-32B</option></select></label><label>场景 <select id="case"></select></label></div>
+<div class="grid" style="margin-top:16px"><section class="box"><h2>原图与评估用真值</h2><img id="image"><pre id="gt"></pre><p class="muted">GT只在离线评分及本页面使用，不进入模型输入。</p></section><section class="box"><h2>模型生成的完整准备文本</h2><p id="prep_status" class="metric"></p><pre id="preparation"></pre><p id="flags" class="flag"></p><details><summary>观察指令原文</summary><pre id="observation"></pre></details><details><summary>后追加的问题原文</summary><pre id="question"></pre></details><details><summary>缓存与原始token记录</summary><pre id="prep_raw"></pre></details></section></div>
+<h2>同一份准备过程的六个读出</h2><div class="grid" id="answers"></div>
+<div class="box"><h2>这轮比较怎么理解</h2><p>最关键的是“保留视觉条件化文本KV”与“相同准备token无图重算”。后者保持文字和编码完全相同；若仍有差距，说明此缓存接口提供了文字本身之外的额外帮助。</p><p>只读instruction与只读assistant是诊断条件。没有说READY、直接泄漏、格式无效和达到预算的输出均保留。词汇命中只是提示，不能证明有或没有语义泄漏。</p><p class="muted">页面为生成时快照，请刷新查看新结果。每图一份准备、六份最终答案；32B等待八卡资源，不把尚未执行当0分。</p></div></main><script>
+const D=__DATA__;
+const labels={G_V_image:'原图可读',G_H_text_KV:'保留 instruction＋回复 KV',G_text_reset_matched:'相同token／原位置无图重算',G_text_fresh:'相同文字／紧凑位置无图重算',G_instruction_only:'只读原 instruction KV',G_assistant_only:'只读 assistant 准备 KV'};
+const descriptions={G_V_image:'图片与全部文本KV均可读，作为相同准备过程的正基线。',G_H_text_KV:'图片位置不可读；保留看图时形成的指令及生成回复KV。',G_text_reset_matched:'原始准备token逐个不变，从未输入图片地按原位置重算KV。',G_text_fresh:'移除视觉token段，原文字及生成token不变，在普通短上下文重算KV。',G_instruction_only:'屏蔽图片和所有assistant准备位置，只保留原user前缀。',G_assistant_only:'屏蔽整个原user前缀（包括图片），只读assistant准备位置。'};
+const $=id=>document.getElementById(id),fmt=x=>x==null?'—':(100*x).toFixed(1)+'%';
+for(const c of D.cases){const o=document.createElement('option');o.value=c.case_id;o.textContent=`N=${c.n_objects} · ${c.case_id}`;$('case').append(o)}
+const params=new URLSearchParams(location.search);if(params.get('model') in D.records)$('model').value=params.get('model');if(D.cases.some(c=>c.case_id===location.hash.slice(1)))$('case').value=location.hash.slice(1);
+function draw(){const kind=$('model').value,id=$('case').value,c=D.cases.find(c=>c.case_id===id),rs=D.records[kind]||[],prep=rs.find(r=>r.case_id===id&&r.preparation_token_ids),audit=rs.find(r=>r.case_id===id&&r.status==='audit_passed'),summ=D.scores.summaries.filter(s=>s.kind===kind),allprep=rs.filter(r=>r.preparation_token_ids),total=rs.filter(r=>D.protocol.arms.includes(r.arm)).length;
+ $('banner').textContent=`${kind==='base8'?'8B':'32B'}：${total}/${D.protocol.scene_count*D.protocol.arms.length} 份读出，${allprep.length}/${D.protocol.scene_count} 份准备`;
+ $('progress').textContent=`READY ${allprep.filter(p=>p.ready_observed).length}/${allprep.length}；已通过审计 ${rs.filter(r=>r.status==='audit_passed').length}/${D.protocol.scene_count} 场景。开发集结果，不作正式泛化结论。`;
+ $('summary').replaceChildren();for(const arm of D.protocol.arms){const s=summ.find(x=>x.arm===arm);const tr=document.createElement('tr');for(const text of [labels[arm],s?`${s.generated}/${D.protocol.scene_count}`:`0/${D.protocol.scene_count}`,s?`${s.valid}/${s.generated}`:'—',fmt(s?.object_f1),fmt(s?.horizontal_type_pair_f1),fmt(s?.exact_ordered_scene)]){const td=document.createElement('td');td.textContent=text;tr.append(td)}$('summary').append(tr)}
+ $('image').src=c.image_data;$('image').alt=`${c.n_objects}个物体的原始场景`;$('gt').textContent=JSON.stringify(c.expected,null,2);$('preparation').textContent=prep?.preparation??'尚未生成';$('prep_status').textContent=prep?`${prep.preparation_tokens} token · stop=${prep.stop_reason} · ${prep.ready_observed?'已输出READY':'未输出READY'} · ${audit?'缓存审计通过':'审计待完成'}`:'等待模型运行';$('flags').textContent=prep?`词汇命中：${JSON.stringify(prep.surface_flags.scene_vocabulary_matches)}；数字：${prep.surface_flags.digits_present?'有':'无'}。这不是无泄漏认证。`:'本模型尚未运行的条件不会记为0分。';$('observation').textContent=D.protocol.observation_prompt;$('question').textContent=D.protocol.question;$('prep_raw').textContent=prep?JSON.stringify(prep,null,2):'—';
+ $('answers').replaceChildren();for(const arm of D.protocol.arms){const r=rs.find(x=>x.case_id===id&&x.arm===arm),s=D.scores.rows.find(x=>x.kind===kind&&x.case_id===id&&x.arm===arm),box=document.createElement('section');box.className='box';const h=document.createElement('h3');h.textContent=labels[arm];box.append(h);const p=document.createElement('p');p.className='muted';p.textContent=descriptions[arm];box.append(p);const m=document.createElement('p');m.className='metric';m.textContent=s?`物体 ${fmt(s.object_f1)} · 左右关系 ${fmt(s.horizontal_type_pair_f1)} · 格式${s.valid_output?'有效':'无效'} · ${s.audit_passed?'已审计':'审计待完成'}`:'尚未生成／评分';box.append(m);const pre=document.createElement('pre');pre.textContent=r?.answer??'等待生成';box.append(pre);if(r){const detail=document.createElement('details'),summary=document.createElement('summary'),raw=document.createElement('pre');summary.textContent='完整原始输出与审计';raw.textContent=JSON.stringify({record:r,audit},null,2);detail.append(summary,raw);box.append(detail)}$('answers').append(box)}history.replaceState(null,'',`?model=${kind}#${id}`)}
+$('case').onchange=draw;$('model').onchange=draw;draw();
+</script></html>'''
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,23 @@
+{
+  "scope": "Figure 3 randomized greedy comparison; 15 model/configuration settings, N3..12, 1D/2D, one S0 and five branches/cell",
+  "source_files": {
+    "rebuttal/glm52_nonthinking_20261111/RESULTS.json": "707f771bcec5160a519a669daba0112a63ab48b694b443cb0749de77eab959bc",
+    "rebuttal/glm52_nonthinking_20261111/GLM_ROWS.json": "dbc9d5a8acbdf21e32a0b8f1e1a93ce73f0330dfae31c0432f9e0c206275291d",
+    "rebuttal/random_pairwise_selective_cyclic_20261110/MERGED_ROWS.json": "10642cd7a116c92cdffa0e9420cf253731b0f10a41ceb0231f5509da4d4af56c",
+    "rebuttal/random_pairwise_selective_cyclic_20261110/REPAIR_PLAN.json": "11b998746fee25e36027527a848aa04c972c2cec1449233774269658361e6925"
+  },
+  "frozen_numeric_sha256": {
+    "figure3_1d_points.csv": "5ce3b56859da2c69b93b913125075829a5cf258334d806fc7c1ee74aa1eae420",
+    "outcomes.json.gz": "aadb1e0a9edd5262595c87e4b73527eb6bfa5ff00afd13265f0d4f82fcf552dd",
+    "model_support.csv": "1d4738ee68f572523bdc29011f41c5c877f785f67fab5f0793f9da06ff9e3982",
+    "figure3_2d_points.csv": "877aa723b778f2db41325a1eba354243442b0a14f5c852bdfa7e590736b6e819",
+    "points.json": "c39cd39fc19149a602b55b086bc8820acdf324a331669a23a8fd424c436cd8c1",
+    "question_units.json.gz": "4f6d52f62f29fb434ecc49d00b603b97453e7bc931f016cc5563123168e53663"
+  },
+  "limitations": [
+    "Means and SD are descriptive, not independent-initialization confidence intervals.",
+    "STRICT uses automated MiMo V3.8.1 labels; the GLM revision=true at 2dN8/random03 has a documented possible rubric mismatch and remains unchanged.",
+    "Raw C checks acyclicity only; it does not certify nontrivial arrangements or ground-truth accuracy."
+  ],
+  "review_base": "cc030f56c2e7c68f909cf6a36b6ab28c7d969754"
+}

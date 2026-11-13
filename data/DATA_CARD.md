@@ -51,3 +51,10 @@ The included numeric data, frozen protocol artifacts and behavioral figures are
 CC BY 4.0; see `DATA_LICENSE.md`. Raw evidence distribution and full historical
 runtime reconstruction are outside this numeric snapshot. Public reproducibility
 claims stay within the included numeric analysis layer.
+
+## Supplemental evidence snapshot
+
+The numeric release above remains unchanged. Transcript, judge and rebuttal
+evidence is now available separately under `data/evidence/`; see
+[contents, redaction policy and limits](../docs/EVIDENCE.md). Earlier exclusions
+in this numeric data card apply to the numeric observations file only.

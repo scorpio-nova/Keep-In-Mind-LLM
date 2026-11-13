@@ -15,3 +15,14 @@ The author selected MIT for behavioral code and CC BY 4.0 for data/figures on
 distribution includes components under MIT and Apache-2.0; no single top-level
 license supersedes the upstream notices. The included numeric data license
 does not extend to unshipped raw transcripts or model weights.
+
+## Expanded evidence/runtime source (2026-11-13)
+
+Original project generation/judge/scoring scripts in `runtimes/workspace/` are
+covered by the top-level MIT grant. Vendored Transformers inspection sources
+retain their Hugging Face copyright headers and Apache-2.0 terms; the complete
+Apache-2.0 text is already included as `JacobianLens-Apache-2.0.txt`. That filename
+does not limit the legal text to one upstream project. PRISM and Jacobian Lens
+retain their existing notices. Evidence shard membership does not change the
+license of embedded third-party code, datasets or model checkpoints. Released
+contributor-owned transcript/judge evidence follows DATA_LICENSE.md.

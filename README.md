@@ -4,8 +4,8 @@ A benchmark and analysis snapshot for private relational self-consistency,
 with portable PRISM spatial readouts.
 
 **Release candidate; not published.** This repository has a fresh Git history.
-It contains selected source files and numeric results, not the private research
-workspace or its history. Behavioral code is MIT; numeric results, frozen
+It contains generation/scoring source, numeric results, raw transcript and judge
+evidence shards, with a separate registry for unavailable probe artifacts. Behavioral code is MIT; numeric results, frozen
 protocol artifacts and behavioral figures are CC BY 4.0. The confirmed paper
 title is **Keep in mind: Can LLMs imagine object relations without speaking?**;
 authors remain anonymous in [CITATION.cff](CITATION.cff).
@@ -58,10 +58,26 @@ is retained in `envs/analysis-tested.txt`. Use a separate pinned GPU environment
 for capture. For a pinned CPU setup, install the clean requirements first, then
 install this package with `python -m pip install --no-deps -e .`.
 
-This is **analysis reproduction from saved numeric observations**, not regeneration
-of model answers or rejudging of transcripts. Raw API payloads, private case
-browser copies and experimental operations records are excluded. See
-[data card](data/DATA_CARD.md) and [reproduction scope](docs/REPRODUCTION.md).
+The unchanged numeric release is supplemented by **raw transcript and judge
+evidence**, generation/scoring runtime sources, and rebuttal experiment records.
+See [evidence contents and reproduction](docs/EVIDENCE.md), and the
+[revised Figure 3 / visual appendix snapshot](paper/rebuttal_snapshot/README.md). Exact coverage,
+redactions and hashes are in `data/evidence/registry.json` and its file inventory.
+
+```sh
+python scripts/evidence.py list
+python scripts/evidence.py verify
+python scripts/evidence.py extract --group behavioral-cases \
+  --group behavioral-generation --group behavioral-judges-v37 \
+  --output artifacts/raw-paper
+python scripts/rescore_transcripts.py --evidence artifacts/raw-paper \
+  --output artifacts/raw-paper-audit
+```
+
+These commands do not call model/judge APIs. Missing evidence and parser
+changes are reported explicitly. The [release audit](data/EVIDENCE_AUDIT.json)
+and [missing artifact registry](models/ARTIFACTS.json) define practical limits.
+See [anonymous publication](docs/ANONYMOUS_PUBLICATION.md) for hosting status.
 
 ## Internal spatial readouts
 
@@ -78,6 +94,10 @@ prism-readout predict --bundle models/1d --hidden hidden.npy \
 ```
 
 **The trained weights, real hidden caches and 27B backbone are not included.**
+The [probe supplement](paper/probe_supplement/README.zh-CN.md) contains detailed
+training/split settings, 127,590 scalar comparisons and cross-question analysis.
+Verify those measurements with `python scripts/verify_probe_comparisons.py
+--output artifacts/probe-audit` (one command on one line).
 No download URL is invented. See [readout usage](docs/prism_readout.md) and
 [artifact registry](models/ARTIFACTS.json). The existing code reads the answer-pre
 W4 window at zero-based block 35 using a 512-dimensional gradient subspace;
@@ -86,6 +106,8 @@ this is distinct from READY-position cone plots.
 ## Layout
 
 ```text
+runtimes/workspace/        historical generation, judge and visual-scoring source
+data/evidence/             hashed transcript, raw-response and verdict shards
 src/prsc/                  task prompts, scoring, frozen-result statistics, plots
 src/prism_readout/          portable 1D/2D relation readout
 src/jlens/                 Jacobian lens and Qwen adapters, with upstream notices
@@ -98,8 +120,9 @@ tests/                     offline and optional Torch tests
 docs/                      methods, reproduction limits and release handoff
 ```
 
-Current `prsc.judge_prompts` is the separately versioned **V3.8.1 candidate**.
-It did not produce this release's results. Never relabel existing V3.7 verdicts
+Current `prsc.judge_prompts` is separately versioned **V3.8.1**.
+It did not produce the frozen V3.7 numeric release; it was used in supplementary
+batches recorded separately in the evidence registry. Never relabel existing V3.7 verdicts
 as V3.8.1 or combine them without a distinct analysis release.
 
 ## Provenance and licensing
