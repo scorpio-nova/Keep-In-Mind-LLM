@@ -43,4 +43,4 @@ The prepared local history already follows this order: source/runtime commit
 `5f40c66`, case evidence `a1e34f3`, behavioral generation/judges `affda03`,
 randomized/probe generation `ae68d21`, randomized judges `feed77f`, and visual
 controls `68aaddb`. Push these commits in order after creating the empty source
-repository. The final `68aaddb` is the anonymous release tree's HEAD.
+repository. The final `a9fe77b` is the anonymous release tree's HEAD.
