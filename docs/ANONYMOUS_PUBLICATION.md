@@ -38,3 +38,9 @@ The complete evidence snapshot exceeds the GitHub single-push limit. Upload
 data groups in separate commits/pushes (each below 1 GiB), then update the final
 main branch. Do not attempt one initial push containing the entire snapshot.
 See https://docs.github.com/en/get-started/using-git/troubleshooting-the-2-gb-push-limit.
+
+The prepared local history already follows this order: source/runtime commit
+`5f40c66`, case evidence `a1e34f3`, behavioral generation/judges `affda03`,
+randomized/probe generation `ae68d21`, randomized judges `feed77f`, and visual
+controls `68aaddb`. Push these commits in order after creating the empty source
+repository. The final `68aaddb` is the anonymous release tree's HEAD.
