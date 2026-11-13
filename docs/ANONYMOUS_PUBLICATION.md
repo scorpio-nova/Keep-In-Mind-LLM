@@ -41,6 +41,6 @@ See https://docs.github.com/en/get-started/using-git/troubleshooting-the-2-gb-pu
 
 The prepared local history already follows this order: source/runtime commit
 `5f40c66`, case evidence `a1e34f3`, behavioral generation/judges `affda03`,
-randomized/probe generation `ae68d21`, randomized judges `feed77f`, and visual
-controls `68aaddb`. Push these commits in order after creating the empty source
+randomized/probe generation `ae68d21`, randomized judges `feed77f`, visual
+controls `68aaddb`, and the publication instructions `a9fe77b`/`a1e6dfb`. Push these commits in order after creating the empty source
 repository. The final `a9fe77b` is the anonymous release tree's HEAD.
