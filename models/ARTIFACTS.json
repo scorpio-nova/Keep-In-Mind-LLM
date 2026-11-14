@@ -74,7 +74,8 @@
       ]
     }
   ],
-  "checked_date": "2026-11-13",
+  "checked_date": "2026-11-14",
   "local_search": "The local readout checkout contains source/validation reports; its outputs directory contains no weights or caches.",
-  "available_supplement": "paper/probe_supplement: 127590 per-comparison readout measurements, trajectory inventory, aggregate tables, detailed training/split settings and cross-question analysis source; no hidden arrays or weights."
+  "available_supplement": "paper/probe_supplement: 127590 per-comparison readout measurements, trajectory inventory, aggregate tables, detailed training/split settings and cross-question analysis source; no hidden arrays or weights.",
+  "upstream_audit": "docs/PRISM_ARTIFACT_REQUEST.md"
 }

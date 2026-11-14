@@ -17,6 +17,8 @@ jobs:
       - run: python scripts/evidence.py verify
       - run: python scripts/evidence.py extract --group behavioral-cases --group behavioral-generation --group behavioral-judges-v37 --output artifacts/raw-paper
       - run: python scripts/rescore_transcripts.py --evidence artifacts/raw-paper --output artifacts/raw-paper-audit
+      - run: python scripts/evidence.py extract --group randomized-generation --group strong-generation --group randomized-judges-and-controls --output artifacts/raw-randomized
+      - run: python scripts/audit_randomized_transcripts.py --evidence artifacts/raw-randomized --output artifacts/randomized-audit
       - run: python paper/rebuttal_snapshot/tools/randomized_behavior/verify.py
       - run: python scripts/verify_probe_comparisons.py --output artifacts/probe-audit
       - run: prsc validate --release data/releases/paper-final-v37

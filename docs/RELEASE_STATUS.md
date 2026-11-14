@@ -1,6 +1,8 @@
-# Release status (2026-11-13)
+# Release status (2026-11-14)
 
-Locally prepared; anonymous hosting is not yet verified.
+The reviewed source is being uploaded to a private GitHub repository.
+Anonymous mirror access awaits separate GitHub App authorization; there is
+no verified anonymous URL yet.
 
 The unchanged `paper-final-v37` numeric release now has a complementary evidence
 snapshot, historical runtime sources and an offline transcript/verdict audit.

@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "expected": 13320,
+  "checks": {
+    "transcripts": 13320,
+    "huginn-3.5b": 720,
+    "saved_verdict_fields": 31878,
+    "ouro-1.4b-thinking": 1440,
+    "ouro-2.6b": 720,
+    "ouro-2.6b-thinking": 1440,
+    "qwen3.8-27b": 1440,
+    "glm-5.2": 1080,
+    "mimo-7b": 720,
+    "phi4-mini-reasoning": 720,
+    "ouro-1.4b": 720,
+    "qwen3-4b-instruct": 720,
+    "nemotron-nano-9b": 720,
+    "qwen3-4b-thinking": 1440,
+    "glm-5.3": 1440
+  },
+  "differences": [],
+  "limitation": "Semantic labels are audited against saved verdicts; no new LLM calls. Graph parser differences are reported, never silently patched."
+}

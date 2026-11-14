@@ -3,7 +3,7 @@
 A benchmark and analysis snapshot for private relational self-consistency,
 with portable PRISM spatial readouts.
 
-**Release candidate; not published.** This repository has a fresh Git history.
+**Anonymous review artifact candidate.** This repository has a fresh Git history.
 It contains generation/scoring source, numeric results, raw transcript and judge
 evidence shards, with a separate registry for unavailable probe artifacts. Behavioral code is MIT; numeric results, frozen
 protocol artifacts and behavioral figures are CC BY 4.0. The confirmed paper
@@ -96,8 +96,11 @@ prism-readout predict --bundle models/1d --hidden hidden.npy \
 **The trained weights, real hidden caches and 27B backbone are not included.**
 The [probe supplement](paper/probe_supplement/README.zh-CN.md) contains detailed
 training/split settings, 127,590 scalar comparisons and cross-question analysis.
-Verify those measurements with `python scripts/verify_probe_comparisons.py
---output artifacts/probe-audit` (one command on one line).
+Verify those measurements with:
+
+```sh
+python scripts/verify_probe_comparisons.py --output artifacts/probe-audit
+```
 No download URL is invented. See [readout usage](docs/prism_readout.md) and
 [artifact registry](models/ARTIFACTS.json). The existing code reads the answer-pre
 W4 window at zero-based block 35 using a 512-dimensional gradient subspace;
@@ -132,5 +135,5 @@ PRISM was imported from `jychen01/PRISM` commit
 Jacobian Lens Apache-2.0 license/NOTICE are retained in [LICENSES](LICENSES/).
 Project-original behavioral source is covered by [MIT](LICENSE); included numeric
 results, frozen protocol artifacts and behavioral figures by [CC BY 4.0](DATA_LICENSE.md).
-The citation is intentionally anonymous during review. No remote or public
-deployment has been configured.
+The citation is intentionally anonymous during review. The source is staged in a private repository; anonymous mirror access still
+requires authorization and a verified review URL.

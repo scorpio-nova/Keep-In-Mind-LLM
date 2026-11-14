@@ -36,6 +36,42 @@ def main():
                 original_hashes[row["path"]] = row["source_sha256"]
     checked, differences, crosswalk = set(), [], []
     counts = Counter()
+    manifests = {}
+
+    def scoring_metadata(record, path):
+        meta = dict(record["meta"])
+        if "branch" in meta and "queries" in meta:
+            return meta
+        relative = path.relative_to(args.evidence).as_posix()
+        if "strong_randomized_v3_20261109" in relative:
+            name = "experiments/strong_randomized_v3_20261109/manifest.json"
+        elif "glm52_nonthinking_20261111" in relative:
+            name = "rebuttal/glm52_nonthinking_20261111/manifest.json"
+        elif "random_pairwise_selective_cyclic_20261110/sources" in relative:
+            name = "frozen-revised-question-units"
+        else:
+            raise ValueError("Missing scoring metadata for " + relative)
+        if name not in manifests:
+            if name == "frozen-revised-question-units":
+                with gzip.open(args.snapshot / "figures/data/randomized_behavior/question_units.json.gz", "rt") as stream:
+                    manifests[name] = {"units": json.load(stream)}
+            else:
+                manifests[name] = json.loads((args.evidence / name).read_text())
+        unit = next(u for u in manifests[name]["units"] if u["id"] == record["unit_id"])
+        branch = next(b for b in unit["branches"] if b["name"] == record["branch"])
+        # Recover fields from the saved manifest, and require the actual
+        # continuation prompts to match it before scoring the response.
+        prompts = [t.get("content", "") for t in record["turns"] if t.get("role") == "user"][1:]
+        if prompts != branch["prompts"][:len(prompts)]:
+            raise ValueError("Transcript prompts disagree with saved task manifest")
+        if "queries" in record and record["queries"] != branch["queries"]:
+            raise ValueError("Saved queries disagree with task manifest")
+        for field in ["dimension", "n_objects", "objects", "language", "initial_condition", "scenario"]:
+            if field in meta and meta[field] != unit[field]:
+                raise ValueError("Transcript metadata disagrees with saved task manifest")
+            meta[field] = unit[field]
+        meta.update(branch=branch["branch"], queries=branch["queries"], query_order=branch["query_order"])
+        return meta
 
     def check(record, path, hashes):
         if not isinstance(record, dict):
@@ -51,7 +87,7 @@ def main():
             reference = wanted[key]
             status = record.get("status", {})
             status = status.get("status") if isinstance(status, dict) else status
-            score = analyze(record["meta"], record["turns"], status)
+            score = analyze(scoring_metadata(record, path), record["turns"], status)
             # This is the historical graph scorer. Any stricter parsing
             # differences remain visible in the audit rather than being fixed.
             for field in ["graph_valid", "consistent"]:

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-14",
+  "scope": "Exact-file-hash exceptions for coincidental generated names and upstream vocabulary; never permits paths, keys or credentials.",
+  "evidence_files": [
+    {
+      "path": "rebuttal/random_pairwise_v3_20261108/judge_v38_1_mimo_v26pro/inputs/episode_e95cb37abe141fb1ca5f54773b920fb59981837268a959a484972d6f1f5fdb11.json",
+      "sha256": "82d9de726d53e1d87894608879b599c1c7db1d1958cb099f4e8f85693e80256f",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    },
+    {
+      "path": "rebuttal/random_pairwise_v3_gpt_anthropic_20261108/anthropic/attempts/episode_e95cb37abe141fb1ca5f54773b920fb59981837268a959a484972d6f1f5fdb11/1794156597960401000/request.json",
+      "sha256": "2cc3284b3427548e420bc8c3dd21f1b78156ce67a9479da9a054f4bf303b37fc",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    },
+    {
+      "path": "rebuttal/random_pairwise_v3_gpt_anthropic_20261108/gpt/attempts/episode_e95cb37abe141fb1ca5f54773b920fb59981837268a959a484972d6f1f5fdb11/1794158516128709000/request.json",
+      "sha256": "5711aeb4b8fefd812662622c2da408f87df9232b9b2f3e1a83396a137cb80150",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    },
+    {
+      "path": "rebuttal/random_pairwise_v3_gpt_anthropic_20261108/inputs/episode_e95cb37abe141fb1ca5f54773b920fb59981837268a959a484972d6f1f5fdb11.json",
+      "sha256": "82d9de726d53e1d87894608879b599c1c7db1d1958cb099f4e8f85693e80256f",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    },
+    {
+      "path": "rebuttal/random_pairwise_v3_multijudge_20261108/inputs/episode_e95cb37abe141fb1ca5f54773b920fb59981837268a959a484972d6f1f5fdb11.json",
+      "sha256": "82d9de726d53e1d87894608879b599c1c7db1d1958cb099f4e8f85693e80256f",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    },
+    {
+      "path": "rebuttal/vlm_hybrid_extension_20261111/remote/recovery_qwen122_v2/processor/tokenizer.json",
+      "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Unmodified tokenizer vocabulary entry; common proper name is unrelated to author metadata."
+    },
+    {
+      "path": "recovered/random_pairwise_v3_20261108/model_default/checkpoints/mimo-7b/mimo-7b_2d_n11_en_free_shared_objects_random_04_replay1.json",
+      "sha256": "df47c1f9b24c8349bf1d14e1bfc0e0839acb524ee90a6eedc168eea7d74b00d6",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    },
+    {
+      "path": "recovered/random_pairwise_v3_20261108/model_default/checkpoints/ouro-2.6b/ouro-2.6b_1d_n9_en_free_shared_objects_random_02_replayna.json",
+      "sha256": "2174f4392e04ee5d5122f4c81cb86059b6b6c0e3fd75039aa918e7dae76bfaa4",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    },
+    {
+      "path": "recovered/random_pairwise_v3_20261108/model_default/live_prefixes/mimo-7b-model_default-0-1794126415038137200.json",
+      "sha256": "7e54b5a0f54ee1b4986f0332a438fe73be0b57a94fd060822dd0f05ac9a93698",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    },
+    {
+      "path": "recovered/random_pairwise_v3_20261108/model_default/results/mimo-7b/episodes.jsonl",
+      "sha256": "e255b3a6aa33a22eb6b9b1826cdebcabb475d794d9709df03e0debae2fd8502f",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    },
+    {
+      "path": "recovered/random_pairwise_v3_20261108/model_default/results/ouro-2.6b/episodes.jsonl",
+      "sha256": "b57b4eae3e252c1c17066038c24a405cb0ec6cb35e76618720e970ce43ea1191",
+      "author_match_sha256": [
+        "6bd6fffd27624969fe5a7a489586fc0f474aceee4adf8e7448568618c7aca30c"
+      ],
+      "reason": "Model-generated nonresponsive continuation; common proper name is unrelated to author metadata. Retain original scientific text."
+    }
+  ]
+}

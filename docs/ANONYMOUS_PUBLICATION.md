@@ -1,8 +1,10 @@
 # Anonymous publication
 
 Use this standalone curated tree, never the private parent repository.
-The release still needs a hosted source repository and a verified anonymous
-mirror link. Local preparation does not make files publicly accessible.
+A private GitHub source repository has been configured and upload is in
+progress. The anonymous mirror still needs a separate authenticated GitHub App
+connection and a verified review link. A private source URL is not an
+anonymous review URL.
 
 1. Check `data/EVIDENCE_AUDIT.json`, run all offline checks and review the
    missing-artifact registry. Keep the frozen numeric release separate from
@@ -43,4 +45,14 @@ The prepared local history already follows this order: source/runtime commit
 `5f40c66`, case evidence `a1e34f3`, behavioral generation/judges `affda03`,
 randomized/probe generation `ae68d21`, randomized judges `feed77f`, visual
 controls `68aaddb`, and the publication instructions `a9fe77b`/`a1e6dfb`. Push these commits in order after creating the empty source
-repository. The final `a9fe77b` is the anonymous release tree's HEAD.
+repository. Use the current `main` HEAD after the final validation commit; do not stop at an intermediate evidence commit.
+
+## GitHub App authorization
+
+The SSH key used for upload and the CLI token do not create a logged-in session
+on the mirror service. An owner must sign in at
+https://anonymous.4open.science/anonymize and grant its GitHub App read-only
+access to this source repository. Grant access only to the intended repository.
+Then create the mirror and test it while signed out, including a binary shard
+download and `python scripts/evidence.py verify`. Do not replace the private
+source URL with an invented anonymous URL. The source stays private.

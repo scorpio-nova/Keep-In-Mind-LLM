@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "comparisons": 127590,
+  "aggregate_rows": 792,
+  "fields": 20988,
+  "scope": "Scalar score/label/lag checks and aggregate recomputation; no hidden caches or trained weights loaded"
+}

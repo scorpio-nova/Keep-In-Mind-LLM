@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "validation_date": "2026-11-14",
+  "scope": "Evidence integrity and offline reproduction; no model inference, paid judging, probe fitting or hidden-cache regeneration.",
+  "registry_sha256": "bc96ac5d1b3dc18246a4987a34dbe39e96a95bdcb5a0b47454cb089e4440c507",
+  "evidence_integrity": {
+    "status": "pass",
+    "checked_date": "2026-11-14",
+    "files": 210881,
+    "bytes": 7713531993,
+    "shards": 373
+  },
+  "paper_transcript_roundtrip": {
+    "status": "pass",
+    "expected": 13320,
+    "checks": {
+      "transcripts": 13320,
+      "huginn-3.5b": 720,
+      "saved_verdict_fields": 31878,
+      "ouro-1.4b-thinking": 1440,
+      "ouro-2.6b": 720,
+      "ouro-2.6b-thinking": 1440,
+      "qwen3.8-27b": 1440,
+      "glm-5.2": 1080,
+      "mimo-7b": 720,
+      "phi4-mini-reasoning": 720,
+      "ouro-1.4b": 720,
+      "qwen3-4b-instruct": 720,
+      "nemotron-nano-9b": 720,
+      "qwen3-4b-thinking": 1440,
+      "glm-5.3": 1440
+    },
+    "differences": [],
+    "limitation": "Semantic labels are audited against saved verdicts; no new LLM calls. Graph parser differences are reported, never silently patched."
+  },
+  "revised_figure3_transcript_roundtrip": {
+    "status": "pass",
+    "expected": 1500,
+    "transcripts": 1500,
+    "models": {
+      "huginn-3.5b": 100,
+      "mimo-7b": 100,
+      "nemotron-nano-9b": 100,
+      "ouro-1.4b": 100,
+      "ouro-1.4b-thinking": 100,
+      "ouro-2.6b": 100,
+      "ouro-2.6b-thinking": 100,
+      "phi4-mini-reasoning": 100,
+      "qwen3-4b-instruct": 100,
+      "qwen3-4b-thinking": 100,
+      "qwen3.8-27b": 100,
+      "llama70": 100,
+      "nanbeige33": 100,
+      "qwen122": 100,
+      "glm-5.2-nonthinking": 100
+    },
+    "missing": [],
+    "differences": [],
+    "scope": "Generation-source identity and graph rescoring; semantic screens remain the saved MiMo judgments, audited separately in the evidence."
+  },
+  "probe_scalar_measurements": {
+    "status": "pass",
+    "comparisons": 127590,
+    "aggregate_rows": 792,
+    "fields": 20988,
+    "scope": "Scalar score/label/lag checks and aggregate recomputation; no hidden caches or trained weights loaded"
+  },
+  "figure3_numeric_validation": {
+    "status": "pass",
+    "trajectories": 1500,
+    "curve_points": 1800,
+    "constant_label_controls": 300
+  },
+  "validation_files_sha256": {
+    "data/audits/paper-roundtrip/crosswalk.json.gz": "0ae5f59168ea39133f50e5f883003cf8eba046755d536fb0e234083a26219941",
+    "data/audits/paper-roundtrip/audit.json": "3c48c73731864e18343f52c393ec82ebd6194a71a4b553713e4be55ceed070a8",
+    "data/audits/randomized-roundtrip/crosswalk.json.gz": "486a45840e4e7f6d4893ba802048055f32f4b14d398d83766db753ddc0480637",
+    "data/audits/randomized-roundtrip/audit.json": "0a02eaf3e8806ab018ea57bd49c3e539b7b5afdc4b5b950b1e35ebf4e9c0f530",
+    "data/audits/probe-comparisons/audit.json": "ae0d58a35b553e12439d8ef54eb17d2dd52d786e67706b1dc3dc3d86d97cca2b"
+  },
+  "generation_dry_run": {
+    "status": "pass",
+    "model": "qwen3-4b-thinking",
+    "planned_episodes": 20,
+    "api_calls": 0
+  },
+  "privacy_scan": {
+    "status": "pass",
+    "scope": "Complete candidate including decoded evidence shards and PDF text/metadata; configured pattern coverage only.",
+    "exact_file_scientific_text_reviews": 11,
+    "metadata_files_repaired": 7,
+    "review_registry": "data/PRIVACY_REVIEW.json",
+    "candidate_files": 1092,
+    "decoded_evidence_chunks": 213099,
+    "unreviewed_configured_findings": 0
+  },
+  "tests": {
+    "status": "pass",
+    "passed": 90,
+    "skipped": 5,
+    "skip_reasons": [
+      "Optional Torch unavailable",
+      "Real probe weights/caches not distributed"
+    ]
+  },
+  "missing_artifacts": "models/ARTIFACTS.json",
+  "hosting": {
+    "source_repository": "private GitHub repository; staged upload and final commit verification in progress",
+    "anonymous_mirror": "awaiting user GitHub App authorization; no verified URL"
+  }
+}

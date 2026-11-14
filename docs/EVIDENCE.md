@@ -30,6 +30,8 @@ The inventory parts listed in `data/evidence/registry.json` map each original re
 to its shard group, original hash, released hash, byte count and redaction counts.
 `registry.json` records exact file and shard counts. `data/EVIDENCE_AUDIT.json`
 records the locally executed verification and unresolved differences.
+Its `data/audits/` crosswalks trace the original 13,320 paper slots and the
+revised 1,500 randomized outcomes back to restored transcript files.
 
 ## Contents
 
@@ -144,3 +146,14 @@ failures, never negative labels. This runner sends sequential requests without
 automatic retries. Historical scripts remain available for the original
 provider-specific pacing and reasoning settings. Saved semantic verdicts can
 always be audited offline without contacting any provider.
+
+### Final review of scientific text
+
+`data/PRIVACY_REVIEW.json` records eleven exact-file exceptions for a common
+proper name found in generated nonresponsive continuations and an upstream
+tokenizer vocabulary. The name is represented by a match hash in the review
+record. These texts are preserved as evidence. A review applies only to the
+recorded file SHA256 and that one word hash; it does not exempt credentials,
+filesystem paths or other author identifiers. Seven separate metadata files
+had author/host identifiers in dictionary keys anonymized, with source and
+released hashes and redaction counts retained in the evidence inventory.

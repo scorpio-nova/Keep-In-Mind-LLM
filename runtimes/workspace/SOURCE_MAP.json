@@ -248,14 +248,6 @@
     "redactions": {}
   },
   {
-    "path": "scripts/prepare_anonymous_release.py",
-    "source_sha256": "b7779abd53f9b30960ca0a704f42ffba09200dc159cd52cdef6a02e92e8c46c1",
-    "sha256": "1b76edaf5de3deb4c8576393b8f1cd8dd12e588035b19455911ec9e40e047177",
-    "redactions": {
-      "author_identity": 4
-    }
-  },
-  {
     "path": "scripts/prepare_reveal_probe_data.py",
     "source_sha256": "0e607fc876a8921cc3f792f5441603d8b32fb3eb8a1d2473e984989a6b9ab287",
     "sha256": "0e607fc876a8921cc3f792f5441603d8b32fb3eb8a1d2473e984989a6b9ab287",

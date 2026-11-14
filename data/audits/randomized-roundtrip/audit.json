@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "expected": 1500,
+  "transcripts": 1500,
+  "models": {
+    "huginn-3.5b": 100,
+    "mimo-7b": 100,
+    "nemotron-nano-9b": 100,
+    "ouro-1.4b": 100,
+    "ouro-1.4b-thinking": 100,
+    "ouro-2.6b": 100,
+    "ouro-2.6b-thinking": 100,
+    "phi4-mini-reasoning": 100,
+    "qwen3-4b-instruct": 100,
+    "qwen3-4b-thinking": 100,
+    "qwen3.8-27b": 100,
+    "llama70": 100,
+    "nanbeige33": 100,
+    "qwen122": 100,
+    "glm-5.2-nonthinking": 100
+  },
+  "missing": [],
+  "differences": [],
+  "scope": "Generation-source identity and graph rescoring; semantic screens remain the saved MiMo judgments, audited separately in the evidence."
+}
