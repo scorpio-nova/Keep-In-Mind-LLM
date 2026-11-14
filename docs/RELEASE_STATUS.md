@@ -1,6 +1,7 @@
 # Release status (2026-11-14)
 
-The reviewed source is being uploaded to a private GitHub repository.
+The reviewed source is hosted in a private GitHub repository.
+A lossless compact transport replaces Base64 shards to fit free source hosting.
 Anonymous mirror access awaits separate GitHub App authorization; there is
 no verified anonymous URL yet.
 
@@ -27,3 +28,8 @@ The probe supplement now includes detailed training/split settings, test
 trajectory identities, 127,590 scalar comparisons and their analysis code.
 The scalar comparison verifier recomputes 792 aggregate rows. These are
 retained measurements; they do not replace the missing weights or hidden arrays.
+
+The question-to-artifact map is in `REVIEWER_REPRODUCIBILITY.md`.
+The compact transport retains every released evidence file and inventory entry;
+`data/evidence/REPACK_AUDIT.json` records the conversion and
+`data/FREE_HOSTING_SIZE.json` records the measured source-tree footprint.

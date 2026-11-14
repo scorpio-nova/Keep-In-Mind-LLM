@@ -2,7 +2,7 @@
   "schema_version": 1,
   "validation_date": "2026-11-14",
   "scope": "Evidence integrity and offline reproduction; no model inference, paid judging, probe fitting or hidden-cache regeneration.",
-  "registry_sha256": "7d51bf9384d9343fabd9630ed0182d655e1a2446de150a1e874284027e4b22b5",
+  "registry_sha256": "cc1a70efc148475ad7365c6e15165bb3cf860dc2d98059c94ddb13c8dda0795c",
   "evidence_integrity": {
     "status": "pass",
     "checked_date": "2026-11-14",
@@ -90,13 +90,13 @@
     "exact_file_scientific_text_reviews": 11,
     "metadata_files_repaired": 7,
     "review_registry": "data/PRIVACY_REVIEW.json",
-    "candidate_files": 1092,
+    "candidate_files": 1097,
     "decoded_evidence_chunks": 213099,
     "unreviewed_configured_findings": 0
   },
   "tests": {
     "status": "pass",
-    "passed": 90,
+    "passed": 102,
     "skipped": 5,
     "skip_reasons": [
       "Optional Torch unavailable",
@@ -105,7 +105,20 @@
   },
   "missing_artifacts": "models/ARTIFACTS.json",
   "hosting": {
-    "source_repository": "private GitHub repository; staged upload and final commit verification in progress",
-    "anonymous_mirror": "awaiting user GitHub App authorization; no verified URL"
-  }
+    "source_repository": "private GitHub repository; lossless compact update validated",
+    "anonymous_mirror": "awaiting user GitHub App authorization; no verified URL",
+    "free_allowance_check": "data/FREE_HOSTING_SIZE.json"
+  },
+  "lossless_transport_repack": {
+    "status": "pass",
+    "files": 210881,
+    "chunks": 213099,
+    "restored_bytes": 7713531993,
+    "input_shard_bytes": 2373865785,
+    "output_shard_bytes": 1288453791,
+    "input_registry_sha256": "7d51bf9384d9343fabd9630ed0182d655e1a2446de150a1e874284027e4b22b5",
+    "inventory_unchanged": true,
+    "scope": "Lossless transport conversion; all restored-file checksums verified and unchanged."
+  },
+  "reviewer_material_map": "docs/REVIEWER_REPRODUCIBILITY.md"
 }

@@ -14,6 +14,33 @@ def sha(raw):
     return hashlib.sha256(raw).hexdigest()
 
 
+def iter_payloads(raw):
+    """Read legacy Base64 or length-framed binary chunks from a gzip shard.
+
+    V2 has a JSON header line, exactly chunk_bytes raw bytes, then one newline.
+    The payload may contain arbitrary binary, JSON, newlines or UTF-8 splits.
+    Per-chunk bounds keep malformed headers from requesting unbounded reads.
+    """
+    with gzip.GzipFile(fileobj=io.BytesIO(raw)) as stream:
+        while True:
+            line = stream.readline(2 * 1024 * 1024 + 1)
+            if not line:
+                return
+            if len(line) > 2 * 1024 * 1024 or not line.endswith(b"\n"):
+                raise ValueError("Invalid evidence chunk header")
+            record = json.loads(line)
+            if "base64" in record:
+                chunk = base64.b64decode(record["base64"], validate=True)
+            else:
+                length = record.get("chunk_bytes")
+                if type(length) is not int or not 0 <= length <= 1024 * 1024:
+                    raise ValueError("Invalid evidence chunk length")
+                chunk = stream.read(length)
+                if len(chunk) != length or stream.read(1) != b"\n":
+                    raise ValueError("Truncated evidence chunk payload")
+            yield record, chunk
+
+
 def safe_path(root, name):
     path = PurePosixPath(name)
     if not name or path.is_absolute() or ".." in path.parts or "\\" in name:
@@ -66,8 +93,7 @@ def restore(root, destination=None, groups=None):
             if len(raw) != shard["bytes"] or sha(raw) != shard["sha256"]:
                 raise ValueError("Shard integrity mismatch: " + shard["path"])
             counts["shards"] += 1
-            for line in gzip.GzipFile(fileobj=io.BytesIO(raw)):
-                record = json.loads(line)
+            for record, chunk in iter_payloads(raw):
                 key = record["path"]
                 if current is None or key != current["path"]:
                     finish()
@@ -88,7 +114,6 @@ def restore(root, destination=None, groups=None):
                     raise ValueError("Missing or unordered evidence chunk")
                 if (record["sha256"], record["bytes"]) != (current["sha256"], current["bytes"]):
                     raise ValueError("Inconsistent file metadata")
-                chunk = base64.b64decode(record["base64"], validate=True)
                 digest.update(chunk)
                 size += len(chunk)
                 next_part += 1

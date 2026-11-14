@@ -3,9 +3,9 @@ from pathlib import Path
 import argparse
 import gzip
 import re
-import base64
 import json
 import hashlib
+from evidence import iter_payloads
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--root", type=Path, default=Path.cwd())
@@ -68,25 +68,22 @@ for path in sorted(root.rglob("*")):
     # Scan decoded evidence incrementally, preserving an overlap at chunk
     # boundaries. Exceptions are tied to a full released-file SHA256 and only
     # allow individually reviewed word hashes; every other rule stays active.
-    if path.name.endswith(".jsonl.gz") and "evidence" in relative.parts and path.name.startswith("part-"):
-        with gzip.open(path, "rb") as stream:
-            for line in stream:
-                record = json.loads(line)
-                key = (record["path"], record["sha256"])
-                if key != previous:
-                    tail = ""
-                raw = base64.b64decode(record["base64"], validate=True)
-                text = tail + raw.decode("utf-8", errors="replace")
-                entry = reviewed.get(record["path"])
-                permitted = ()
-                if entry and entry["sha256"] == record["sha256"]:
-                    permitted = entry["author_match_sha256"]
-                    reviewed_matches.add(record["path"])
-                for name in findings(text, permitted):
-                    failures.append((str(relative) + " -> " + record["path"], name))
-                tail = text[-256:]
-                previous = key
-                evidence_chunks += 1
+    if path.suffix == ".gz" and "evidence" in relative.parts and path.name.startswith("part-"):
+        for record, raw in iter_payloads(path.read_bytes()):
+            key = (record["path"], record["sha256"])
+            if key != previous:
+                tail = ""
+            text = tail + raw.decode("utf-8", errors="replace")
+            entry = reviewed.get(record["path"])
+            permitted = ()
+            if entry and entry["sha256"] == record["sha256"]:
+                permitted = entry["author_match_sha256"]
+                reviewed_matches.add(record["path"])
+            for name in findings(text, permitted):
+                failures.append((str(relative) + " -> " + record["path"], name))
+            tail = text[-256:]
+            previous = key
+            evidence_chunks += 1
         continue
     if path.suffix == ".gz":
         with gzip.open(path, "rb") as stream:

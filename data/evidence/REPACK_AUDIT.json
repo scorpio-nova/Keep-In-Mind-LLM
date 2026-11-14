@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "files": 210881,
+  "chunks": 213099,
+  "restored_bytes": 7713531993,
+  "input_shard_bytes": 2373865785,
+  "output_shard_bytes": 1288453791,
+  "input_registry_sha256": "7d51bf9384d9343fabd9630ed0182d655e1a2446de150a1e874284027e4b22b5",
+  "inventory_unchanged": true,
+  "scope": "Lossless transport conversion; all restored-file checksums verified and unchanged."
+}

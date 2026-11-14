@@ -11,6 +11,11 @@ title is **Keep in mind: Can LLMs imagine object relations without speaking?**;
 authors remain anonymous in [CITATION.cff](CITATION.cff).
 See [release status](docs/RELEASE_STATUS.md) for reproduction scope and remaining
 internal-analysis artifacts.
+The [requested-materials checklist](docs/REVIEWER_REPRODUCIBILITY.md) separates
+available code/transcripts/verdicts from missing probe artifacts.
+The compact release fits the default 2 GiB source allowance (about **1.23 GiB**).
+Only storage encoding changes; all **210,881 evidence files** are retained.
+Run `python scripts/check_hosting_size.py` to verify the current source size.
 
 ## Reproduce the saved behavioral results
 

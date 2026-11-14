@@ -36,9 +36,9 @@ A safe reviewer answer must describe what is actually reachable. Do not claim
 that probe weights, hidden caches, all-model wire logs or a public anonymous
 repository are available while their status remains missing or unpublished.
 
-The complete evidence snapshot exceeds the GitHub single-push limit. Upload
-data groups in separate commits/pushes (each below 1 GiB), then update the final
-main branch. Do not attempt one initial push containing the entire snapshot.
+The original Base64 snapshot exceeded the GitHub single-push limit and was
+uploaded as separate evidence commits. That older upload sequence is retained
+below for provenance; the compact update can be pushed in one batch.
 See https://docs.github.com/en/get-started/using-git/troubleshooting-the-2-gb-push-limit.
 
 The prepared local history already follows this order: source/runtime commit
@@ -56,3 +56,26 @@ access to this source repository. Grant access only to the intended repository.
 Then create the mirror and test it while signed out, including a binary shard
 download and `python scripts/evidence.py verify`. Do not replace the private
 source URL with an invented anonymous URL. The source stays private.
+
+## Compact source and stale hosting reservations
+
+The compact snapshot on `main` uses binary-framed gzip shards. Its exact source
+tree byte count is recorded in `data/FREE_HOSTING_SIZE.json`; it is below the
+default 2 GiB total source-file allowance. Git history size is a different
+quantity: older, larger revisions remain in history, so choose the latest
+`main` commit when preparing the mirror. No history rewrite is required.
+
+The service's upstream `reserveRepository` implementation preserves a
+reservation's maximum previous size when refreshing the same anonymous ID.
+If the previous failed mirror still reports quota exhaustion after shrinking
+the source, remove that failed mirror in the service dashboard, wait until
+removal completes, and create a fresh anonymous mirror pinned to the new
+`main` revision. Deleting the GitHub source repository is unnecessary. If a
+stale reservation still blocks a fresh mirror, ask the service operator to
+reconcile the reservation; do not assume a paid slot is required.
+Source: https://github.com/tdurieux/anonymous_github/blob/main/src/core/billing/quotas.ts
+(checked 2026-11-14; the hosted deployment may differ).
+
+The compact transport update adds approximately 1.2 GiB of new shard objects,
+which fits GitHub's 2 GiB single-push limit. Retained older history is not part
+of the current source-file measurement.

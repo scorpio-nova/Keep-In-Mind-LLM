@@ -13,6 +13,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -e '.[dev,figures,audit]'
       - run: prsc verify --root .
+      - run: python scripts/check_hosting_size.py
       - run: python scripts/check_public_files.py --root .
       - run: python scripts/evidence.py verify
       - run: python scripts/evidence.py extract --group behavioral-cases --group behavioral-generation --group behavioral-judges-v37 --output artifacts/raw-paper

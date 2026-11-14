@@ -1,4 +1,4 @@
-# Anonymous evidence snapshot (2026-11-13)
+# Anonymous evidence snapshot (compact transport, 2026-11-14)
 
 The evidence snapshot supplements the unchanged `paper-final-v37` numeric
 release. It includes historical and rebuttal batches; they are distinct
@@ -12,6 +12,14 @@ included evidence. Each compressed shard is smaller than 6.5 MB. Files larger
 than one MiB are split into ordered chunks and reconstructed exactly. Shard,
 restored-file and inventory SHA256 checksums are included. Never substitute a
 Git LFS pointer for an evidence shard.
+
+The current `gzip-binary-chunks-v2` transport stores a JSON header line, exactly
+`chunk_bytes` raw bytes, and a newline for each chunk, inside a gzip stream.
+It removes the old Base64 encoding and compresses the complete shard together.
+`scripts/evidence.py` reads both formats. Every restored file and inventory
+part is byte-identical to the preceding release. `REPACK_AUDIT.json` records
+before/after sizes and verification. `scripts/repack_evidence.py` reproduces
+the conversion from the earlier release into a new directory.
 
 ```sh
 python scripts/evidence.py list
@@ -157,3 +165,11 @@ recorded file SHA256 and that one word hash; it does not exempt credentials,
 filesystem paths or other author identifiers. Seven separate metadata files
 had author/host identifiers in dictionary keys anonymized, with source and
 released hashes and redaction counts retained in the evidence inventory.
+
+## Compact source footprint
+
+The binary transport reduces shard bytes from 2,373,865,785 to 1,288,453,791
+without removing a released evidence file. The complete current source tree is
+approximately 1.23 GiB; run `python scripts/check_hosting_size.py` for its exact
+size and free-allowance headroom. `data/FREE_HOSTING_SIZE.json` records the
+sealed release measurement.
