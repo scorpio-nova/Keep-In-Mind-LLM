@@ -2,7 +2,7 @@
   "schema_version": 1,
   "validation_date": "2026-11-14",
   "scope": "Evidence integrity and offline reproduction; no model inference, paid judging, probe fitting or hidden-cache regeneration.",
-  "registry_sha256": "bc96ac5d1b3dc18246a4987a34dbe39e96a95bdcb5a0b47454cb089e4440c507",
+  "registry_sha256": "7d51bf9384d9343fabd9630ed0182d655e1a2446de150a1e874284027e4b22b5",
   "evidence_integrity": {
     "status": "pass",
     "checked_date": "2026-11-14",
