@@ -11,8 +11,9 @@ states the remaining limitations explicitly.
 | Scoring and analysis code | `src/prsc/`, historical scoring and judge runners, `scripts/rejudge.py`, plotting builders | Saved semantic verdicts can be audited offline; new semantic judgments require model calls |
 | Raw transcripts for every paper model | `data/evidence/`; `data/audits/paper-roundtrip/crosswalk.json.gz` | All 13,320 original-paper slots traced; revised Figure 3 has a separate 1,500-trajectory crosswalk across 15 settings; failures remain explicit |
 | Judge inputs, attempts and verdicts | V3.7 and separately versioned V3.8.1 evidence groups, including independent judge lanes | Historical labels are retained with their input/prompt identities; missing values never become negative labels |
-| Trained probe weights | Reader/loading interfaces and original scalar measurements only | Real 1D/2D weight bundles are missing; see `models/ARTIFACTS.json` |
-| Hidden-state caches | Capture interfaces and original probe-source generations | Real hidden arrays, complete alignment indices and fitting executables remain missing; cache hashes are not cache tensors |
+| Trained probe weights | Both actual 1D/2D weights and matched projection matrices in `runtimes/prism_slot_probe/` | Checksummed NPZ fragments load automatically; see `models/ARTIFACTS.json` |
+| Probe data and training | 31,050 queries, original splits, dialogues, token IDs, answer positions, preparation and fixed-basis fitting code | Historical gradient collection/search orchestration is not included |
+| Hidden-state caches | Token alignment, capture interfaces and original probe-source generations | Real hidden arrays, feature means and gradients remain missing; token IDs and cache hashes are not cache tensors |
 
 See [evidence instructions](EVIDENCE.md), [the release audit](../data/EVIDENCE_AUDIT.json)
 and [the collaborator artifact request](PRISM_ARTIFACT_REQUEST.md).

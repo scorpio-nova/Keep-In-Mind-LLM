@@ -1,0 +1,95 @@
+{
+  "format": "prism-slot-probe-original-data-v1",
+  "scene_dimension": 1,
+  "probe_dimension": 1,
+  "hidden_layer": 35,
+  "hidden_size": 5120,
+  "window_size": 4,
+  "label_reference": "model_answer",
+  "counts": {
+    "train": {
+      "n_queries": 6239,
+      "n_units": 36,
+      "n_trajectories": 288,
+      "n_calls": 992,
+      "n_excluded_queries_in_kept_trajectories": 1,
+      "n_turns_with_prompt_input_ids": 992
+    },
+    "validation": {
+      "n_queries": 3119,
+      "n_units": 18,
+      "n_trajectories": 144,
+      "n_calls": 496,
+      "n_excluded_queries_in_kept_trajectories": 1,
+      "n_turns_with_prompt_input_ids": 496
+    },
+    "test": {
+      "n_queries": 3104,
+      "n_units": 18,
+      "n_trajectories": 144,
+      "n_calls": 495,
+      "n_excluded_queries_in_kept_trajectories": 16,
+      "n_turns_with_prompt_input_ids": 495
+    }
+  },
+  "features_included": false,
+  "feature_preparation": "caller_provided_hidden_states_then_window_means",
+  "n_queries": 12462,
+  "n_units": 72,
+  "n_trajectories": 576,
+  "source_files": {
+    "outputs/learned_projector_full_20260919/capture_samples.jsonl.gz": "1136208e790b2fbe1d4b71302bc05fdc5cd544de8678ee68513c2fb44f5389b5",
+    "outputs/gradient_position_window_20260921/requests_train.json": "a4fa8c117e99771b9b2db4a2693c9338a0d989f673b3750883ccc8c446e01d96",
+    "outputs/gradient_position_window_20260921/requests_validation.json": "d1f1eca50b97d1bed59d9be0fad163c0413eb088f09c1e56d99f4aa88ba3b669",
+    "outputs/gradient_position_window_20260921/requests_test.json": "38aed1aab434d252cdc8ff68ab663d610084035cc66c0bafcf3bb2686932a0f3"
+  },
+  "original_trajectories_source": "data/qwen3.8-27B-0911/{trajectory_id}/{meta,turns}.json",
+  "original_source_files_count": 1152,
+  "original_source_manifest_sha256": "0defb10d2608ac964fe6508f23229224feb41aa86093683449eba35c90b99583",
+  "files": {
+    "train/queries.json": {
+      "bytes": 3851818,
+      "sha256": "23e8b8e9d0c246a617a7351785b049d5eb76576061b57e9f25ddb4f0dd4ba426"
+    },
+    "train/trajectories.jsonl.gz": {
+      "bytes": 1458901,
+      "sha256": "2254c1a4f7d177a7320d175802e78df479629a1a15e8632ce634737f58cea09f"
+    },
+    "validation/queries.json": {
+      "bytes": 1925539,
+      "sha256": "3be16db726c5014f5a2f662a3ff90ae1282d280ba941b4d2e7b9855ab97bc5ea"
+    },
+    "validation/trajectories.jsonl.gz": {
+      "bytes": 730290,
+      "sha256": "a1a31bc304ee13e5cf10527ef2ae01559d43d284b311bf157f14cdcf44c0a520"
+    },
+    "test/queries.json": {
+      "bytes": 1915357,
+      "sha256": "c99a3ca2c698879313a5ba2e05facf4289b26d7d3e680eec7b168f8468b73772"
+    },
+    "test/trajectories.jsonl.gz": {
+      "bytes": 734082,
+      "sha256": "bf2139f1776e68f3b2f09e29c2289004474d09438fc03709dc7124b27785e60d"
+    }
+  },
+  "notes": [
+    "Original 0911 pairwise data; labels are the recorded model answer, not external scene truth.",
+    "Split membership is inherited exactly. Validation data is retained separately.",
+    "Hidden states and window means are not included. Users extract decoder-block-35 states and compute [answer_position-4, answer_position) means using the provided code.",
+    "Every exported label was checked against the original turn JSON and every prompt/generated token sequence against the capture record.",
+    "No model forward, retraining, or tokenizer was run for the raw-data export.",
+    "Original content, thinking, prompts and generated token IDs are unchanged. Runtime/device/path fields are omitted.",
+    "prompt_input_ids is present on supervised assistant calls; concatenating it with generated_token_ids reconstructs the recorded full input IDs.",
+    "Missing labels are excluded from supervised arrays; their original trajectories and planned query IDs remain available.",
+    "Historical recovery symlinks pointed to an old checkout; token metadata comes from the actual learned_projector_full_20260919/capture_samples.jsonl.gz file."
+  ],
+  "bundled_model": {
+    "included": true,
+    "model_file": "prism_slot_probe/models/1d.npz",
+    "contains": [
+      "basis",
+      "weights"
+    ],
+    "load": "load_pretrained(1)"
+  }
+}

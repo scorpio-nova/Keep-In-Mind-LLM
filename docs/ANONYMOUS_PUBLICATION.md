@@ -1,8 +1,7 @@
 # Anonymous publication
 
 Use this standalone curated tree, never the private parent repository.
-A private GitHub source repository has been configured and upload is in
-progress. The anonymous mirror still needs a separate authenticated GitHub App
+The validated release is uploaded to a private GitHub source repository. The anonymous mirror still needs a separate authenticated GitHub App
 connection and a verified review link. A private source URL is not an
 anonymous review URL.
 
@@ -36,16 +35,8 @@ A safe reviewer answer must describe what is actually reachable. Do not claim
 that probe weights, hidden caches, all-model wire logs or a public anonymous
 repository are available while their status remains missing or unpublished.
 
-The original Base64 snapshot exceeded the GitHub single-push limit and was
-uploaded as separate evidence commits. That older upload sequence is retained
-below for provenance; the compact update can be pushed in one batch.
-See https://docs.github.com/en/get-started/using-git/troubleshooting-the-2-gb-push-limit.
-
-The prepared local history already follows this order: source/runtime commit
-`5f40c66`, case evidence `a1e34f3`, behavioral generation/judges `affda03`,
-randomized/probe generation `ae68d21`, randomized judges `feed77f`, visual
-controls `68aaddb`, and the publication instructions `a9fe77b`/`a1e6dfb`. Push these commits in order after creating the empty source
-repository. Use the current `main` HEAD after the final validation commit; do not stop at an intermediate evidence commit.
+Use the latest validated `main` revision, which includes both probe bundles.
+Earlier snapshots lacked those files and used a larger evidence transport.
 
 ## GitHub App authorization
 
@@ -79,3 +70,12 @@ Source: https://github.com/tdurieux/anonymous_github/blob/main/src/core/billing/
 The compact transport update adds approximately 1.2 GiB of new shard objects,
 which fits GitHub's 2 GiB single-push limit. Retained older history is not part
 of the current source-file measurement.
+
+Project-author usernames and identifying upstream repository/commit references
+are withheld throughout the current review tree. The privacy check also scans
+compressed evidence, PDF metadata/text and NPZ string metadata. Its identity
+blocklist stores fingerprints, so it does not publish the removed identifiers.
+
+The probe transfer adds about 83 MiB to the current source tree; weights are
+losslessly fragmented to remain below the per-file limit. Consult
+`data/FREE_HOSTING_SIZE.json` for the updated size, rather than the old snapshot.

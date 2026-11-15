@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prism-slot-probe"
+version = "0.2.0"
+description = "Minimal shared-slot spatial probe: data, fit, predict, statistics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["prism_slot_probe"]
+
+[tool.setuptools.package-data]
+prism_slot_probe = ["models/*.npz", "models/*.bin", "models/manifest.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -16,19 +16,26 @@ figures = ["matplotlib>=3.8"]
 internal = ["torch>=2.1", "transformers>=4.57"]
 dev = ["pytest>=8"]
 audit = ["pypdf>=5", "PyYAML>=6", "jsonschema>=4"]
+probe = ["scipy>=1.10"]
 
 [project.scripts]
 prsc = "prsc.cli:main"
 prism-readout = "prism_readout.cli:main"
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["src", "runtimes/prism_slot_probe"]
+include = ["prsc*", "prism_readout*", "jlens*", "prism_slot_probe*"]
+namespaces = false
+
+[tool.setuptools.package-dir]
+prism_slot_probe = "runtimes/prism_slot_probe/prism_slot_probe"
 
 [tool.setuptools]
 license-files = ["LICENSE", "DATA_LICENSE.md", "LICENSES/*.txt", "LICENSES/*.md"]
 
 [tool.setuptools.package-data]
 jlens = ["data/*", "NOTICE", "LICENSE"]
+prism_slot_probe = ["models/*.bin", "models/manifest.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

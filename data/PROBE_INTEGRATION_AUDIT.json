@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-15",
+  "status": "pass",
+  "total_queries": 31050,
+  "dataset_files_verified": 29,
+  "datasets": {
+    "original/1d": {
+      "train": {
+        "n_queries": 6239,
+        "n_units": 36,
+        "n_trajectories": 288,
+        "label_counts": {
+          "LEFT": 2963,
+          "RIGHT": 3276
+        }
+      },
+      "validation": {
+        "n_queries": 3119,
+        "n_units": 18,
+        "n_trajectories": 144,
+        "label_counts": {
+          "LEFT": 1490,
+          "RIGHT": 1629
+        }
+      },
+      "test": {
+        "n_queries": 3104,
+        "n_units": 18,
+        "n_trajectories": 144,
+        "label_counts": {
+          "LEFT": 1601,
+          "RIGHT": 1503
+        }
+      }
+    },
+    "original/2d": {
+      "train": {
+        "n_queries": 6174,
+        "n_units": 36,
+        "n_trajectories": 287,
+        "label_counts": {
+          "SW": 1902,
+          "NE": 1459,
+          "NW": 1461,
+          "SE": 1352
+        }
+      },
+      "validation": {
+        "n_queries": 3120,
+        "n_units": 18,
+        "n_trajectories": 144,
+        "label_counts": {
+          "NE": 778,
+          "SE": 789,
+          "NW": 756,
+          "SW": 797
+        }
+      },
+      "test": {
+        "n_queries": 3054,
+        "n_units": 18,
+        "n_trajectories": 143,
+        "label_counts": {
+          "SW": 1000,
+          "NW": 695,
+          "NE": 708,
+          "SE": 651
+        }
+      }
+    },
+    "positive_control/1d": {
+      "train": {
+        "n_queries": 1560,
+        "n_units": 36,
+        "n_trajectories": 72,
+        "label_counts": {
+          "LEFT": 713,
+          "RIGHT": 847
+        }
+      },
+      "validation": {
+        "n_queries": 780,
+        "n_units": 18,
+        "n_trajectories": 36,
+        "label_counts": {
+          "RIGHT": 423,
+          "LEFT": 357
+        }
+      },
+      "test": {
+        "n_queries": 780,
+        "n_units": 18,
+        "n_trajectories": 36,
+        "label_counts": {
+          "RIGHT": 397,
+          "LEFT": 383
+        }
+      }
+    },
+    "positive_control/2d": {
+      "train": {
+        "n_queries": 1560,
+        "n_units": 36,
+        "n_trajectories": 72,
+        "label_counts": {
+          "LEFT": 806,
+          "RIGHT": 754
+        }
+      },
+      "validation": {
+        "n_queries": 780,
+        "n_units": 18,
+        "n_trajectories": 36,
+        "label_counts": {
+          "LEFT": 386,
+          "RIGHT": 394
+        }
+      },
+      "test": {
+        "n_queries": 780,
+        "n_units": 18,
+        "n_trajectories": 36,
+        "label_counts": {
+          "RIGHT": 367,
+          "LEFT": 413
+        }
+      }
+    }
+  },
+  "models": {
+    "1d": {
+      "status": "pass",
+      "arrays": {
+        "basis": {
+          "shape": [
+            5120,
+            512
+          ],
+          "dtype": "float64",
+          "sha256": "6b3252ebcfc1246b00088158023c4e8bfe13154c247d8f4d8a9efc0247b97dc7"
+        },
+        "weights": {
+          "shape": [
+            1,
+            512,
+            12
+          ],
+          "dtype": "float64",
+          "sha256": "b8c395a40a94417aa97aeeba2ff90a6200ff1e20de2b4c33ff50bb76f94911fe"
+        }
+      },
+      "original_npz_sha256": "27e60d89d56eb655887cc069aa6226b47c84dc595f53c833769b10463bc2dc01",
+      "fragment_count": 4,
+      "synthetic_interface_score_max_abs_difference": 0.0
+    },
+    "2d": {
+      "status": "pass",
+      "arrays": {
+        "basis": {
+          "shape": [
+            5120,
+            512
+          ],
+          "dtype": "float64",
+          "sha256": "2082209253911a47c6c310b78b41038a0e66d18ecb6f3a82957fc74907574b0a"
+        },
+        "weights": {
+          "shape": [
+            2,
+            512,
+            12
+          ],
+          "dtype": "float64",
+          "sha256": "5a90448970c89106df1ee67ff8bd97b1222582aa52d5b07372dcbdb30cd50ad6"
+        }
+      },
+      "original_npz_sha256": "8c5357dcd442cc6984567a6feff7ea6a7ace4f3016bd5759bd6b71da0ea4e48a",
+      "fragment_count": 4,
+      "synthetic_interface_score_max_abs_difference": 0.0
+    }
+  },
+  "split_isolation": "passed, including shared units across original and positive-control data",
+  "original_labels_and_token_alignment": "passed against included source records",
+  "real_hidden_arrays_included": false,
+  "real_data_accuracy_independently_reproduced": false,
+  "limitation": "Inference parity uses real weights with synthetic hidden inputs. Real hidden caches, original gradients and historical collection/search orchestration remain absent.",
+  "tests": {
+    "probe_package_passed": 22,
+    "root_suite_passed": 105,
+    "root_suite_skipped": 5,
+    "scanner_contract_tests_passed": 10
+  },
+  "installed_wheel_check": {
+    "status": "pass",
+    "editable": false,
+    "outside_checkout": true,
+    "both_pretrained_interfaces": true
+  },
+  "scope": "Actual trained weights and transferred data verified; inference parity uses synthetic hidden inputs. No language-model forward, hidden capture or historical accuracy reproduction.",
+  "anonymous_metadata_scan": {
+    "status": "pass",
+    "candidate_files": 784,
+    "scope": "All current non-shard release files, including compressed probe data, model string metadata and PDF text/metadata. Project-author identity and source-revision fingerprints are checked without publishing those identifiers."
+  }
+}

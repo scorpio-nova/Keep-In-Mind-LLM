@@ -3,6 +3,7 @@
 Copyright (c) 2026 Private Relational Consistency contributors.
 
 The released contributor-owned transcript/judge evidence under `data/evidence/`,
+the probe datasets under `runtimes/prism_slot_probe/data/`,
 and the numeric behavioral release under `data/releases/paper-final-v37/`, frozen
 task/judge artifacts under `protocols/`, and behavioral PDF figures under
 `paper/figures/` are licensed under the **Creative Commons Attribution 4.0
@@ -22,3 +23,7 @@ This grant covers the contributors' rights in the included materials only.
 It does not grant rights to model weights, external datasets, excluded private transcripts,
 provider services or PRISM artifacts that are not distributed here. Third-party
 materials keep their existing licenses. Source-code licensing is in `LICENSE`.
+
+Released probe projection/head matrices and their implementation follow the
+supplied MIT grant in `runtimes/prism_slot_probe/LICENSE`. Backbone checkpoints
+and external hidden caches are not included in that grant.

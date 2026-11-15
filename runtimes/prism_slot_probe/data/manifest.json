@@ -1,0 +1,317 @@
+{
+  "format": "prism-slot-probe-datasets",
+  "version": 1,
+  "backbone": {
+    "name": "Qwen3.8-27B",
+    "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+    "layer": 35,
+    "window_size": 4,
+    "hidden_size": 5120
+  },
+  "split_seed": 20260919,
+  "datasets": {
+    "original/1d": {
+      "scene_dimension": 1,
+      "probe_dimension": 1,
+      "regularization": 0.001,
+      "label_reference": "model_answer",
+      "source_version": "original-pairwise-answer-pre-w4",
+      "splits": [
+        "train",
+        "validation",
+        "test"
+      ],
+      "basis_preparation": "Reuse bundled original U via load_pretrained(1).basis; optional custom U must use training gradients only.",
+      "counts": {
+        "train": {
+          "n_queries": 6239,
+          "n_units": 36,
+          "n_trajectories": 288,
+          "label_counts": {
+            "LEFT": 2963,
+            "RIGHT": 3276
+          }
+        },
+        "validation": {
+          "n_queries": 3119,
+          "n_units": 18,
+          "n_trajectories": 144,
+          "label_counts": {
+            "LEFT": 1490,
+            "RIGHT": 1629
+          }
+        },
+        "test": {
+          "n_queries": 3104,
+          "n_units": 18,
+          "n_trajectories": 144,
+          "label_counts": {
+            "LEFT": 1601,
+            "RIGHT": 1503
+          }
+        }
+      },
+      "pretrained_model": "prism_slot_probe/models/1d.npz",
+      "pretrained_evaluation": "original frozen probe"
+    },
+    "original/2d": {
+      "scene_dimension": 2,
+      "probe_dimension": 2,
+      "regularization": 0.0001,
+      "label_reference": "model_answer",
+      "source_version": "original-pairwise-answer-pre-w4",
+      "splits": [
+        "train",
+        "validation",
+        "test"
+      ],
+      "basis_preparation": "Reuse bundled original U via load_pretrained(2).basis; optional custom U must use training gradients only.",
+      "counts": {
+        "train": {
+          "n_queries": 6174,
+          "n_units": 36,
+          "n_trajectories": 287,
+          "label_counts": {
+            "SW": 1902,
+            "NE": 1459,
+            "NW": 1461,
+            "SE": 1352
+          }
+        },
+        "validation": {
+          "n_queries": 3120,
+          "n_units": 18,
+          "n_trajectories": 144,
+          "label_counts": {
+            "NE": 778,
+            "SE": 789,
+            "NW": 756,
+            "SW": 797
+          }
+        },
+        "test": {
+          "n_queries": 3054,
+          "n_units": 18,
+          "n_trajectories": 143,
+          "label_counts": {
+            "SW": 1000,
+            "NW": 695,
+            "NE": 708,
+            "SE": 651
+          }
+        }
+      },
+      "pretrained_model": "prism_slot_probe/models/2d.npz",
+      "pretrained_evaluation": "original frozen probe"
+    },
+    "positive_control/1d": {
+      "scene_dimension": 1,
+      "probe_dimension": 1,
+      "regularization": 0.0001,
+      "label_reference": "explicit_layout",
+      "source_version": "pair-query-json-canonical-ab-v1",
+      "splits": [
+        "train",
+        "validation",
+        "test"
+      ],
+      "basis_preparation": "Reuse bundled original U via load_pretrained(1).basis; optional custom U must use training gradients only.",
+      "counts": {
+        "train": {
+          "n_queries": 1560,
+          "n_units": 36,
+          "n_trajectories": 72,
+          "label_counts": {
+            "LEFT": 713,
+            "RIGHT": 847
+          }
+        },
+        "validation": {
+          "n_queries": 780,
+          "n_units": 18,
+          "n_trajectories": 36,
+          "label_counts": {
+            "RIGHT": 423,
+            "LEFT": 357
+          }
+        },
+        "test": {
+          "n_queries": 780,
+          "n_units": 18,
+          "n_trajectories": 36,
+          "label_counts": {
+            "RIGHT": 397,
+            "LEFT": 383
+          }
+        }
+      },
+      "pretrained_model": "prism_slot_probe/models/1d.npz",
+      "pretrained_evaluation": "original frozen probe"
+    },
+    "positive_control/2d": {
+      "scene_dimension": 2,
+      "probe_dimension": 1,
+      "regularization": 0.0001,
+      "label_reference": "explicit_layout",
+      "source_version": "pair-query-json-canonical-ab-v1",
+      "splits": [
+        "train",
+        "validation",
+        "test"
+      ],
+      "basis_preparation": "Reuse bundled original U via load_pretrained(2).basis; optional custom U must use training gradients only.",
+      "counts": {
+        "train": {
+          "n_queries": 1560,
+          "n_units": 36,
+          "n_trajectories": 72,
+          "label_counts": {
+            "LEFT": 806,
+            "RIGHT": 754
+          }
+        },
+        "validation": {
+          "n_queries": 780,
+          "n_units": 18,
+          "n_trajectories": 36,
+          "label_counts": {
+            "LEFT": 386,
+            "RIGHT": 394
+          }
+        },
+        "test": {
+          "n_queries": 780,
+          "n_units": 18,
+          "n_trajectories": 36,
+          "label_counts": {
+            "RIGHT": 367,
+            "LEFT": 413
+          }
+        }
+      },
+      "pretrained_model": "prism_slot_probe/models/2d.npz",
+      "pretrained_evaluation": "original frozen x-axis transfer"
+    }
+  },
+  "feature_preparation": "Hidden caches, W4 means and gradients are not included. Two frozen original probes, each with U and W, are bundled under prism_slot_probe/models. See README.md for direct evaluation.",
+  "files": {
+    "README.md": {
+      "bytes": 9464,
+      "sha256": "ac36efd675fe79c9a4158c3745e77827a4613dbf3ae56444c8f05ce4beb98ac8"
+    },
+    "original/1d/export_metadata.json": {
+      "bytes": 4108,
+      "sha256": "dfeb92462acdede578e28964ffd6bc6033fb94c5039ce67ad07a5e97c465aec8"
+    },
+    "original/1d/test/queries.json": {
+      "bytes": 1915357,
+      "sha256": "c99a3ca2c698879313a5ba2e05facf4289b26d7d3e680eec7b168f8468b73772"
+    },
+    "original/1d/test/trajectories.jsonl.gz": {
+      "bytes": 734082,
+      "sha256": "bf2139f1776e68f3b2f09e29c2289004474d09438fc03709dc7124b27785e60d"
+    },
+    "original/1d/train/queries.json": {
+      "bytes": 3851818,
+      "sha256": "23e8b8e9d0c246a617a7351785b049d5eb76576061b57e9f25ddb4f0dd4ba426"
+    },
+    "original/1d/train/trajectories.jsonl.gz": {
+      "bytes": 1458901,
+      "sha256": "2254c1a4f7d177a7320d175802e78df479629a1a15e8632ce634737f58cea09f"
+    },
+    "original/1d/validation/queries.json": {
+      "bytes": 1925539,
+      "sha256": "3be16db726c5014f5a2f662a3ff90ae1282d280ba941b4d2e7b9855ab97bc5ea"
+    },
+    "original/1d/validation/trajectories.jsonl.gz": {
+      "bytes": 730290,
+      "sha256": "a1a31bc304ee13e5cf10527ef2ae01559d43d284b311bf157f14cdcf44c0a520"
+    },
+    "original/2d/export_metadata.json": {
+      "bytes": 3808,
+      "sha256": "b2f85154131ea8fe11d6daa71650c09fc838830ba0f74c8126a604c56f609f68"
+    },
+    "original/2d/test/queries.json": {
+      "bytes": 1874972,
+      "sha256": "993f5ca209d2f27a75a674354098972d7baf05e8c8ef36f2f3f2b2dcf8df93db"
+    },
+    "original/2d/test/trajectories.jsonl.gz": {
+      "bytes": 1502788,
+      "sha256": "a02a35be60ef5bdd050bb3b68b97561f86d8bac9b0a57905476690e0d78976ef"
+    },
+    "original/2d/train/queries.json": {
+      "bytes": 3796706,
+      "sha256": "5a9f9023fa4c19b1b03e211587ab90ab863967d97804cad30cd99dcd45d34c8c"
+    },
+    "original/2d/train/trajectories.jsonl.gz": {
+      "bytes": 3070471,
+      "sha256": "8c2bd786db533e257854096ee1963ebab038f80b3979e2321a78dff35f16fe90"
+    },
+    "original/2d/validation/queries.json": {
+      "bytes": 1919255,
+      "sha256": "b31fa60502cc6696e241fea1605a7ac8e81c19f86a9e19f987045239d376540b"
+    },
+    "original/2d/validation/trajectories.jsonl.gz": {
+      "bytes": 1596199,
+      "sha256": "feb351565693bd39e4556c5ae71c940b08e66432abe2344669d15e20094630b1"
+    },
+    "positive_control/1d/export_metadata.json": {
+      "bytes": 3721,
+      "sha256": "30b5b38eb8131fbc856ee2615c60a58eff81390aaaa743f723a343cc456856d9"
+    },
+    "positive_control/1d/test/queries.json": {
+      "bytes": 570838,
+      "sha256": "984841fd9c378c532e1fa55f5062ffbc0b1d359ecbd0a1fb7db3807611e45de7"
+    },
+    "positive_control/1d/test/samples.jsonl": {
+      "bytes": 2084967,
+      "sha256": "e83a98eed52f4b9f812c391b14c1632ff58d98241ce3b7e82a9ebd388ccd27d3"
+    },
+    "positive_control/1d/train/queries.json": {
+      "bytes": 1141726,
+      "sha256": "07558c1e013aae1bb335c5a530199a67cccd7ebb28578419f4f9ab4af9a15d3d"
+    },
+    "positive_control/1d/train/samples.jsonl": {
+      "bytes": 4172733,
+      "sha256": "d3f322acba434c0a206db913a6ef3bf495026f78cea44e12c84906e976cab617"
+    },
+    "positive_control/1d/validation/queries.json": {
+      "bytes": 570864,
+      "sha256": "683aad3ce291a1f69b074f5abf901767e0b36d9be63bf03fba89d60ae5eaa3ee"
+    },
+    "positive_control/1d/validation/samples.jsonl": {
+      "bytes": 2090655,
+      "sha256": "b4bf4dce5faa9d330e5d1669d92a407d0cb0e87fae41e856e70fdaf5ea8fb49c"
+    },
+    "positive_control/2d/export_metadata.json": {
+      "bytes": 3721,
+      "sha256": "5c0181323a3c5f5bb7ae13210f20c47ee5b341296636ae3ce9b2d8bf02be2e43"
+    },
+    "positive_control/2d/test/queries.json": {
+      "bytes": 570808,
+      "sha256": "0dee65be242ee2a6e7b83a7ba4fc4a5117e9aaf727a02168d9b0b162994c0699"
+    },
+    "positive_control/2d/test/samples.jsonl": {
+      "bytes": 2313551,
+      "sha256": "a3f773d5502607612275d4dc8e1614f7da7fcdb12b956635242cb694d4cc06e3"
+    },
+    "positive_control/2d/train/queries.json": {
+      "bytes": 1141633,
+      "sha256": "b30e658da02ee430e3dcfb5f16fc99397c06d113c715e1ef826f8d90ea2c0af9"
+    },
+    "positive_control/2d/train/samples.jsonl": {
+      "bytes": 4634842,
+      "sha256": "82fd1b22125405c0b825a67f0bf08e098221fc9ce6a10df538a692c0d41c98e2"
+    },
+    "positive_control/2d/validation/queries.json": {
+      "bytes": 570835,
+      "sha256": "c7d229af70511b68b93e9935741a2795d031a962b0c5c92a2451c1c671775225"
+    },
+    "positive_control/2d/validation/samples.jsonl": {
+      "bytes": 2319414,
+      "sha256": "4a96c759ec8b4f4c6301c6c4257a386bc0195fb6de774b120336a115982ef920"
+    }
+  },
+  "total_queries": 31050,
+  "shared_units": 144
+}

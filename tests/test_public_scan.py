@@ -66,3 +66,23 @@ def test_transport_cannot_hide_private_path(tmp_path, binary):
 
 def test_binary_transport_supports_exact_scientific_review(tmp_path):
     assert scan(tmp_path, "Sere" + "na", binary=True).returncode == 0
+
+
+def test_case_variant_requires_its_own_exact_review(tmp_path):
+    assert scan(tmp_path, ("Sere" + "na").upper()).returncode == 1
+
+
+@pytest.mark.parametrize("metadata", ["/home/" + "test-person/cache", "Sere" + "na"])
+def test_npz_metadata_cannot_hide_inside_model_fragments(tmp_path, metadata):
+    import io
+    import numpy as np
+
+    folder = tmp_path / "models"
+    folder.mkdir()
+    stream = io.BytesIO()
+    np.savez_compressed(stream, basis=np.ones((2, 1)), metadata=np.asarray(metadata))
+    (folder / "1d.npz.part-000.bin").write_bytes(stream.getvalue())
+    manifest = dict(format="prism-slot-probe-pretrained",
+                    models={"1d": dict(parts=[dict(file="1d.npz.part-000.bin")])})
+    (folder / "manifest.json").write_text(json.dumps(manifest))
+    assert scan(tmp_path, "ordinary evidence", reviewed=False).returncode == 1

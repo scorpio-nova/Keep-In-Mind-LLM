@@ -1,7 +1,7 @@
 # Licensing boundaries
 
 - `src/prism_readout`, PRISM-original `jlens` modules, PRISM tests and scripts:
-  MIT, copyright 2026 jychen01; see `PRISM-MIT.txt`.
+  MIT, copyright 2026 Anonymous authors; see `PRISM-MIT.txt`.
 - Vendored/modified Jacobian Lens components: Apache-2.0; retain
   `JacobianLens-Apache-2.0.txt`, `JacobianLens-NOTICE.txt` and the copies in
   `src/jlens`. The NOTICE lists the file-level boundaries.
@@ -26,3 +26,11 @@ does not limit the legal text to one upstream project. PRISM and Jacobian Lens
 retain their existing notices. Evidence shard membership does not change the
 license of embedded third-party code, datasets or model checkpoints. Released
 contributor-owned transcript/judge evidence follows DATA_LICENSE.md.
+
+## Anonymous review attribution
+
+Project-contributor attribution in MIT notices is rendered as Anonymous authors
+for double-blind review. Permission/warranty text and unrelated third-party
+notices are retained. Identifying source repository URLs and commits are withheld.
+The transferred probe implementation and weights use the supplied MIT grant;
+contributor-owned probe datasets follow DATA_LICENSE.md.

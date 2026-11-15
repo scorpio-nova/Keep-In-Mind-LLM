@@ -1,4 +1,4 @@
-# Release status (2026-11-14)
+# Release status (2026-11-15)
 
 The reviewed source is hosted in a private GitHub repository.
 A lossless compact transport replaces Base64 shards to fit free source hosting.
@@ -12,12 +12,14 @@ See [evidence](EVIDENCE.md), `data/evidence/registry.json`,
 The registry lists actual included files; it does not imply completeness of
 unavailable historical logs or unfinished experiments.
 
-The 1D/2D trained probe bundles, real hidden-state caches, token/query alignment,
-complete feature/alignment indices, original fitting executables and early
-READY/cone measurements remain
-unavailable locally. `models/ARTIFACTS.json` is the explicit missing-artifact
-register. Neither synthetic arrays nor historical collaborator validation
-reports satisfy these release items.
+Both actual 1D/2D probe heads and matched projection matrices are now included,
+along with 31,050 labeled queries, original splits, dialogues, token IDs, answer
+positions and fixed-basis fitting/preparation code. Model fragments retain the
+original NPZ hashes and stay below the anonymous host's per-file limit.
+
+Real hidden-state arrays, feature means, original training gradients, historical
+gradient collection/search orchestration and READY/cone measurements remain
+unavailable. See `models/ARTIFACTS.json` and `data/PROBE_INTEGRATION_AUDIT.json`.
 
 No paid model/judge calls or GPU training were performed for this preparation.
 Current local validation results are recorded with the evidence audit.
@@ -27,7 +29,7 @@ and is retained as a historical record, superseded by this status and EVIDENCE.m
 The probe supplement now includes detailed training/split settings, test
 trajectory identities, 127,590 scalar comparisons and their analysis code.
 The scalar comparison verifier recomputes 792 aggregate rows. These are
-retained measurements; they do not replace the missing weights or hidden arrays.
+retained measurements; they do not replace the still-missing hidden arrays.
 
 The question-to-artifact map is in `REVIEWER_REPRODUCIBILITY.md`.
 The compact transport retains every released evidence file and inventory entry;

@@ -1,0 +1,93 @@
+{
+  "format": "prism-slot-probe-original-data-v1",
+  "scene_dimension": 2,
+  "probe_dimension": 2,
+  "hidden_layer": 35,
+  "hidden_size": 5120,
+  "window_size": 4,
+  "label_reference": "model_answer",
+  "counts": {
+    "train": {
+      "n_queries": 6174,
+      "n_units": 36,
+      "n_trajectories": 287,
+      "n_calls": 988,
+      "n_excluded_queries_in_kept_trajectories": 0,
+      "n_turns_with_prompt_input_ids": 988
+    },
+    "validation": {
+      "n_queries": 3120,
+      "n_units": 18,
+      "n_trajectories": 144,
+      "n_calls": 496,
+      "n_excluded_queries_in_kept_trajectories": 0,
+      "n_turns_with_prompt_input_ids": 496
+    },
+    "test": {
+      "n_queries": 3054,
+      "n_units": 18,
+      "n_trajectories": 143,
+      "n_calls": 492,
+      "n_excluded_queries_in_kept_trajectories": 0,
+      "n_turns_with_prompt_input_ids": 492
+    }
+  },
+  "features_included": false,
+  "feature_preparation": "caller_provided_hidden_states_then_window_means",
+  "n_queries": 12348,
+  "n_units": 72,
+  "n_trajectories": 574,
+  "source_files": {
+    "outputs/relation_2d_g512_h200x8_20260923/capture_samples.jsonl.gz": "197e9c6af42f11ac07a6cef131ccff0004c72d2b8b90574c886245c2489bebcf",
+    "outputs/relation_2d_g512_h200x8_20260923/answer_pre_rows.json": "2ce035b3bde307da157ae9e357d8ca5b900da88c4d79a4f65f05de6d2768ab5b"
+  },
+  "original_trajectories_source": "data/qwen3.8-27B-0911/{trajectory_id}/{meta,turns}.json",
+  "original_source_files_count": 1148,
+  "original_source_manifest_sha256": "67ed25bb0d1509a606a18317df4911ef0974bf187aa7ab25efe664dff50e3b50",
+  "files": {
+    "train/queries.json": {
+      "bytes": 3796706,
+      "sha256": "5a9f9023fa4c19b1b03e211587ab90ab863967d97804cad30cd99dcd45d34c8c"
+    },
+    "train/trajectories.jsonl.gz": {
+      "bytes": 3070471,
+      "sha256": "8c2bd786db533e257854096ee1963ebab038f80b3979e2321a78dff35f16fe90"
+    },
+    "validation/queries.json": {
+      "bytes": 1919255,
+      "sha256": "b31fa60502cc6696e241fea1605a7ac8e81c19f86a9e19f987045239d376540b"
+    },
+    "validation/trajectories.jsonl.gz": {
+      "bytes": 1596199,
+      "sha256": "feb351565693bd39e4556c5ae71c940b08e66432abe2344669d15e20094630b1"
+    },
+    "test/queries.json": {
+      "bytes": 1874972,
+      "sha256": "993f5ca209d2f27a75a674354098972d7baf05e8c8ef36f2f3f2b2dcf8df93db"
+    },
+    "test/trajectories.jsonl.gz": {
+      "bytes": 1502788,
+      "sha256": "a02a35be60ef5bdd050bb3b68b97561f86d8bac9b0a57905476690e0d78976ef"
+    }
+  },
+  "notes": [
+    "Original 0911 pairwise data; labels are the recorded model answer, not external scene truth.",
+    "Split membership is inherited exactly. Validation data is retained separately.",
+    "Hidden states and window means are not included. Users extract decoder-block-35 states and compute [answer_position-4, answer_position) means using the provided code.",
+    "Every exported label was checked against the original turn JSON and every prompt/generated token sequence against the capture record.",
+    "No model forward, retraining, or tokenizer was run for the raw-data export.",
+    "Original content, thinking, prompts and generated token IDs are unchanged. Runtime/device/path fields are omitted.",
+    "prompt_input_ids is present on supervised assistant calls; concatenating it with generated_token_ids reconstructs the recorded full input IDs.",
+    "Missing labels are excluded from supervised arrays; their original trajectories and planned query IDs remain available.",
+    "The initial 2D reader and later fixed reader use this identical dataset; two incomplete trajectories were excluded before both fits."
+  ],
+  "bundled_model": {
+    "included": true,
+    "model_file": "prism_slot_probe/models/2d.npz",
+    "contains": [
+      "basis",
+      "weights"
+    ],
+    "load": "load_pretrained(2)"
+  }
+}

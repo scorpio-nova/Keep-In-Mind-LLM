@@ -1,0 +1,153 @@
+{
+  "format": "prism-slot-probe-pretrained",
+  "version": 1,
+  "backbone": "Qwen3.8-27B",
+  "backbone_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "models": {
+    "1d": {
+      "file": "1d.npz",
+      "model_id": "answer_pre__gradient512__w4",
+      "scene_dimension": 1,
+      "probe_dimension": 1,
+      "layer": 35,
+      "window_size": 4,
+      "hidden_size": 5120,
+      "rank": 512,
+      "n_slots": 12,
+      "regularization": 0.001,
+      "basis_shape": [
+        5120,
+        512
+      ],
+      "weights_shape": [
+        1,
+        512,
+        12
+      ],
+      "bytes": 20142637,
+      "sha256": "27e60d89d56eb655887cc069aa6226b47c84dc595f53c833769b10463bc2dc01",
+      "source": {
+        "kind": "prism-pretrained",
+        "backbone": "Qwen3.8-27B",
+        "basis": {
+          "path": "outputs/relation_gradient_rank_expansion_20260919/gradient_basis.npy",
+          "sha256": "6666f6c27efcd17d42ddb593a344a6640737da1cc3e62014636b20f6cb2036d3"
+        },
+        "head": {
+          "path": "outputs/gradient_position_window_20260921/models/answer_pre__gradient512__w4.npz",
+          "sha256": "0db79832d542fdb752de8ac088cf370ca3814e78f0aee3a5b7ae84840988b8c1"
+        },
+        "basis_columns": [
+          0,
+          512
+        ],
+        "regularization": 0.001
+      },
+      "exported_arrays": {
+        "basis": {
+          "path": "basis.npy",
+          "sha256": "6b3252ebcfc1246b00088158023c4e8bfe13154c247d8f4d8a9efc0247b97dc7"
+        },
+        "weights": {
+          "path": "weights.npy",
+          "sha256": "b8c395a40a94417aa97aeeba2ff90a6200ff1e20de2b4c33ff50bb76f94911fe"
+        }
+      },
+      "parts": [
+        {
+          "file": "1d.npz.part-000.bin",
+          "bytes": 6000000,
+          "sha256": "eb0e55d096e44b89560ca57c472d93bce77ef361ceaa6f15538dd5ad9e1f174f"
+        },
+        {
+          "file": "1d.npz.part-001.bin",
+          "bytes": 6000000,
+          "sha256": "63b31707fdb173a772c84c785c8b5e152cee93c04a89d48f6e1f3a4ebee735a8"
+        },
+        {
+          "file": "1d.npz.part-002.bin",
+          "bytes": 6000000,
+          "sha256": "fa0a70a459cbacbd8014ec65f04b466c0270fdf83683a55cec827ee12ca952b8"
+        },
+        {
+          "file": "1d.npz.part-003.bin",
+          "bytes": 2142637,
+          "sha256": "5ac36843e9e7a8a98d6da728d1a0b03aebd8613b2d17cc009efdf329e942d34e"
+        }
+      ]
+    },
+    "2d": {
+      "file": "2d.npz",
+      "model_id": "gradient512__answer_pre_w4__lambda0.0001",
+      "scene_dimension": 2,
+      "probe_dimension": 2,
+      "layer": 35,
+      "window_size": 4,
+      "hidden_size": 5120,
+      "rank": 512,
+      "n_slots": 12,
+      "regularization": 0.0001,
+      "basis_shape": [
+        5120,
+        512
+      ],
+      "weights_shape": [
+        2,
+        512,
+        12
+      ],
+      "bytes": 20189260,
+      "sha256": "8c5357dcd442cc6984567a6feff7ea6a7ace4f3016bd5759bd6b71da0ea4e48a",
+      "source": {
+        "kind": "prism-pretrained",
+        "backbone": "Qwen3.8-27B",
+        "basis": {
+          "path": "outputs/relation_2d_tuning_20260924/basis.npy",
+          "sha256": "2082209253911a47c6c310b78b41038a0e66d18ecb6f3a82957fc74907574b0a"
+        },
+        "head": {
+          "path": "outputs/relation_2d_tuning_20260924/models/gradient512__answer_pre_w4__lambda0.0001.npz",
+          "sha256": "4f7fbe40ddef848b578be2bca54f1bf393705cc4511de18755e32aeff471f1e2"
+        },
+        "basis_columns": [
+          0,
+          512
+        ],
+        "regularization": 0.0001
+      },
+      "exported_arrays": {
+        "basis": {
+          "path": "basis.npy",
+          "sha256": "2082209253911a47c6c310b78b41038a0e66d18ecb6f3a82957fc74907574b0a"
+        },
+        "weights": {
+          "path": "weights.npy",
+          "sha256": "5a90448970c89106df1ee67ff8bd97b1222582aa52d5b07372dcbdb30cd50ad6"
+        }
+      },
+      "parts": [
+        {
+          "file": "2d.npz.part-000.bin",
+          "bytes": 6000000,
+          "sha256": "4da5157667ffff6e42add9dfc9401bf4765e0c8ecabc9c95d9f194fa3b5176fb"
+        },
+        {
+          "file": "2d.npz.part-001.bin",
+          "bytes": 6000000,
+          "sha256": "15cb66af6e17139ad0ec2dadd73fbff758b427fa59d0f3196117e970371dda07"
+        },
+        {
+          "file": "2d.npz.part-002.bin",
+          "bytes": 6000000,
+          "sha256": "c734795d564e47ff8a1a9720acb62d57c4c3bde2ff0563d601fa479652019755"
+        },
+        {
+          "file": "2d.npz.part-003.bin",
+          "bytes": 2189260,
+          "sha256": "dc8c0449c40fcc620e603bd453c94cf2b4c4b736ab449b471646d189c8a3aed5"
+        }
+      ]
+    }
+  },
+  "storage": "Ordered byte-exact NPZ fragments; load_pretrained verifies fragments and reassembles in memory."
+}

@@ -1,81 +1,50 @@
 {
-  "schema_version": 1,
-  "distribution_status": "missing_real_probe_artifacts",
+  "schema_version": 2,
+  "distribution_status": "weights_and_aligned_training_data_released_hidden_caches_missing",
+  "checked_date": "2026-11-15",
   "artifacts": [
     {
       "id": "prism-relation-1d-L35-G512-W4",
+      "status": "released",
+      "manifest": "runtimes/prism_slot_probe/prism_slot_probe/models/manifest.json",
       "model_id": "answer_pre__gradient512__w4",
-      "files": [
-        "basis.npy",
-        "weights.npy",
-        "metadata.json"
-      ],
-      "download_url": null,
+      "load": "prism_slot_probe.load_pretrained(1)",
       "checkpoint_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
-      "status": "missing locally; original-machine transfer required",
-      "required_metadata": [
-        "backbone repository and checkpoint revision",
-        "layer/window/slot definition",
-        "array hashes",
-        "training and evaluation split IDs",
-        "regularization and selection recipe"
-      ]
+      "storage": "Ordered NPZ fragments with fragment and full-file SHA256"
     },
     {
       "id": "prism-relation-2d-L35-G512-W4",
+      "status": "released",
+      "manifest": "runtimes/prism_slot_probe/prism_slot_probe/models/manifest.json",
       "model_id": "gradient512__answer_pre_w4__lambda0.0001",
-      "files": [
-        "basis.npy",
-        "weights.npy",
-        "metadata.json"
-      ],
-      "download_url": null,
+      "load": "prism_slot_probe.load_pretrained(2)",
       "checkpoint_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
-      "status": "missing locally; original-machine transfer required",
-      "required_metadata": [
-        "backbone repository and checkpoint revision",
-        "layer/window/slot definition",
-        "array hashes",
-        "training and evaluation split IDs",
-        "regularization and selection recipe"
-      ]
-    },
-    {
-      "id": "real-hidden-state-caches",
-      "status": "missing locally",
-      "download_url": null,
-      "required_files": [
-        "hidden arrays (float or raw BF16)",
-        "exact input token IDs and offsets",
-        "answer positions, query IDs and original object roster",
-        "checkpoint/layer metadata and hashes"
-      ]
+      "storage": "Ordered NPZ fragments with fragment and full-file SHA256"
     },
     {
       "id": "probe-training-and-splits",
-      "status": "partial: settings, split algorithm and test-trajectory inventory included; original fitting/selection executables and complete source indices pending",
-      "download_url": null,
+      "status": "released_fixed_basis_fitting_and_complete_exported_split_memberships",
+      "available": "runtimes/prism_slot_probe/",
+      "queries": 31050,
+      "limitation": "Feature means, training gradients, historical gradient collection/token filtering and parameter-search orchestration are not included."
+    },
+    {
+      "id": "real-hidden-state-caches",
+      "status": "missing",
+      "available_alignment": "Original input/generated token IDs, answer positions, call IDs and object rosters are included in probe datasets.",
       "required_files": [
-        "training source and environment",
-        "training/validation/evaluation identities",
-        "random seeds and selection grid",
-        "basis construction and head fitting recipe"
-      ],
-      "available": "paper/probe_supplement/reports/RELATION_READOUT_1D_2D_EXPERIMENT_SETTINGS_20260926.zh-CN.md"
+        "Real hidden tensors and offsets",
+        "Reference predictions and environment hashes"
+      ]
     },
     {
       "id": "ready-cone-original-measurements",
-      "status": "missing locally",
-      "download_url": null,
+      "status": "missing",
       "required_files": [
-        "original numerical measurements",
-        "figure builders",
-        "paper-panel to source-data mapping"
+        "Original numerical measurements",
+        "Figure generators and panel/source crosswalk"
       ]
     }
   ],
-  "checked_date": "2026-11-14",
-  "local_search": "The local readout checkout contains source/validation reports; its outputs directory contains no weights or caches.",
-  "available_supplement": "paper/probe_supplement: 127590 per-comparison readout measurements, trajectory inventory, aggregate tables, detailed training/split settings and cross-question analysis source; no hidden arrays or weights.",
-  "upstream_audit": "docs/PRISM_ARTIFACT_REQUEST.md"
+  "remaining_request": "docs/PRISM_ARTIFACT_REQUEST.md"
 }

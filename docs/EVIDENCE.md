@@ -121,14 +121,14 @@ score files beneath their input experiment directory.
 
 ## Artifacts still missing
 
-`models/ARTIFACTS.json` records the missing 1D/2D trained probe bundles, real
-hidden-state caches, complete feature/token alignment and fitting executables,
-and READY/cone source measurements. Detailed training settings, the split
-algorithm, test-trajectory inventory, 127,590 scalar comparisons and the
-cross-question analysis script are available in `paper/probe_supplement/`. The local
-PRISM checkout has no numerical weights/caches. Synthetic tests and collaborator
-validation reports are not substitutes for these artifacts. No full probe or
-hidden-cache release is claimed until real files and checksums are present.
+`models/ARTIFACTS.json` distinguishes received probes/data from missing caches.
+Both actual weights and projection matrices, 31,050 aligned data rows with
+original splits and token IDs, and fixed-basis fitting code are now in
+`runtimes/prism_slot_probe/`. Real hidden arrays, feature means, gradients,
+historical gradient collection/search orchestration and READY/cone measurements
+remain unavailable. The probe supplement additionally retains 127,590 scalar
+comparisons and the cross-question analysis script. Synthetic inference checks
+and collaborator reports do not establish real-cache accuracy reproduction.
 
 ## Rejudge the exact saved inputs in a new batch
 

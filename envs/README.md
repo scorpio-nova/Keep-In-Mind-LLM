@@ -15,3 +15,6 @@ of bitwise numerical reproduction or GPU compatibility.
 No real GPU regeneration, provider-side determinism check or probe retraining
 has been performed as part of the anonymous export. Unknown historical settings
 remain unknown.
+
+`probe-cpu-tested.txt` records the CPU probe verification/fitting-test dependencies.
+It is not a reconstruction of the historical GPU capture/training environment.

@@ -1,3 +1,6 @@
+> Historical interface documentation. For the current bundled weights and data,
+> see `../../runtimes/prism_slot_probe/README.md`. Origin identifiers are withheld for review.
+
 # 1D / 2D 关系读出
 
 从历史实验中提取的冻结读出接口。读出已有 hidden 缓存只需要 NumPy；只有从骨干提取新 hidden 时才导入 PyTorch。代码不导入实验 runner，不加载训练数据，不重新拟合。
@@ -22,7 +25,7 @@
 只读已有缓存时可以不安装整个项目：
 
 ```bash
-git clone --branch codex/extract-spatial-readouts https://github.com/jychen01/PRISM.git
+git clone <anonymous-review-repository-url>
 cd PRISM
 python3.12 -m venv .venv-readout
 source .venv-readout/bin/activate

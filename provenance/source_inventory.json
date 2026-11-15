@@ -1,6 +1,5 @@
 {
   "schema_version": 1,
-  "prism_commit": "082cda80a5f469489bd44257de0868e55d63a848",
   "files": [
     {
       "target": "src/prsc/prompts.py",
@@ -252,7 +251,7 @@
       "target": "provenance/prism/READOUT_UPSTREAM.md",
       "source_label": ".runtime/prism-spatial-readouts/prism_readout/README.md",
       "source_sha256": "efca439b2e306d70c2a0a6a288aa25b5398de6d0806286c8c8af6d5c4e233b4a",
-      "transformed": false
+      "transformed": true
     },
     {
       "target": "src/prism_readout/__init__.py",
@@ -270,7 +269,7 @@
       "target": "src/prism_readout/artifacts.py",
       "source_label": ".runtime/prism-spatial-readouts/prism_readout/artifacts.py",
       "source_sha256": "ca8a87520b7abbc501adf2a8f62ef3149148e1774b515fb6798c7b3154d728d3",
-      "transformed": false
+      "transformed": true
     },
     {
       "target": "src/prism_readout/capture.py",
@@ -390,5 +389,6 @@
   "notes": [
     "Selected working-tree source hashes identify exact exported inputs; no parent Git history included.",
     "Three upstream test modules explicitly skip when optional Torch is unavailable."
-  ]
+  ],
+  "prism_source": "Anonymous review snapshot; identifying upstream repository/revision withheld during review."
 }

@@ -12,7 +12,8 @@
 | Generate new model answers | Historical runners/adapters included; checkpoints and validated GPU/API environment required | `runtimes/workspace/`, see EVIDENCE.md |
 | Run synthetic spatial-readout checks | Yes | `pytest tests/test_relation_readout.py tests/test_readout_artifacts.py` |
 | Read real hidden caches | Interface ready, external artifacts required | `prism-readout predict` |
-| Refit the frozen relation head | No | Settings/split algorithm available in probe supplement; fitting executables, weights and caches pending |
+| Load actual frozen heads | Yes, both dimensions | `python -m prism_slot_probe check`; `prism-readout --dimension` loads the bundled heads |
+| Refit the frozen relation head | Code and splits included; real hidden features required | `runtimes/prism_slot_probe/examples/train_data.py` |
 | Reproduce READY/cone paper panels | No | Original numerical data and generators pending |
 
 Exact task units and query order are preserved in `protocols/task_grid.json`.
@@ -29,7 +30,7 @@ Torch 2.8.0 and Transformers 5.16.1; the generic optional dependency bounds do
 not reproduce that environment automatically.
 
 PRISM source reports are in `provenance/prism/`. Their real-cache measurements
-were performed by the collaborator; the local clean snapshot cannot independently
-repeat them until artifacts are distributed. Tests requiring Torch are explicitly
+were performed by the collaborator; actual weights are now distributed, but the local snapshot cannot independently
+repeat real-cache measurements until hidden arrays are supplied. Tests requiring Torch are explicitly
 excluded from collection when Torch is absent; two real-cache tests skip when
 the unshipped historical inputs are absent. Neither means full GPU reproduction.

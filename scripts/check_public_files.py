@@ -5,6 +5,8 @@ import gzip
 import re
 import json
 import hashlib
+import io
+from functools import lru_cache
 from evidence import iter_payloads
 
 parser = argparse.ArgumentParser(description=__doc__)
@@ -17,8 +19,31 @@ rules = {
     "private network address": re.compile(r"\b(?:10\.\d{1,3}\.\d{1,3}\.\d{1,3}|192\.168\.\d{1,3}\.\d{1,3})\b"),
     "credential-like token": re.compile(r"\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{30,}|sk-[A-Za-z0-9_-]{24,})\b"),
     "private key material": re.compile(r"-----BEGIN (?:OPENSSH |RSA |EC )?PRIVATE KEY-----"),
-    "author identifier": re.compile(r"(?i)scorpio" + "-nova|linzhen" + "ru|sere" + "na"),
 }
+# Match identity/revision fingerprints without publishing the identifiers
+# that the anonymous snapshot is intended to withhold.
+IDENTITY_HASHES = {
+    "ceb1ee1a558d4e5df8619af8d42807e973545c7ee990522b1474f8590facfcba",
+    "47019326f31d33c2d0543a6db98d078086e3a77326bc7fb6b700be6ea4f02682",
+    "5e42e5c6483833eb0a4fb292c5e5aecfb53563724a5ea4145b6bbe5bb132c25b",
+    "375ec19d49a662ba8dd1200475b24a541da11d78ea17d31260d1f4fde0021e2a",
+    "76b253ea0ab06b237651434d7c5cc18340f4955aaf0947f4af10e3802c2a9bbe",
+}
+REVISION_HASHES = {
+    "99b1f4ba1b06a7f217387cdb91dc34079b544c3e67eb9b04bbd4774d1e0ab018",
+    "3dc4037e4a3155940c6556be5dea58d073e76a4cdc866f54365b5ce76899639c",
+}
+# Short candidate prefixes cover the checked fingerprints without hashing
+# every word in gigabytes of transcripts. Full identifiers remain withheld.
+IDENTITY_TOKENS = re.compile(r"(?i)\b(?:jy|sc|li|se)[a-z0-9_-]{4,10}\b")
+REVISION_TOKENS = re.compile(r"\b0[0-9a-fA-F]{39}\b")
+
+
+@lru_cache(maxsize=65536)
+def is_identity(word):
+    return hashlib.sha256(word.encode()).hexdigest() in IDENTITY_HASHES
+
+
 review_path = root / "data/PRIVACY_REVIEW.json"
 reviewed = {}
 if review_path.exists():
@@ -38,19 +63,22 @@ def findings(text, permitted_author_hashes=()):
         "private network address": ("10.", "192.168."),
         "credential-like token": ("ghp_", "gho_", "ghu_", "ghs_", "ghr_", "github_pat_", "sk-"),
         "private key material": ("PRIVATE KEY",),
-        "author identifier": ("scorpio" + "-nova", "linzhen" + "ru", "sere" + "na"),
     }
-    lower = text.lower()
     for name, pattern in rules.items():
-        haystack = lower if name == "author identifier" else text
-        if not any(trigger in haystack for trigger in triggers[name]):
-            continue
-        candidate = text
-        if name == "author identifier" and permitted_author_hashes:
-            candidate = pattern.sub(lambda match: "" if hashlib.sha256(match.group().encode()).hexdigest()
-                                    in permitted_author_hashes else match.group(), candidate)
-        if pattern.search(candidate):
+        if any(trigger in text for trigger in triggers[name]) and pattern.search(text):
             yield name
+    for match in IDENTITY_TOKENS.finditer(text):
+        word = match.group()
+        if len(word) not in (6, 8, 9, 12):
+            continue
+        if is_identity(word.lower()):
+            if hashlib.sha256(word.encode()).hexdigest() not in permitted_author_hashes:
+                yield "author identifier"
+                break
+    for match in REVISION_TOKENS.finditer(text):
+        if hashlib.sha256(match.group().lower().encode()).hexdigest() in REVISION_HASHES:
+            yield "identifying source revision"
+            break
 previous = None
 tail = ""
 for path in sorted(root.rglob("*")):
@@ -94,6 +122,23 @@ for path in sorted(root.rglob("*")):
     # This scanner's own key-material regex is an example, not a credential.
     for name in findings(text):
         failures.append((str(relative), name))
+    if path.name == "manifest.json" and '"prism-slot-probe-pretrained"' in text:
+        # Compressed NPZ metadata can contain author/machine details even when
+        # the numeric arrays and on-disk fragment names are clean.
+        import numpy as np
+        manifest = json.loads(text)
+        for model, record in manifest["models"].items():
+            chunks = []
+            for i, part in enumerate(record["parts"]):
+                expected = f"{model}.npz.part-{i:03d}.bin"
+                if part["file"] != expected:
+                    raise ValueError("Invalid model fragment path/order")
+                chunks.append((path.parent / expected).read_bytes())
+            with np.load(io.BytesIO(b"".join(chunks)), allow_pickle=False) as saved:
+                for key in saved.files:
+                    if saved[key].dtype.kind in "US":
+                        for name in findings(str(saved[key].tolist())):
+                            failures.append((str(relative) + " -> " + model + "/" + key, name))
     if path.suffix == ".pdf":
         try:
             from pypdf import PdfReader

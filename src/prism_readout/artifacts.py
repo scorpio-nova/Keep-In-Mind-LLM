@@ -48,9 +48,10 @@ def _reject_constant(value: str):
 
 
 def load_pretrained(dimension: int, root: str | Path | None = None) -> RelationReadout:
-    """Load the archived L35/W4/gradient512 reader from a PRISM checkout.
+    """Load bundled L35/W4/gradient512 weights, or an explicit legacy checkout.
 
-    Export a bundle once to use these weights without the original checkout.
+    Without root, load the released prism_slot_probe model fragments.
+    With root, read the legacy source arrays from that directory.
     The original artifacts are read only; neither training nor model loading
     is performed. The basis, rather than the original absolute paths, travels
     with an exported bundle.
@@ -58,6 +59,15 @@ def load_pretrained(dimension: int, root: str | Path | None = None) -> RelationR
     _integer(dimension, "dimension", minimum=1)
     if dimension not in _PRETRAINED:
         raise ValueError("dimension must be 1 or 2")
+    if root is None:
+        from prism_slot_probe import load_pretrained as load_slot_probe
+
+        probe = load_slot_probe(dimension)
+        return RelationReadout(
+            probe.basis, probe.weights, layer=probe.layer,
+            window_size=probe.window_size,
+            model_id=probe.fit_info["model_id"], source=probe.fit_info,
+        )
     root = Path(root) if root is not None else Path(__file__).resolve().parents[1]
     basis_name, head_name, model_id, keys = _PRETRAINED[dimension]
     basis_path, head_path = root / basis_name, root / head_name

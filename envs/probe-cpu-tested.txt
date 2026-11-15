@@ -1,0 +1,5 @@
+# CPU probe integration checks, Python 3.13.0; actual weights, synthetic inference and raw-data validation.
+numpy==2.5.3
+scipy==1.18.1
+pytest==9.0.3
+setuptools==83.0.0

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "validation_date": "2026-11-14",
-  "scope": "Evidence integrity and offline reproduction; no model inference, paid judging, probe fitting or hidden-cache regeneration.",
+  "validation_date": "2026-11-15",
+  "scope": "Evidence integrity and offline reproduction, extended with actual probe-weight loading, raw probe-data validation and synthetic-hidden inference parity; no language-model forward, paid judging or hidden-cache regeneration.",
   "registry_sha256": "cc1a70efc148475ad7365c6e15165bb3cf860dc2d98059c94ddb13c8dda0795c",
   "evidence_integrity": {
     "status": "pass",
@@ -86,21 +86,26 @@
   },
   "privacy_scan": {
     "status": "pass",
-    "scope": "Complete candidate including decoded evidence shards and PDF text/metadata; configured pattern coverage only.",
+    "scope": "Complete candidate including decoded evidence, PDF text/metadata and NPZ string metadata; identity/source-revision fingerprints avoid publishing removed origin identifiers; configured pattern coverage only.",
     "exact_file_scientific_text_reviews": 11,
     "metadata_files_repaired": 7,
     "review_registry": "data/PRIVACY_REVIEW.json",
-    "candidate_files": 1097,
+    "candidate_files": 1157,
     "decoded_evidence_chunks": 213099,
-    "unreviewed_configured_findings": 0
+    "unreviewed_configured_findings": 0,
+    "validation_date": "2026-11-15",
+    "method": "Composed complete checks: the initial full scan decoded all unchanged evidence shards and found only four origin-identifier findings in three metadata files; those files were anonymized, and all 784 current non-shard files passed a separate complete rescan. Fingerprint-matcher equivalence and compressed-model-metadata contracts passed separately.",
+    "non_shard_files_rescanned": 784,
+    "evidence_shards_unchanged": 373,
+    "metadata_origin_findings_resolved": 4
   },
   "tests": {
     "status": "pass",
-    "passed": 102,
+    "passed": 105,
     "skipped": 5,
     "skip_reasons": [
       "Optional Torch unavailable",
-      "Real probe weights/caches not distributed"
+      "Historical real-cache regression inputs not distributed"
     ]
   },
   "missing_artifacts": "models/ARTIFACTS.json",
@@ -120,5 +125,6 @@
     "inventory_unchanged": true,
     "scope": "Lossless transport conversion; all restored-file checksums verified and unchanged."
   },
-  "reviewer_material_map": "docs/REVIEWER_REPRODUCIBILITY.md"
+  "reviewer_material_map": "docs/REVIEWER_REPRODUCIBILITY.md",
+  "probe_integration": "data/PROBE_INTEGRATION_AUDIT.json"
 }

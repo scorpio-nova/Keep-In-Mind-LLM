@@ -1,10 +1,9 @@
 # Portable PRISM spatial readouts
 
 Install this snapshot with `pip install -e .` for NumPy-only cached readout.
-Use `pip install -e '.[internal]'` only for optional backbone capture; validate
-the checkpoint and runtime separately. The original upstream usage document is
-preserved at `../provenance/prism/READOUT_UPSTREAM.md`; its clone commands and
-source-root imports refer to upstream's flat layout, not this src-layout package.
+Use `pip install -e '.[probe]'` for fitting support; optional backbone capture
+requires `.[internal]` and a separately validated checkpoint/runtime.
+The current weights/data walkthrough is `../runtimes/prism_slot_probe/README.md`.
 
 ## Frozen models
 
@@ -18,13 +17,14 @@ RIGHT / NE. Preserve object-roster order; do not sort names before assigning slo
 
 ## Use a real bundle
 
-Weights are not shipped. Each approved bundle will contain `basis.npy`,
-`weights.npy`, `metadata.json`; keep them together and verify the metadata.
-The registry in `models/ARTIFACTS.json` records what remains unavailable.
+Both trained heads and their matched projection matrices are shipped.
+`load_pretrained(dimension)` verifies and loads their byte-exact fragments.
+Exported bundles still use `basis.npy`, `weights.npy`, `metadata.json`.
+Real hidden arrays remain external; `models/ARTIFACTS.json` records the gaps.
 
 ```python
-from prism_readout import load_bundle
-reader = load_bundle("models/1d")
+from prism_readout import load_pretrained
+reader = load_pretrained(1)
 a, b = reader.object_slots(["A", "B"], [("A", "B")])
 # hidden: [tokens, 5120]; p: absolute answer-token position
 result = reader.read_hidden(hidden, [p], a, b)

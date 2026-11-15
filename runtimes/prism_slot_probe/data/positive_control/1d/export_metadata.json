@@ -1,0 +1,126 @@
+{
+  "format": "prism-slot-probe-positive-control-data",
+  "version": 1,
+  "source_version": "pair-query-json-canonical-ab-v1",
+  "scene_dimension": 1,
+  "probe_dimension": 1,
+  "axes": [
+    "x"
+  ],
+  "labels": [
+    "LEFT",
+    "RIGHT"
+  ],
+  "label_reference": "explicit_layout",
+  "regularization": 0.0001,
+  "layer": 35,
+  "window_size": 4,
+  "hidden_size": 5120,
+  "question_orientation": "A has the lower index in the original roster; indices are not spatial ranks",
+  "trajectory_id_definition": "source_example_id: original reveal branch, containing multiple independent pair questions",
+  "weighting": "equal unit, then equal source branch, then equal query",
+  "generation_kwargs": {
+    "add_generation_prompt": true,
+    "enable_thinking": false
+  },
+  "assistant_response_prefix": "[{\"query_id\": \"q000\", \"relation\": \"",
+  "counts": {
+    "train": {
+      "n_queries": 1560,
+      "n_units": 36,
+      "n_trajectories": 72,
+      "label_counts": {
+        "LEFT": 713,
+        "RIGHT": 847
+      }
+    },
+    "validation": {
+      "n_queries": 780,
+      "n_units": 18,
+      "n_trajectories": 36,
+      "label_counts": {
+        "LEFT": 357,
+        "RIGHT": 423
+      }
+    },
+    "test": {
+      "n_queries": 780,
+      "n_units": 18,
+      "n_trajectories": 36,
+      "label_counts": {
+        "LEFT": 383,
+        "RIGHT": 397
+      }
+    }
+  },
+  "sources": {
+    "train": {
+      "path": "data/positive_control/pair_query_canonical_train.jsonl",
+      "sha256": "4389394b223dc49478acdbb46c58035118229bb87384907ff3b77d2b00efc073"
+    },
+    "validation": {
+      "path": "data/positive_control/pair_query_canonical_validation.jsonl",
+      "sha256": "8549ff517af057564bca282ea2c9de8ec60a387716b975d19396e70539c8ad3a"
+    },
+    "test": {
+      "path": "data/positive_control/pair_query_canonical_test.jsonl",
+      "sha256": "cf1b368b7fd2430208498480fa3691a0efcfcf89abd5e0bce073667cc17862c4"
+    },
+    "tokenized_samples": {
+      "path": "outputs/reveal_pair_canonical_probe_20261112/samples.jsonl",
+      "sha256": "b225cc2f295e62049d36ddc5eae012c9b7563510c4d90f6056cf004c0c14d364"
+    }
+  },
+  "artifacts": {
+    "train/queries.json": {
+      "bytes": 1141726,
+      "sha256": "07558c1e013aae1bb335c5a530199a67cccd7ebb28578419f4f9ab4af9a15d3d"
+    },
+    "train/samples.jsonl": {
+      "bytes": 4172733,
+      "sha256": "d3f322acba434c0a206db913a6ef3bf495026f78cea44e12c84906e976cab617"
+    },
+    "validation/queries.json": {
+      "bytes": 570864,
+      "sha256": "683aad3ce291a1f69b074f5abf901767e0b36d9be63bf03fba89d60ae5eaa3ee"
+    },
+    "validation/samples.jsonl": {
+      "bytes": 2090655,
+      "sha256": "b4bf4dce5faa9d330e5d1669d92a407d0cb0e87fae41e856e70fdaf5ea8fb49c"
+    },
+    "test/queries.json": {
+      "bytes": 570838,
+      "sha256": "984841fd9c378c532e1fa55f5062ffbc0b1d359ecbd0a1fb7db3807611e45de7"
+    },
+    "test/samples.jsonl": {
+      "bytes": 2084967,
+      "sha256": "e83a98eed52f4b9f812c391b14c1632ff58d98241ce3b7e82a9ebd388ccd27d3"
+    }
+  },
+  "features": {
+    "included": false,
+    "prepared_by": "caller",
+    "required_shape": [
+      "n_queries",
+      5120
+    ],
+    "dtype": "float64",
+    "row_order": "queries.json",
+    "window": "[answer_position-4, answer_position)",
+    "exclude_current_answer": true,
+    "layer": 35,
+    "input_lookup": "call_id"
+  },
+  "call_id_definition": "sample_id: each positive-control pair question is a separate model forward input; joins queries.json to samples.jsonl",
+  "bundled_basis": {
+    "included": true,
+    "scene_dimension": 1,
+    "model_file": "prism_slot_probe/models/1d.npz",
+    "access": "load_pretrained(1).basis",
+    "training_data_only": true,
+    "shape": [
+      5120,
+      512
+    ]
+  }
+}
