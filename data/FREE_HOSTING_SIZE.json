@@ -1,10 +1,10 @@
 {
   "status": "pass",
   "source_files": 1157,
-  "source_bytes": 1410196102,
-  "source_gib": 1.313347464427352,
+  "source_bytes": 1410196257,
+  "source_gib": 1.313348,
   "free_limit_bytes": 2147483648,
-  "remaining_bytes": 737287546,
+  "remaining_bytes": 737287391,
   "largest_file_bytes": 6430055,
   "scope": "Current source tree; Git history and extracted build artifacts excluded"
 }

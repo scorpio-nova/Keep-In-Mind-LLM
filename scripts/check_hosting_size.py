@@ -24,7 +24,9 @@ def measure(root):
     maximum = max((n for _, n in rows), default=0)
     limit = 2 * 1024 ** 3
     return dict(status="pass" if size < limit and maximum < 8_000_000 else "over_limit",
-                source_files=len(rows), source_bytes=size, source_gib=size / 1024 ** 3,
+                # Keep display precision stable when this report is itself
+                # included in the byte count. Exact bytes remain authoritative.
+                source_files=len(rows), source_bytes=size, source_gib=round(size / 1024 ** 3, 6),
                 free_limit_bytes=limit, remaining_bytes=limit - size, largest_file_bytes=maximum,
                 scope="Current source tree; Git history and extracted build artifacts excluded")
 
